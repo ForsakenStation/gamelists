@@ -1,0 +1,395 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./2010 - The Ultimate Text Adventure (1985)(MGM - United Artists Entertainment).zip</path>
+		<name>2010 - The Ultimate Text Adventure</name>
+		<desc>2010: The Text Adventure Game is the second game based on the 1984 science fiction film 2010: The Year We Make Contact after the console game 2010: The Graphic Action Game. The player takes the role of a major in the United States Space Corps, a member of the expedition sent to investigate the fate of the Discovery space ship. The problem is that Discovery is close to crashing into Jupiter&amp;apos;s moon Io and the player has to travel to it in a Russian exploration vessel called the Leonov. The task up ahead is to board the Discovery and repair it before the gravitational forces of Io pull it away.</desc>
+		<releasedate>19851001T000000</releasedate>
+		<developer>Coleco Industries</developer>
+		<publisher>Coleco Industries</publisher>
+		<genre>Adventure / Text / Adventure</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./3D Maze (19xx)(Apps, Vince - Lowe, N.J.).zip</path>
+		<name>3d Maze</name>
+	</game>
+	<game>
+		<path>./Adam Links Golf (1986)(Superior Software).zip</path>
+		<name>Adam Links Golf</name>
+		<genre>Sports / Golf / Sports</genre>
+	</game>
+	<game>
+		<path>./Addictus (1989)(Reedy Software).zip</path>
+		<name>Addictus</name>
+	</game>
+	<game>
+		<path>./Addictus v1.01 (1989)(Reedy Software).zip</path>
+		<name>Addictus V1.01</name>
+	</game>
+	<game>
+		<path>./Adventure (1986)(Greenberg, Steven).zip</path>
+		<name>Adventure</name>
+	</game>
+	<game>
+		<path>./Aliens (198x)(-).zip</path>
+		<name>Aliens</name>
+	</game>
+	<game>
+		<path>./Baracade (198x)(-).zip</path>
+		<name>Baracade</name>
+	</game>
+	<game>
+		<path>./Battle Ship (198x)(Pressler, Samuel).zip</path>
+		<name>Battle Ship</name>
+	</game>
+	<game>
+		<path>./Breakthru (1989)(Fedor, Ted - Fedor, Greg).zip</path>
+		<name>Breakthru</name>
+	</game>
+	<game>
+		<path>./Bricks (19xx)(-).zip</path>
+		<name>Bricks</name>
+	</game>
+	<game>
+		<path>./Buck Rogers - Planet of Zoom (1983)(Sega).zip</path>
+		<name>Buck Rogers - Planet Of Zoom</name>
+		<desc>Buck Rogers: Planet of Zoom is a single player science fiction themed obstacle race, where the player controls Buck Rogers&amp;apos; space ship and must guide it through multiple pairs of pylons throughout the game. Controlling the ship involves side scrolling to the left or right, stop, moving forward (and faster), and moving backwards/break (and slower). Additionally, the spaceship can also fire its weapon to unleash a pair of energy bolts.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>Coleco Industries</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Bug (19xx)(Leibowitz, Brian - Thibeault, Rick).zip</path>
+		<name>Bug</name>
+	</game>
+	<game>
+		<path>./Cabbage Patch Kids - Adventures in the Park (1984)(Coleco)[a][Req 128k].zip</path>
+		<name>Cabbage Patch Kids - Adventures In The Park</name>
+		<releasedate>19840501T000000</releasedate>
+		<developer>Konami</developer>
+		<publisher>Coleco Industries</publisher>
+		<genre>Platform</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Cabbage Patch Kids - Adventures in the Park (1984)(Coleco)[Req 128k].zip</path>
+		<name>Cabbage Patch Kids - Adventures In The Park</name>
+		<releasedate>19840501T000000</releasedate>
+		<developer>Konami</developer>
+		<publisher>Coleco Industries</publisher>
+		<genre>Platform</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Calloway Golf (1985)(Mix Software).zip</path>
+		<name>Calloway Golf</name>
+		<genre>Sports / Golf / Sports</genre>
+	</game>
+	<game>
+		<path>./Camel (198x)(Creative Computing).zip</path>
+		<name>Camel</name>
+	</game>
+	<game>
+		<path>./Campaign '84 (1983)(Sunrise Software).zip</path>
+		<name>Campaign &amp;apos;84</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Sunrise Software</publisher>
+		<genre>Simulation / Life / Simulation</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Captur Qyrc (19xx)(-).zip</path>
+		<name>Captur Qyrc</name>
+	</game>
+	<game>
+		<path>./Caterpillar (19xx)(Apps, Vince - Lowe, N.J.).zip</path>
+		<name>Caterpillar</name>
+	</game>
+	<game>
+		<path>./Caterpillar Revenge's (19xx)(Apps, Vince - Lowe, N.J.).zip</path>
+		<name>Caterpillar Revenge&amp;apos;s</name>
+	</game>
+	<game>
+		<path>./Chess (19xx)(-).zip</path>
+		<name>Chess</name>
+	</game>
+	<game>
+		<path>./Chess Champ (1988)(Digital Express).zip</path>
+		<name>Chess Champ</name>
+	</game>
+	<game>
+		<path>./Circus (1984)(Setera, Craig - Lowe, N.J.).zip</path>
+		<name>Circus</name>
+	</game>
+	<game>
+		<path>./Complete Adventure, The (198x)(-)(Disk 1 of 2).zip</path>
+		<name>Complete Adventure, The</name>
+	</game>
+	<game>
+		<path>./Complete Adventure, The (198x)(-)(Disk 2 of 2).zip</path>
+		<name>Complete Adventure, The</name>
+	</game>
+	<game>
+		<path>./Connect Four (1987)(Love, Marianne).zip</path>
+		<name>Connect Four</name>
+	</game>
+	<game>
+		<path>./Dam Busters, The (1984)(Sydney Development).zip</path>
+		<name>Dam Busters</name>
+		<releasedate>19840101T000000</releasedate>
+		<developer>Sydney Development</developer>
+		<publisher>Coleco Industries</publisher>
+		<genre>Shooter / FPV / Shooter</genre>
+	</game>
+	<game>
+		<path>./DazzleStar (19xx)(-).zip</path>
+		<name>Dazzlestar</name>
+	</game>
+	<game>
+		<path>./Diablo (1984)(Image Microcorp - Extended Software).zip</path>
+		<name>Diablo</name>
+		<releasedate>19840101T000000</releasedate>
+		<developer>Hudson Soft</developer>
+		<publisher>mage MicroCorp</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Donkey Kong (1982)(Coleco - Nintendo).zip</path>
+		<name>Donkey Kong</name>
+		<desc>O jogo se passa em uma série de plataformas, onde o jogador assume o papel de Mario, um encanador corajoso, em uma missão para resgatar sua amada, Pauline, sequestrada por Donkey Kong, um imenso gorila. O jogo é uma corrida contra o tempo, com Mario enfrentando obstáculos como barris, plataformas móveis e outros perigos enquanto tenta subir os níveis de uma construção cheia de desafios. O objetivo é alcançar Donkey Kong no topo da tela e salvar Pauline, mas o gorila vai lançar barris e outros obstáculos para impedir que Mario consiga salvar a donzela em perigo. Para ajudar a cumprir sua missão você deve encontrar itens especiais que te ajudarão a superar os desafios e alcançar a vitória.</desc>
+		<releasedate>19840601T000000</releasedate>
+		<developer>Nintendo</developer>
+		<publisher>Coleco Industries</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Donkey Kong Jr Rev 13 (1983)(Coleco - Nintendo).zip</path>
+		<name>Donkey Kong Jr Rev 13</name>
+	</game>
+	<game>
+		<path>./Donkey Kong Jr Rev 14 (1983)(Coleco - Nintendo).zip</path>
+		<name>Donkey Kong Jr Rev 14</name>
+		<desc>Mario a kidnappé Donkey Kong !
+Dans ce jeu, Mario joue l&amp;apos;antagoniste, ayant finalement capturé Donkey Kong, et a mis le singe dans une cage verrouillée. En tant que Donkey Kong Jr, les joueurs devront se frayer un chemin à travers quatre niveaux différents (Vignes, Tremplin, Chaînes et Mario&amp;apos;s Hideout) pour tenter de trouver des clés pour libérer le père du petit singe.
+En cours de route, Mario enverra des Snapjaws, des oiseaux violets et des étincelles électriques pour tenter d&amp;apos;arrêter Junior. Junior peut se défendre en laissant tomber des fruits trouvés autour des niveaux sur la tête de ses ennemis. Plus un morceau de fruit touche d&amp;apos;ennemis dans une séquence de chute, plus les points bonus peuvent être marqués.
+Junior peut également éviter les ennemis plus facilement en saisissant deux chaînes ou vignes à la fois pour s&amp;apos;éloigner plus rapidement, ou en sautant par-dessus ses ennemis. Cependant, toute longue chute ou chute dans l&amp;apos;eau à certains niveaux signifiera la perte d&amp;apos;une vie pour Junior.
+Une fois les quatre niveaux terminés, les niveaux de jeu recommenceront à une difficulté plus élevée.</desc>
+	</game>
+	<game>
+		<path>./Dragon's Lair (1983)(Magicom).zip</path>
+		<name>Dragon&amp;apos;s Lair</name>
+		<releasedate>19841201T000000</releasedate>
+		<publisher>Coleco Industries</publisher>
+		<genre>Adventure</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Evasion (198x)(Apps, Vince - Lowe, N.J.).zip</path>
+		<name>Evasion</name>
+	</game>
+	<game>
+		<path>./Evolution (1983)(Sydney Development).zip</path>
+		<name>Evolution</name>
+		<genre>Action / Labyrinth / Action</genre>
+	</game>
+	<game>
+		<path>./Evolution (1983)(Sydney Development)[b].zip</path>
+		<name>Evolution</name>
+		<genre>Action / Labyrinth / Action</genre>
+	</game>
+	<game>
+		<path>./Family Feud - Questions Pack (1986)(The Family Company).zip</path>
+		<name>Family Feud - Questions Pack</name>
+	</game>
+	<game>
+		<path>./Family Feud - Questions Pack (1986)(The Family Company)[a].zip</path>
+		<name>Family Feud - Questions Pack</name>
+	</game>
+	<game>
+		<path>./Family Feud - Writer (1986)(Walters Software)[b].zip</path>
+		<name>Family Feud - Writer</name>
+	</game>
+	<game>
+		<path>./Flash Facts - Trivia (1984)(Coleco).zip</path>
+		<name>Flash Facts - Trivia</name>
+	</game>
+	<game>
+		<path>./Flash Facts - Vocabulator (1984)(Coleco).zip</path>
+		<name>Flash Facts - Vocabulator</name>
+	</game>
+	<game>
+		<path>./Game Save (1985)(Munnings, Stephen).zip</path>
+		<name>Game Save</name>
+	</game>
+	<game>
+		<path>./General Hospital (19xx)(Rasch, Robert W.).zip</path>
+		<name>General Hospital</name>
+	</game>
+	<game>
+		<path>./Goblin (19xx)(Goff, Dan - Lowe, N.J.).zip</path>
+		<name>Goblin</name>
+	</game>
+	<game>
+		<path>./Hamurabi (198x)(-).zip</path>
+		<name>Hamurabi</name>
+	</game>
+	<game>
+		<path>./Hangman (1985)(Mix Software).zip</path>
+		<name>Hangman</name>
+	</game>
+	<game>
+		<path>./Jeopardy (19xx)(-)(proto).zip</path>
+		<name>Jeopardy</name>
+	</game>
+	<game>
+		<path>./Jeopardy (19xx)(-)(proto)[a].zip</path>
+		<name>Jeopardy</name>
+	</game>
+	<game>
+		<path>./Jumping Jack (19xx)(Burger, Paul - Lowe, N.J.).zip</path>
+		<name>Jumping Jack</name>
+	</game>
+	<game>
+		<path>./Minefield (19xx)(Lowe, N.J.).zip</path>
+		<name>Minefield</name>
+	</game>
+	<game>
+		<path>./Mission- E.V.I.L. (198x)(DBJ).zip</path>
+		<name>Mission- E.v.i.l.</name>
+	</game>
+	<game>
+		<path>./Modem Chess (1993)(Bonafide Software).zip</path>
+		<name>Modem Chess</name>
+	</game>
+	<game>
+		<path>./Othello (198x)(-).zip</path>
+		<name>Othello</name>
+		<genre>Othello / Asiatic board game</genre>
+	</game>
+	<game>
+		<path>./Pacman (19xx)(-).zip</path>
+		<name>Pacman</name>
+	</game>
+	<game>
+		<path>./Peg Jump (1987)(Love, Marianne - Stoffers, Bob).zip</path>
+		<name>Peg Jump</name>
+	</game>
+	<game>
+		<path>./Phrase Craze (1988)(Reedy Software).zip</path>
+		<name>Phrase Craze</name>
+	</game>
+	<game>
+		<path>./Poker House (198x)(Elsila, Mike).zip</path>
+		<name>Poker House</name>
+	</game>
+	<game>
+		<path>./Quatris (1989)(Perkins, Steven B.)[b].zip</path>
+		<name>Quatris</name>
+	</game>
+	<game>
+		<path>./Quatris (198x)(-).zip</path>
+		<name>Quatris</name>
+	</game>
+	<game>
+		<path>./Roader (1984)(Foley, Brian - Lowe, N.J.).zip</path>
+		<name>Roader</name>
+	</game>
+	<game>
+		<path>./Sink the Ship (198x)(Wood, Kevin).zip</path>
+		<name>Sink The Ship</name>
+	</game>
+	<game>
+		<path>./Star Trek (19xx)(Archuleta, Ken).zip</path>
+		<name>Star Trek</name>
+	</game>
+	<game>
+		<path>./Subroc (1983)(Sega).zip</path>
+		<name>Subroc</name>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Coleco Industries</developer>
+		<publisher>Coleco Industries</publisher>
+	</game>
+	<game>
+		<path>./Super Cosmo Fighter (1997)(Kogel, Marcel de)(PD).zip</path>
+		<name>Super Cosmo Fighter</name>
+	</game>
+	<game>
+		<path>./Super Subroc (1984)(Sega - Coleco).zip</path>
+		<name>Super Subroc</name>
+	</game>
+	<game>
+		<path>./Super Zaxxon (1984)(Sega - Coleco).zip</path>
+		<name>Zaxxon Super Game</name>
+		<genre>Shoot&amp;apos;em Up / Diagonal / Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Survival (1982)(Elsila, Mike - Rush, Stewart F.)(PD).zip</path>
+		<name>Survival</name>
+	</game>
+	<game>
+		<path>./Temple of Apshai (1985)(Epyx)[h].zip</path>
+		<name>Temple Of Apshai</name>
+		<desc>L&amp;apos;un des premiers pionniers du genre RPG (la première entrée Dunjonquest est sortie en 1982 !), Epyx&amp;apos; Temples of Apshai Trilogy sont des RPG de hack de donjon semi-amusants avec une intrigue presque inexistante mais un quotient de jouabilité élevé.
+Mieux décrit comme la version graphique de Rogue, vous incarnez un aventurier solitaire qui explore les ruines des temples d&amp;apos;Apshai, à la recherche de trésors et de moyens de développer vos statistiques. Le jeu se joue du haut vers le bas, avec des graphismes plus qu&amp;apos;adéquats. Bien que le jeu soit un descendant spirituel de Rogue, il n&amp;apos;y a pas autant d&amp;apos;armes à manier et de monstres à tuer, et les donjons se ressemblent beaucoup après un certain temps.</desc>
+	</game>
+	<game>
+		<path>./TJ Nuclear Power Plant (19xx)(-).zip</path>
+		<name>Tj Nuclear Power Plant</name>
+	</game>
+	<game>
+		<path>./Towers of Hanoi (198x)(Matz, Phil).zip</path>
+		<name>Towers Of Hanoi</name>
+	</game>
+	<game>
+		<path>./Trivial (19xx)(Stubblefield, Mike).zip</path>
+		<name>Trivial</name>
+	</game>
+	<game>
+		<path>./Trolls Tale (19xx)(-)(PD).zip</path>
+		<name>Trolls Tale</name>
+	</game>
+	<game>
+		<path>./Trolls Tale (19xx)(-)(PD)[b].zip</path>
+		<name>Trolls Tale</name>
+	</game>
+	<game>
+		<path>./Twelve Days of Christmas, The (19xx)(-).zip</path>
+		<name>Twelve Days Of Christmas, The</name>
+	</game>
+	<game>
+		<path>./War Room (1983)(NAP Consumer Electronics).zip</path>
+		<name>War Room</name>
+	</game>
+	<game>
+		<path>./Werewolves and Wanderer (1984)(Bucholtz, Rick - Hartnell, Tim).zip</path>
+		<name>Werewolves And Wanderer</name>
+	</game>
+	<game>
+		<path>./Worm of Bemer (1984)(Lowe, N.J. - Parrish, Patrick).zip</path>
+		<name>Worm Of Bemer</name>
+	</game>
+	<game>
+		<path>./Wormwood (198x)(Home Computer Magazine).zip</path>
+		<name>Wormwood</name>
+	</game>
+	<game>
+		<path>./Yahtzee (198x)(Braymen, Chris).zip</path>
+		<name>Yahtzee</name>
+	</game>
+	<game>
+		<path>./ZZZ-UNK-BACHSAMP.zip</path>
+		<name>ZZZ(notgame):#PASUNJEU</name>
+	</game>
+	<game>
+		<path>./ZZZ-UNK-MTANK.zip</path>
+		<name>ZZZ(notgame):#PASUNJEU</name>
+	</game>
+	<game>
+		<path>./ZZZ-UNK-NEWBOO.zip</path>
+		<name>ZZZ(notgame):#PASUNJEU</name>
+	</game>
+</gameList>

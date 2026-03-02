@@ -1,0 +1,2232 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./A.E. (World).zip</path>
+		<name>A.e.</name>
+		<desc>A.E. is a Space Invaders inspired game with a 3D view.
+In A.E. the earth is under attack by swarms of aliens who drop bomb after bomb and it&amp;apos;s your job to defend planet Earth.
+You control a laser cannon that moves horizontally at the bottom of the screen. To earn point you should shoot all the alien forces before they shoot you!
+The game becomes more challenging when you progress in the game as the alien swarm splits up and attack you from several sides.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Programmers-3</developer>
+		<publisher>Brøderbund Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Adventureland Adventure (World) (SYS 32592).zip</path>
+		<name>Adventureland</name>
+		<desc>Adventureland is the first of Scott Adams&amp;apos; text adventures. Using simple two word commands you explore an enchanted world, solve puzzles and try to recover 13 lost treasures.
+The game&amp;apos;s display is different from other adventure games like Zork: The Great Underground Empire in that the screen is divided into two &amp;amp;quot;windows&amp;amp;quot;: the room description, exits, and items appear on the top part of the screen, and you enter commands on the bottom of the screen.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Adventure International</developer>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Adventure / Text / Adventure</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Aggressor (Europe).zip</path>
+		<name>Aggressor</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Aggressor (Japan, USA).zip</path>
+		<name>Aggressor</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Alien (Japan, USA).zip</path>
+		<name>Super Alien</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action / Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Alien Blitz (Japan, USA).zip</path>
+		<name>Alien Blitz</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Audiogenic Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Alien Sidestep (Japan, USA).zip</path>
+		<name>Alien Sidestep</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>OEM</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Alphabet Zoo (Japan, USA).zip</path>
+		<name>Alphabet Zoo</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Educational</genre>
+	</game>
+	<game>
+		<path>./Amazing Maze (World) (Alt 1).zip</path>
+		<name>Amazing Maze</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>OEM</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+	</game>
+	<game>
+		<path>./Amazing Maze (World).zip</path>
+		<name>Amazing Maze</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>OEM</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+	</game>
+	<game>
+		<path>./Amidar (Europe).zip</path>
+		<name>Amidar</name>
+		<desc>As a paintbush, run over the borders of each rectangle to color them in in order to complete the level, while avoiding enemies. You can force them to jump to help you if they get in your way.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Janke, F.</publisher>
+		<genre>Puzzle / Action</genre>
+	</game>
+	<game>
+		<path>./Amok! (World).zip</path>
+		<name>Amok</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>UMI</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Ape Escape (World) (Alt 1).zip</path>
+		<name>Ape Escape</name>
+		<desc>The player controls a small character who moves laterally at the bottom of the screen and fires vertically upwards. A large gorilla sits atop a tall building in the center of the screen. The gorilla throws bricks off the roof at the same time helicopters drop bombs and steal bricks from the sides of the tower. The player starts with 3 lives, and loses a life if hit by building debris or helicopter fire. As bricks are stolen, the tower begins to fall. If the tower falls too much the gorilla will hop off and pummel the player. If the player gets hit by debris 3 times, it&amp;apos;s game over.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Michael J. Riedel</developer>
+		<publisher>Spectravideo</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Ape Escape (World).zip</path>
+		<name>Ape Escape</name>
+		<desc>The player controls a small character who moves laterally at the bottom of the screen and fires vertically upwards. A large gorilla sits atop a tall building in the center of the screen. The gorilla throws bricks off the roof at the same time helicopters drop bombs and steal bricks from the sides of the tower. The player starts with 3 lives, and loses a life if hit by building debris or helicopter fire. As bricks are stolen, the tower begins to fall. If the tower falls too much the gorilla will hop off and pummel the player. If the player gets hit by debris 3 times, it&amp;apos;s game over.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Michael J. Riedel</developer>
+		<publisher>Spectravideo</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Apple Panic (Japan, USA).zip</path>
+		<name>Apple Panic</name>
+		<desc>You control a digger, armed with his shovel, and you must kill your opponents - the evil legged apples.
+Your character can only walk left/right and climb up/down the ladders - no jumping - and if the apples touch you, you&amp;apos;ll lose.
+To kill an apple you must dig a hole on the ground and wait for one of them to get stuck on it. Then you must hit it with your shovel to make it fall to the level below. The apples die if they fall deep enough. Depending on their color, they may require from 1 to 3-level falls, so you may have to dig several aligned holes. Besides, the deeper the fall, the higher you score.
+Each level is timed so you must take out all the apples quickly, or you&amp;apos;ll lose. If you&amp;apos;re successful, the next levels will feature more and more enemies than the previous one.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Creative Software</developer>
+		<publisher>Creative Software</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Arachnoid (World).zip</path>
+		<name>Arachnoid</name>
+		<desc>Arachnoid is a fixed screen shoot &amp;apos;em up where the player takes control of a spider that has to defend its eggs from hostile ants. The game is most similar to Centipede. The ants attack in rows, moving horizontally one line at a time until they get to the player who moves around in the lower sections of the screen. Unlike Centipede there are no obstacles when starting out, but as the player shoots his web at the ants a wall of webbing is created. These causes the ants to change their direction. In addition to ants there are gnats and flies that can carry ants and open up passages in the wall. There are also wasps that moves across the screen at times. The game goes on until the eggs hatch or they have all been taken by the ants. Once the eggs hatch the player moves on to a new and tougher level.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Allen Pulsifer</developer>
+		<publisher>UMI</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Arcadia (Europe).zip</path>
+		<name>Arcadia</name>
+		<desc>Arcadia is a Space Invaders style fixed shooter that also takes elements of Gorf and Galaxian to create a simple fast action game. The player controls a space ship as aliens scroll and moved freely down the screen. The game consists of 12 different levels of descending aliens.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>David H. Lawson</developer>
+		<publisher>Imagine</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Artillery Duel (Japan, USA).zip</path>
+		<name>Artillery Duel</name>
+		<desc>In this two player game each player controls an artillery gun set in a mountain landscape with the goal of destroying the other player. Players take turns firing at each other; on each turn you have a limited amount of time in which the barrel angle and powder level can be set in order to control the direction and distance of the shot. When deciding on your shot, you will need to take the current conditions into account, which includes wind speed/direction and any mountains that may get in your way. Successfully destroying your opponents gun will earn you a point, and the first player to reach the set number of points wins the game. There are multiple skill levels available which set the amount of time you have to make a shot.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>John Perkins</developer>
+		<publisher>Xonox</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./Assam (World) (SYS 700) (Program).zip</path>
+		<name>ZZZ(notgame):Assam</name>
+	</game>
+	<game>
+		<path>./Astroblitz (Europe).zip</path>
+		<name>Astroblitz</name>
+		<desc>A Defender clone, except for the fact that you don&amp;apos;t have to rescue anyone ... just shoot everything on screen and you will automatically be warped to the next level.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Creative Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Astroblitz (Japan, USA).zip</path>
+		<name>Astroblitz</name>
+		<desc>A Defender clone, except for the fact that you don&amp;apos;t have to rescue anyone ... just shoot everything on screen and you will automatically be warped to the next level.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Creative Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Atlantis (Europe).zip</path>
+		<name>Atlantis</name>
+		<desc>The lost city of Atlantis is under attack! Wave after wave of Gorgon vessels are approaching, each armed with weapons capable of destroying a part of the city. You are in charge of the command posts at the edges of the city and need to defend it from the invaders. The various gorgon craft will keep flying by on the screen in varying numbers and in different flight patterns. At first they fly high in the sky but then progressively lower. If an enemy makes it low enough before you destroy it, it will use it&amp;apos;s weapons and destroy one of the buildings in Atlantis. As you progress in the game, the enemy craft will keep increasing in speed. The game ends when all remaining buildings in the city have been destroyed.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Imagic</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Atlantis (Japan, USA).zip</path>
+		<name>Atlantis</name>
+		<desc>The lost city of Atlantis is under attack! Wave after wave of Gorgon vessels are approaching, each armed with weapons capable of destroying a part of the city. You are in charge of the command posts at the edges of the city and need to defend it from the invaders. The various gorgon craft will keep flying by on the screen in varying numbers and in different flight patterns. At first they fly high in the sky but then progressively lower. If an enemy makes it low enough before you destroy it, it will use it&amp;apos;s weapons and destroy one of the buildings in Atlantis. As you progress in the game, the enemy craft will keep increasing in speed. The game ends when all remaining buildings in the city have been destroyed.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Imagic</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Attack of the Mutant Camels (World).zip</path>
+		<name>Attack Of The Mutant Camels</name>
+		<desc>The player controls a small jet plane and has the task of killing giant yellow camels before they reach the home base. Doing so requires several dozens of shots. The camels retaliate by shooting fireballs from their mouths. If a camel reaches the base, the game is lost. Once all camels on a level are killed, the player has to survive a &amp;amp;quot;hyperspace&amp;amp;quot; sequence which requires avoiding high-speed missiles. Upon successful completion, the next level presents a new wave of camels, with slightly harder gameplay.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Avenger (Japan, USA).zip</path>
+		<name>Vic Avenger</name>
+		<desc>Avenger is a Space Invaders clone for the Commodore VIC-20. Cartridge with catalog number VIC-1901.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Bandits (Japan, USA).zip</path>
+		<name>Bandits</name>
+		<desc>Your job is to guard the supplies at the lunar base. Bandits of various sorts arrive in waves and descend, trying to get the goods. Armed with a mobile laser gun and some shielding, you score points by blasting the bandits.
+Bandits has 28 levels of play. You begin with 5 ships and acquire a bonus ship for every 5,000 points. The game is similar to Space Invaders.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Sirius</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Bank Robber (World).zip</path>
+		<name>Bank Robber</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./BASIC 4.0 (World) (Program).zip</path>
+		<name>ZZZ(notgame):Basic 4.0</name>
+	</game>
+	<game>
+		<path>./BASIC V5 (World) (Program).zip</path>
+		<name>ZZZ(notgame):Basic V5</name>
+	</game>
+	<game>
+		<path>./Battlezone (Japan, USA).zip</path>
+		<name>Battlezone</name>
+		<releasedate>19840401T000000</releasedate>
+		<developer>Atari</developer>
+		<publisher>Atari</publisher>
+		<genre>Shooter / Vehicle, FPV / Shooter</genre>
+	</game>
+	<game>
+		<path>./Black Hole (Europe).zip</path>
+		<name>Black Hole</name>
+		<desc>Your spaceship has been caught in the gravitational pull of a black hole. You can rotate 360 degrees, fly forwards and fire your cannons, but the black hole gravitational pull will continue to pull you towards the screen center and death. The player gets points for shooting space rocks that float onto the screen. The player starts with 3 lives.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Tom Griner</developer>
+		<publisher>Creative Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Black Hole (Japan, USA).zip</path>
+		<name>Black Hole</name>
+		<desc>Your spaceship has been caught in the gravitational pull of a black hole. You can rotate 360 degrees, fly forwards and fire your cannons, but the black hole gravitational pull will continue to pull you towards the screen center and death. The player gets points for shooting space rocks that float onto the screen. The player starts with 3 lives.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Tom Griner</developer>
+		<publisher>Creative Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Buck Rogers - Planet of Zoom (World).zip</path>
+		<name>Buck Rogers - Planet Of Zoom</name>
+		<desc>Buck Rogers: Planet of Zoom is a single player science fiction themed obstacle race, where the player controls Buck Rogers&amp;apos; space ship and must guide it through multiple pairs of pylons throughout the game. Controlling the ship involves side scrolling to the left or right, stop, moving forward (and faster), and moving backwards/break (and slower). Additionally, the spaceship can also fire its weapon to unleash a pair of energy bolts.</desc>
+		<releasedate>19831101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Bug Crusher (World).zip</path>
+		<name>Bug Crusher</name>
+		<desc>The player controls a small spaceship that can move in all directions, and attempts to destroy bugs that appear on the screen by running into them. The player is safe when in the 3 bunkers at the edge of the screen, but when they exit, they are continuously chased by a red enemy who steals the player&amp;apos;s limited fuel. Other enemies scroll continuously across the screen, and if the player hits them or runs out of fuel, they lose a life. The player can activate temporary invulnerability at the cost of fuel. The player starts with 5 lives, and it&amp;apos;s game over when all are lost.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>OEM</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Buti Toolkit (World) (Program).zip</path>
+		<name>ZZZ(notgame):Buti Toolkit</name>
+	</game>
+	<game>
+		<path>./Cannonball Blitz (Japan, USA).zip</path>
+		<name>Cannonball Blitz</name>
+		<desc>The player has to reach the flag on the top. The guard sends the cannonballs down, so you must jump over them. Cannonballs roll on the floors which have hatches, that open randomly. Also cannonballs fall on the swings, so you have to use them for climbing to the upper floor. Finally you must catch the balloon to make your way up to the flag and to the next level. Moving options available are up, down, left, right and jump.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Sierra</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Capture the Flag (Japan, USA) (Alt 1).zip</path>
+		<name>Capture The Flag</name>
+		<desc>The player can choose to be an invader or a defender. The invader must find a way to exit the labyrinth through one of two doors, beyond which lies the flag. Each successful flag capture scores 1 point and resets the maze for another round. The defender can score points by capturing the invader, which is simply done by running into him, thus preventing the invader from reaching the flag.
+The two flags (or &amp;amp;quot;doors&amp;amp;quot; as the game calls them) are represented by flashing walls, and when the players see each other they are represented as blue or green moving walls. The music changes dynamically and becomes more intense when the invader and defender are close to each other. After a successful capture of either the flag or the invader, a new labyrinth is randomly generated.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Sirius</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Capture the Flag (Japan, USA).zip</path>
+		<name>Capture The Flag</name>
+		<desc>The player can choose to be an invader or a defender. The invader must find a way to exit the labyrinth through one of two doors, beyond which lies the flag. Each successful flag capture scores 1 point and resets the maze for another round. The defender can score points by capturing the invader, which is simply done by running into him, thus preventing the invader from reaching the flag.
+The two flags (or &amp;amp;quot;doors&amp;amp;quot; as the game calls them) are represented by flashing walls, and when the players see each other they are represented as blue or green moving walls. The music changes dynamically and becomes more intense when the invader and defender are close to each other. After a successful capture of either the flag or the invader, a new labyrinth is randomly generated.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Sirius</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Cassette Turbo (World) (Program).zip</path>
+		<name>ZZZ(notgame):Cassette Turbo</name>
+	</game>
+	<game>
+		<path>./Catch-a-Snatch (Europe).zip</path>
+		<name>Catcha Snatcha</name>
+		<desc>In Catcha Snatch, the player takes the role of the store detective Barney Bootlace. He walks around the store, which is represented with one top-down screen, to do his job: guiding lost children back to their mom, bringing lost items to the lost property office, busting shoplifters and rushing bombs out of the door. Practically this boils down to touching the item/person in question and walking to the destination.
+Barney&amp;apos;s success is measured by his manager&amp;apos;s approval from 0 to 99%. The approval rises when Barney manages to handle an issue correctly and decreases when he misses something. If 99% is reached, Barney is promoted to the next level (and a higher difficulty) - however, a demotion and a written warning follows directly after falling to 0%. After three warnings the game is over, but one warning is removed for advancing two levels.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Imagine</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Cave-in (World) (Alt 1).zip</path>
+		<name>Cave-in</name>
+		<desc>After many years of futility, your search is over!
+You have found the kingdom of meese.
+Power and riches shall soon be yours!
+But remember the legend of meese.
+Are there really creature called &amp;amp;quot;Meese-Kites&amp;amp;quot;? Are the &amp;amp;quot;magic lips&amp;amp;quot; still hidden below? Are you brave enough to find out ...</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Spectravision</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Cave-in (World).zip</path>
+		<name>Cave-in</name>
+		<desc>After many years of futility, your search is over!
+You have found the kingdom of meese.
+Power and riches shall soon be yours!
+But remember the legend of meese.
+Are there really creature called &amp;amp;quot;Meese-Kites&amp;amp;quot;? Are the &amp;amp;quot;magic lips&amp;amp;quot; still hidden below? Are you brave enough to find out ...</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Spectravision</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Centipede (Japan, USA).zip</path>
+		<name>Centipede</name>
+		<desc>In Centipede, the player is trapped in the Enchanted Forest. Armed with only a magic wand to ward off the forest&amp;apos;s insect denizens, all of which are attacking the player in continuous waves.
+The player must use the magic wand to shoot sparks at approaching insects to score points by pressing the controller button. Holding down the controller button will set the wand to rapid-fire shots. If the player is bitten by an insect, the player will be temporarily paralyzed and lose one of the three starting magic wands.</desc>
+		<releasedate>19831201T000000</releasedate>
+		<developer>Atari</developer>
+		<publisher>Atarisoft</publisher>
+		<genre>Shooter / Space Invaders Like / Shooter</genre>
+	</game>
+	<game>
+		<path>./Choplifter (Europe).zip</path>
+		<name>Choplifter</name>
+		<desc>In Choplifter, the player assumes the role of a combat helicopter pilot. The player attempts to save hostages being held in barracks in territory ruled by the evil Bungeling Empire. The player must collect the hostages and transport them safely to the nearby U.S. Postal Service building.
+The helicopter can face three directions: left, right, or forward (facing the player). It may shoot at enemies in any of these directions and need not fly in the same direction it is facing. The forward-facing mode is used primarily to shoot tanks. The player must be careful to protect the hostages from enemy fire as well as avoid hitting the hostages with his own fire.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Creative Software</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shooter / Plane / Shoot&amp;apos;em Up / Shooter</genre>
+	</game>
+	<game>
+		<path>./Choplifter (Japan, USA) (Alt 1).zip</path>
+		<name>Choplifter</name>
+		<desc>In Choplifter, the player assumes the role of a combat helicopter pilot. The player attempts to save hostages being held in barracks in territory ruled by the evil Bungeling Empire. The player must collect the hostages and transport them safely to the nearby U.S. Postal Service building.
+The helicopter can face three directions: left, right, or forward (facing the player). It may shoot at enemies in any of these directions and need not fly in the same direction it is facing. The forward-facing mode is used primarily to shoot tanks. The player must be careful to protect the hostages from enemy fire as well as avoid hitting the hostages with his own fire.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Creative Software</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shooter / Plane / Shoot&amp;apos;em Up / Shooter</genre>
+	</game>
+	<game>
+		<path>./Choplifter (Japan, USA).zip</path>
+		<name>Choplifter</name>
+		<desc>In Choplifter, the player assumes the role of a combat helicopter pilot. The player attempts to save hostages being held in barracks in territory ruled by the evil Bungeling Empire. The player must collect the hostages and transport them safely to the nearby U.S. Postal Service building.
+The helicopter can face three directions: left, right, or forward (facing the player). It may shoot at enemies in any of these directions and need not fly in the same direction it is facing. The forward-facing mode is used primarily to shoot tanks. The player must be careful to protect the hostages from enemy fire as well as avoid hitting the hostages with his own fire.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Creative Software</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shooter / Plane / Shoot&amp;apos;em Up / Shooter</genre>
+	</game>
+	<game>
+		<path>./Chuck Norris Superkicks (World).zip</path>
+		<name>Chuck Norris Superkicks</name>
+		<desc>In this action game you play the part of Chuck Norris on a quest to reach a monastery where an important leader is kept hostage. The game consists of several different screens: when beginning and between fights you will see a view of the path that leads to the monastery. Walking along the path, you will encounter numerous enemies. When fighting, the view switches to a close up of your current location. By pressing the joystick button and moving the joystick in one of four directions you can perform various kicks, punches, and blocks. The enemies you encounter are varied, and some can only be defeated by certain moves. The path you walk along will occasionally split up into two or more choices; when this happens, only one choice is correct and the others are dead ends. If you choose incorrectly, you&amp;apos;ll have to back track a bit and try again.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Xonox</publisher>
+		<genre>Beat&amp;apos;em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Cloudburst (Europe).zip</path>
+		<name>Cloudburst</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>UMI</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Clowns (Japan, USA) (Joystick).zip</path>
+		<name>Clowns</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Clowns (Japan, USA) (Paddle).zip</path>
+		<name>Clowns</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Combasic (World) (SYS 45056) (Program).zip</path>
+		<name>ZZZ(notgame):Combasic</name>
+	</game>
+	<game>
+		<path>./Commodore Artist (Japan, USA) (Program).zip</path>
+		<name>ZZZ(notgame):Commodore Artist</name>
+	</game>
+	<game>
+		<path>./Computer War (World).zip</path>
+		<name>Computer War</name>
+		<desc>It&amp;apos;s thermonuclear war! Break the computer code to launch your missiles, then guide your interceptors before enemy missiles converge with your cities. This is a game in two parts. The first part plays a lot like a sliding block puzzle. You are given a figure in a 3 x 3 grid to match. Using the joystick and fire button, you rotate pieces in a larger grid to try to match the smaller figure. If you do that, you can select a missile launch site. Eventually, the enemy will launch its own missiles. You position your crosshair at the radar dot for the enemy missile, and can then launch an intercepter. This part of the game is more action-oriented as you &amp;amp;quot;fly&amp;amp;quot; your intercepter to take down the enemy nuke.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Creative Sparks</developer>
+		<publisher>Thorn EMI Computer Software</publisher>
+		<genre>Strategy</genre>
+	</game>
+	<game>
+		<path>./Congo Bongo (Japan, USA).zip</path>
+		<name>Congo Bongo</name>
+		<desc>The player takes the role of a red-nosed safari explorer who tries to catch an ape named &amp;amp;quot;Bongo&amp;amp;quot;. The explorer seeks Bongo to enact revenge for an apparent practical joke in which Bongo set fire to the hunter&amp;apos;s tent, giving him a literal &amp;amp;quot;hotfoot&amp;amp;quot;. He must pursue the ape across four different screens, with the goal of moving from the lower left corner to the upper right corner of every screen. He must overcome obstacles like falling coconuts, charging rhinos, and avoiding falls into the water.</desc>
+		<releasedate>19831201T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Platform</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Cosmic Cruncher (World) (Alt 1).zip</path>
+		<name>Cosmic Cruncher</name>
+		<desc>Manoeuvre your &amp;amp;quot;Cosmic Cruncher&amp;amp;quot; through the Milky Way and &amp;amp;quot;crunch&amp;amp;quot; all the pulsars in each part of the galaxy. 11 challenging levels of play... Over 300 colour/maze combinations. Another exciting Commodore arcade-style action game!</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Cosmic Cruncher (World) (Alt 2).zip</path>
+		<name>Cosmic Cruncher</name>
+		<desc>Manoeuvre your &amp;amp;quot;Cosmic Cruncher&amp;amp;quot; through the Milky Way and &amp;amp;quot;crunch&amp;amp;quot; all the pulsars in each part of the galaxy. 11 challenging levels of play... Over 300 colour/maze combinations. Another exciting Commodore arcade-style action game!</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Cosmic Cruncher (World).zip</path>
+		<name>Cosmic Cruncher</name>
+		<desc>Manoeuvre your &amp;amp;quot;Cosmic Cruncher&amp;amp;quot; through the Milky Way and &amp;amp;quot;crunch&amp;amp;quot; all the pulsars in each part of the galaxy. 11 challenging levels of play... Over 300 colour/maze combinations. Another exciting Commodore arcade-style action game!</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Cosmic Jailbreak (Japan, USA).zip</path>
+		<name>Cosmic Jailbreak</name>
+		<desc>Aliens, flying saucers and space bugs try to free the prisoners of the Cosmic Jail... You prevent the escape attempt and build up your own laser bases or our Eart is doomed... Exciting graphics make this a space-lover&amp;apos;s game for all ages!!!</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Count Adventure, The (World) (SYS 32592).zip</path>
+		<name>Count, The</name>
+		<desc>You awaken in a sealed wing of the Count&amp;apos;s Transylvanian castle, seemingly restrictive but yielding further avenues of secret passages and unexpected exits to the intrepid and timely explorer. Over the course of a few days you need to cultivate a familiarity with the layout of the castle and the nocturnal activities of its primary resident, who chooses to make midnight snacks of you rather than a main course. An unpredictable day/night cycle forces your hand, necessitating finding a reliable light source and some means of staying awake -- or else you awaken the next morning back in bed, your possessions pilfered by the kleptomaniacal creature of the night and your neck boasting irritated bite marks. Each day you must incrementally approach your goal of overcoming the Count, lest you wind up as one more dried-out apéritif.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Scott Adams</developer>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Adventure / Text / Adventure</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Creepy Corridors (Japan, USA).zip</path>
+		<name>Creepy Corridors</name>
+		<desc>Creepy Corridors is a maze game similar to Wizard of Wor, adventurer Sierra Smith has entered the catacombs of Creepy Corridors in search for treasures. The mazes are full of riches but there are also lots of creatures that will do all they can to protect it. That&amp;apos;s not enough to stop this adventurer though and it&amp;apos;s up to the player to help him out. Each level consists of four diamonds that the player has to pick up. At the same time he has to avoid getting killed by the monsters that wander around the corridors. To his help he has a gun that he can use to shoot the creatures as they get close. Once all the diamonds have been picked up, an exit will open up that takes the player to the next level. The exit will also open when the player has killed all the monsters before collecting the diamonds. The player has four lives at the start of the game and each time he collects all the diamonds of a level he earns an extra one. More and tougher enemies are encountered as the player progresses through the levels.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Sierra</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Crossfire (Europe).zip</path>
+		<name>Crossfire</name>
+		<desc>In this adaptation of the arcade game Targ your job is to defend your city from marauding alien beasts. You can simultaneously maneuver your craft and shoot in four directions while patrolling the regular grid of streets - the enemy has surrounded your city block, and attacks are coming in from all sides as the aliens swarm in with all guns blazing. To survive, you&amp;apos;ll have to blast your way out by darting in and out of the line of fire and taking down the assailants with your own volleys: once they&amp;apos;re all eliminated, you go forth to the next level, to face yet another wave.
+Ammunition is limited, and from time to time you&amp;apos;ll have to restock by picking up a fresh supply. Every level contains four bonus crystals: as time goes by, they emerge one-by-one to be picked up, and each is worth twice as much as the last. The game starts you off with three ships, though you get a fresh one for every 5000 points you score.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Sierra</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Crossfire (Japan, USA).zip</path>
+		<name>Crossfire</name>
+		<desc>In this adaptation of the arcade game Targ your job is to defend your city from marauding alien beasts. You can simultaneously maneuver your craft and shoot in four directions while patrolling the regular grid of streets - the enemy has surrounded your city block, and attacks are coming in from all sides as the aliens swarm in with all guns blazing. To survive, you&amp;apos;ll have to blast your way out by darting in and out of the line of fire and taking down the assailants with your own volleys: once they&amp;apos;re all eliminated, you go forth to the next level, to face yet another wave.
+Ammunition is limited, and from time to time you&amp;apos;ll have to restock by picking up a fresh supply. Every level contains four bonus crystals: as time goes by, they emerge one-by-one to be picked up, and each is worth twice as much as the last. The game starts you off with three ships, though you get a fresh one for every 5000 points you score.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Sierra</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Cyclon (World).zip</path>
+		<name>Cyclon</name>
+		<desc>Cyclon is a space-themed reflex game that is similar to Midway&amp;apos;s Space Zap. The object of the game is to survive as long as possible by defending your star base from enemy star cruisers and deadly satellites. The game has 99 levels of difficulty, and the player may begin at any level from 0-10.
+The player starts the game with three bases and will earn an additional one each time a level is completed. Additionally, any extra energy remaining at the end of each round will be converted to extra points. When all of the player&amp;apos;s star bases have been lost, the game is over.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Boone</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Dancing Bear, The (Japan, USA).zip</path>
+		<name>Dancing Bear, The</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Koala</publisher>
+		<genre>Educational</genre>
+	</game>
+	<game>
+		<path>./Deadly Duck (Europe).zip</path>
+		<name>Deadly Duck</name>
+		<desc>In Deadly Duck the player controls the titular character who must shoot his bill bullets at crabs, the bricks they drop, and dragonflies.
+Each level starts with eight crabs. The crabs grab bricks from the sides and try to drop them on the player-controlled duck. It is possible to shoot the crabs and the bricks as they fall, but if a brick lands on the duck, he dies. When a brick lands on an empty spot, it will stay on the pond for a moment, preventing the duck from moving horizontally.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Sirius</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Deadly Skies (Europe).zip</path>
+		<name>Deadly Skies</name>
+		<desc>In Deadly Skies you fly an attack helicopter against an array of military installations and anti-aircraft missile sites. Joystick controls allow you to move your chopper to track the targets below or to avoid the rapidly increasing volleys of fire from all around you.
+The obstacles you must overcome are asteroids, smart bombs, anti-aircraft missiles and even UFOs that are working hard to destroy you because you have been assigned to take out their missile bases.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Dragonfly</developer>
+		<publisher>Tronix</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Defender (World) (v1.1).zip</path>
+		<name>Defender</name>
+		<desc>Defender put players in charge of a ship sent to protect mankind from wave after wave of attacking alien forces.
+Armed with smart bombs and the ability to use hyperspace to move quickly around the planet, the player ship must fight against Bombers, Pods, Swarmers, Baiters, and Landers - that can capture the humanoids and transform them into deadly and relentless Mutants. Fail to save the humanoids from freefall or Mutant transformation, and the planet is destroyed.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Human Engineered Software</developer>
+		<publisher>Atarisoft</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Demon Attack (Europe).zip</path>
+		<name>Demon Attack</name>
+		<desc>Marooned on the ice planet Krybor, you watch legions of eerie creatures scream overhead.
+They hover ominously.
+Attack and destroy them - or be destroyed!
+Armed with your Laser Cannon, you confront the ultimate challenge: Survive!</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Imagic</developer>
+		<publisher>Imagic</publisher>
+		<genre>Shooter / Space Invaders Like / Shooter</genre>
+	</game>
+	<game>
+		<path>./Demon Attack (Japan, USA).zip</path>
+		<name>Demon Attack</name>
+		<desc>Marooned on the ice planet Krybor, you watch legions of eerie creatures scream overhead.
+They hover ominously.
+Attack and destroy them - or be destroyed!
+Armed with your Laser Cannon, you confront the ultimate challenge: Survive!</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Imagic</developer>
+		<publisher>Imagic</publisher>
+		<genre>Shooter / Space Invaders Like / Shooter</genre>
+	</game>
+	<game>
+		<path>./Dig Dug (Japan, USA).zip</path>
+		<name>Dig Dug</name>
+		<desc>Dig Dug is a 1-2 player arcade game in which you have to use your shovel to dig your way through the earth. Stopping you from doing this are two monsters, called Pooka and Fygar, who will continually chase you around. The only weapon that you carry is an air pump, which you can use to inflate the monsters to the point where they explode. (if you start to inflate them but stop doing so, the monsters will get turned back to their normal selves). Furthermore, rocks are scattered throughout the earth, and you can use these rocks to squash them. If the monsters do not find you for several seconds, they will eventually get turned into ghosts, which are able to walk through the earth. They are invincible and cannot be killed. From time to time, vegetables will appear in the center, and you can get these for points.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Namco</developer>
+		<publisher>Atari</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Donkey Kong (Japan, USA).zip</path>
+		<name>Donkey Kong</name>
+		<desc>O jogo se passa em uma série de plataformas, onde o jogador assume o papel de Mario, um encanador corajoso, em uma missão para resgatar sua amada, Pauline, sequestrada por Donkey Kong, um imenso gorila. O jogo é uma corrida contra o tempo, com Mario enfrentando obstáculos como barris, plataformas móveis e outros perigos enquanto tenta subir os níveis de uma construção cheia de desafios. O objetivo é alcançar Donkey Kong no topo da tela e salvar Pauline, mas o gorila vai lançar barris e outros obstáculos para impedir que Mario consiga salvar a donzela em perigo. Para ajudar a cumprir sua missão você deve encontrar itens especiais que te ajudarão a superar os desafios e alcançar a vitória.</desc>
+		<releasedate>19831201T000000</releasedate>
+		<developer>Nintendo</developer>
+		<publisher>Atari</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Dot Gobbler (Japan, USA) (Alt 1).zip</path>
+		<name>Dot Gobbler</name>
+		<desc>Try to gobble up the dots before the hungry ghosts catch you. Gobble one of the large power dots for added strength, and it&amp;apos;s your turn to chase the ghouls for extra bonus points. The player starts with 3 lives, and 1 is lost if a ghost catches them. Gobble all the dots, and move on to the next level.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>OEM</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Dot Gobbler (Japan, USA).zip</path>
+		<name>Dot Gobbler</name>
+		<desc>Try to gobble up the dots before the hungry ghosts catch you. Gobble one of the large power dots for added strength, and it&amp;apos;s your turn to chase the ghouls for extra bonus points. The player starts with 3 lives, and 1 is lost if a ghost catches them. Gobble all the dots, and move on to the next level.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>OEM</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Dragonfire (World).zip</path>
+		<name>Dragonfire</name>
+		<desc>The king&amp;apos;s treasures have been stolen! As the daring young prince, your goal is to recover them all. The treasures are being kept in various castles, each one guarded by a fire breathing dragon. Each level in the game has two parts; first you will need to cross the castle&amp;apos;s drawbridge. You will have to jump and duck the dragons fireballs as well as avoid flying arrows to reach the other side! In the second part you need to collect all of the treasures on the screen and make it to the exit while avoiding the dragon who runs across the bottom of the screen. The dragons on each level have different patterns of movement and firing, and as the levels progress will become faster and trickier.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Imagic</developer>
+		<publisher>Imagic</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Droids (World).zip</path>
+		<name>Droids</name>
+		<desc>In the vast, starless void beyond the Mnemos Nebula, your desperate struggle has restored some measure of control after the devastating effects of an ion storm. Just creeping along at sublight speed, you discover that your crew of droids has suffered phase inversion to their programming elements. Once friendly, helpful, and benign, they have become an all too real nemesis to your safety and control of the ship.
+The player controls a small character who can move in the cardinal directions, and fire in the direction they are facing. When a droid is shot, it dematerializes, and is teleported back to its cubicle. The goal is to repair, and then reactivate all of the ship&amp;apos;s systems. The player does this by touching a system, and then returning to the elevator shaft on the left of the screen to repower, and they touch the system again. The player has 3 minutes to reactivate all systems and move to a more challenging level with more or faster moving droids.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Solitare Group</developer>
+		<publisher>T.G. Software</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./E.T. - The Extra-Terrestrial (Europe) (Alt 1).zip</path>
+		<name>E.t. - The Extra Terrestrial</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Jans, H.</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./E.T. - The Extra-Terrestrial (Europe).zip</path>
+		<name>E.t. - The Extra Terrestrial</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Jans, H.</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./ExBASIC Level II (World) (Program).zip</path>
+		<name>ZZZ(notgame):Exbasic Level 2</name>
+	</game>
+	<game>
+		<path>./Face Maker (World) (Alt 1).zip</path>
+		<name>Face Maker</name>
+		<desc>Everyone&amp;apos;s mothers always say &amp;amp;quot;Don&amp;apos;t make those faces! They&amp;apos;ll stay like that!&amp;amp;quot; But now you have the chance to make the silliest looking faces anyone&amp;apos;s ever seen!
+Choose from a wide assortment of eyes, ears, noses, and mouths. Then make your newly created faces blink, wiggle their ears, wink, or razz you. You can even play a &amp;amp;quot;Simon Says..&amp;amp;quot; type game where your face will do some kind of action and you have to follow along!</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Educational</genre>
+	</game>
+	<game>
+		<path>./Face Maker (World).zip</path>
+		<name>Face Maker</name>
+		<desc>Everyone&amp;apos;s mothers always say &amp;amp;quot;Don&amp;apos;t make those faces! They&amp;apos;ll stay like that!&amp;amp;quot; But now you have the chance to make the silliest looking faces anyone&amp;apos;s ever seen!
+Choose from a wide assortment of eyes, ears, noses, and mouths. Then make your newly created faces blink, wiggle their ears, wink, or razz you. You can even play a &amp;amp;quot;Simon Says..&amp;amp;quot; type game where your face will do some kind of action and you have to follow along!</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Educational</genre>
+	</game>
+	<game>
+		<path>./Fast Eddie (Japan, USA).zip</path>
+		<name>Fast Eddie</name>
+		<desc>As Fast Eddie, you must go from floor to floor, collecting prizes.
+Up to two prizes will be on the screen at any one time on any floor but the top one. There are a max of ten prizes per screen. On each floor, a Sneaker stands or roams back and forth. You move to another floor or jump to avoid the Sneakers. On the top floor is High-Top, the tallest Sneaker.
+You have to get at least nine prizes. After you get the ninth, High-Top will be low enough to jump over. You then jump over him to get the key above him. Then it is on to the the next screen.
+You get ten points for the first prize, twenty for the second, and so on up to ninety points for prizes nine and ten. You don&amp;apos;t HAVE to get the tenth prize unless you want the extra ninety points.
+After every screen, you get an extra Eddie; up to a maximum of three in reserve.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Mark Turmell</developer>
+		<publisher>Sirius</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Final Orbit + Bumper Bash (Japan, USA) (Alt 1).zip</path>
+		<name>Final Orbit And Bumper Bash</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Sirius</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Final Orbit + Bumper Bash (Japan, USA).zip</path>
+		<name>Final Orbit And Bumper Bash</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Sirius</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Flipper 1.0 (Japan, USA).zip</path>
+		<name>Flipper 1.0</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Terminal Software</publisher>
+		<genre>Pinball</genre>
+	</game>
+	<game>
+		<path>./Fourth Encounter, The (World).zip</path>
+		<name>Fourth Encounter, The</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Thorn EMI Computer Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Frogger (Japan, USA).zip</path>
+		<name>Frogger</name>
+		<desc>Your task in this arcade game is to guide a frog across a treacherous road and river, and to safety at the top of the screen. Both these sections are fraught with a variety of hazards, each of which will kill the frog and cost you a life if contact is made.
+The road is full of cars and trucks, at variable speeds. The river water itself is fatal, as are the snakes which hover within on later levels. Frogger must use the arrangement of logs, turtles (which are only there for a short time) and alligators (but stay away from their faces), and then jump into one of the open home-cells, ideally one containing a fly for extra points. Once all holes have been filled, you move onto the next, harder, level.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Parker Brothers</developer>
+		<publisher>Parker Brothers</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Fun with Music (World).zip</path>
+		<name>Fun With Music</name>
+		<desc>The player can review or create their own music selection by setting tempo, value, and notes on a music graph. After they&amp;apos;ve created their musical composition, they can enter a game where they move a conductor vertically, as they try to follow the horizontally scrolling notes on the screen. If they miss too many notes, or are caught by a chasing dog, they lose a life.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Bob Campbell</developer>
+		<publisher>Epyx</publisher>
+		<genre>Educational</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Galaxian (World).zip</path>
+		<name>Galaxian</name>
+		<desc>Galaxian is a shoot &amp;apos;em up where the player is at the bottom of the screen and controls a spaceship called &amp;amp;quot;Galaxip&amp;amp;quot; with the aim of eliminating aliens. The enemies appear in formation at the top of the screen with two escort ships. The player moves left and right to aim at an alien, then shoots a bullet and the alien he meets is killed. The aliens are classified as drones, emissaries, hornets, and commanders, with those higher up the screen scoring more points if destroyed. At set intervals, an enemy moves towards you on the screen and escorts a bomber.The Galaxip can only fire a single shot on the screen and must wait until it reaches the top before it can fire another.
+The enemy&amp;apos;s movement increases as the game progresses along with the number of shots the enemies fire.</desc>
+		<releasedate>19840601T000000</releasedate>
+		<developer>Namco</developer>
+		<publisher>Atarisoft</publisher>
+		<genre>Shooter / Space Invaders Like / Shooter</genre>
+	</game>
+	<game>
+		<path>./Garden Wars (Japan, USA) (Alt 1).zip</path>
+		<name>Garden Wars</name>
+		<desc>Garden Wars is a fast paced, single-screen 8-way maze shooter, similar to Berzerk. Your goal? Earn as many points as possible by shooting and collecting stuff in a static, fixed-screen maze.
+However, the game is original due to the variety of on-screen stuff. There are some monsters which you need to shoot, and which will kill you. There are flashing items you need to pick up (for points only); if you accidentally shoot them (which will happen due to the speed of the game), they will disappear and reappear elsewhere. Finally, there are small yellow spider eggs which, if not destroyed, will hatch small yellow spiders, and these spiders will, if not destroyed, finally evolve into blue spiders, which you cannot destroy, only paralyze for a while.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Rick Madge</developer>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Garden Wars (Japan, USA).zip</path>
+		<name>Garden Wars</name>
+		<desc>Garden Wars is a fast paced, single-screen 8-way maze shooter, similar to Berzerk. Your goal? Earn as many points as possible by shooting and collecting stuff in a static, fixed-screen maze.
+However, the game is original due to the variety of on-screen stuff. There are some monsters which you need to shoot, and which will kill you. There are flashing items you need to pick up (for points only); if you accidentally shoot them (which will happen due to the speed of the game), they will disappear and reappear elsewhere. Finally, there are small yellow spider eggs which, if not destroyed, will hatch small yellow spiders, and these spiders will, if not destroyed, finally evolve into blue spiders, which you cannot destroy, only paralyze for a while.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Rick Madge</developer>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Ghost Manor (Japan, USA).zip</path>
+		<name>Ghost Manor</name>
+		<desc>Your friend is trapped inside Ghost Manor! There are five different screens you need to get past before you can rescue your friend from the top floor of the manor. The game begins in the graveyard outside the manor; here you play tag with a friendly rainbow ghost or skeleton which will supply you with spears you can fire at enemies. In the second screen, you approach the guarded entrance of the manor. You need to shoot all of the enemies blocking the entrance. The third and fourth screens take place inside the manor. There is a moving wall on each of these floors which is deadly to the touch, so be careful! The final screen is the top floor of the manor where your friend is being held captive. Dracula guards this floor, and using the crosses you collected earlier you need to repel him into a prison and free your friend. You must complete all of this in four minutes or less! You can play the game as either a boy or a girl, and four different skill levels are available.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Jonathan Creighton</developer>
+		<publisher>Xonox</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Gold Fever (World).zip</path>
+		<name>Gold Fever</name>
+		<desc>Gold Fever! is an action game with platform elements in which the player controls a miner searching for gold. At the beginning of the game the miner is at the uppermost tiers of the mine. Scattered around the five levels of the mine are little piles of gold. The goal is to move towards them and pick them up. To move the miner safely from level to level the player steers him up or down the vertical shafts in the floors. There are complications, such as runaway ore carts, which interfere with the miner&amp;apos;s progress by knocking him down. Three collisions and the player is out of miners, ending the game. The miner will be able to jump over the obstructions if the player times the jumps perfectly. This adds from 30 to 40 points to the player&amp;apos;s score. If the miner can cross a chasm by running across a boxcar, he earns another 20 points.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Corey Ostman</developer>
+		<publisher>Tronix</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Gorf (Japan, USA).zip</path>
+		<name>Gorf</name>
+		<desc>The player controls a spaceship that can move left, right, up and down around the lower third of the screen. The ship can fire a single shot (called a &amp;amp;quot;quark laser&amp;amp;quot; in this game), which travels vertically up the screen. Unlike similar games, where the player cannot fire again until the existing shot has disappeared, the player can choose to fire another shot at any time; if the previous shot is still on screen, it disappears.
+Gorf consists of five distinct &amp;amp;quot;missions&amp;amp;quot;, each with its own patterns of enemies. The central goal of each mission is to destroy all enemies in that wave, which takes the player to the next mission. Successfully completing all five missions will increase the player&amp;apos;s rank and loop back to the first mission, where play continues on a higher difficulty level. The game continues until the player loses all their lives. The player can advance through the ranks of Space Cadet, Space Captain, Space Colonel, Space General, Space Warrior, and Space Avenger, with a higher difficulty level at each rank. Along the way, a robotic voice heckles and threatens the player, often calling the player by their current rank (for example, &amp;amp;quot;Some galactic defender you are, Space Cadet!&amp;amp;quot;). Some versions also display the player&amp;apos;s current rank via a series of lit panels in the cabinet.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Gridrunner (Europe).zip</path>
+		<name>Gridrunner</name>
+		<desc>The game is similar to the Atari game Centipede, in which the player controls a green ship, the Gridrunner, at the bottom and shoots at enemies which zigzag down from the top. The player must also avoid pulses emitted by the X-Y zappers which patrol the edges of the grid. The game has twenty waves of enemies to complete.
+The player controls a small, constantly firing, ship that can be steered around the whole of the playfield with swipes of the iOS touchscreen. Various enemies appear on the playfield and will attack the player&amp;apos;s ship. The game is divided into a number of levels (or grids) with set patterns of enemy attack on each grid. At the end of each level a bonus life is awarded and the next grid begins. To aid the player shooting certain enemies will release spinning coloured disks that increase the player&amp;apos;s attacking powers, these power-ups are short-lived but collecting multiple disks will increase the potency and/or duration of the power-up. More enemy types are introduced as the player moves through the levels of the game, enemies also become more dangerous as the game progresses. The game can be played in Pure or Casual mode. In Pure mode the player has to start at the first level and progress through each level consecutively until all his lives are lost, after level 4 and every 4th level thereafter the game will create a save point. In Casual mode the player can resume the game at any of the save points he has created when playing in Pure mode with his score and lives set to his best performance at that point. Pure and Casual modes have separate high score tables.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Jeff Minter</developer>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Gridrunner (Japan, USA).zip</path>
+		<name>Gridrunner</name>
+		<desc>The game is similar to the Atari game Centipede, in which the player controls a green ship, the Gridrunner, at the bottom and shoots at enemies which zigzag down from the top. The player must also avoid pulses emitted by the X-Y zappers which patrol the edges of the grid. The game has twenty waves of enemies to complete.
+The player controls a small, constantly firing, ship that can be steered around the whole of the playfield with swipes of the iOS touchscreen. Various enemies appear on the playfield and will attack the player&amp;apos;s ship. The game is divided into a number of levels (or grids) with set patterns of enemy attack on each grid. At the end of each level a bonus life is awarded and the next grid begins. To aid the player shooting certain enemies will release spinning coloured disks that increase the player&amp;apos;s attacking powers, these power-ups are short-lived but collecting multiple disks will increase the potency and/or duration of the power-up. More enemy types are introduced as the player moves through the levels of the game, enemies also become more dangerous as the game progresses. The game can be played in Pure or Casual mode. In Pure mode the player has to start at the first level and progress through each level consecutively until all his lives are lost, after level 4 and every 4th level thereafter the game will create a save point. In Casual mode the player can resume the game at any of the save points he has created when playing in Pure mode with his score and lives set to his best performance at that point. Pure and Casual modes have separate high score tables.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Jeff Minter</developer>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Handy Toolkit (Netherlands) (Program).zip</path>
+		<name>ZZZ(notgame):Handy Toolkit</name>
+	</game>
+	<game>
+		<path>./HesMon (World) (v1.1) (Alt 1) (Program).zip</path>
+		<name>ZZZ(notgame):Hesmon</name>
+	</game>
+	<game>
+		<path>./HesMon (World) (v1.1) (Program).zip</path>
+		<name>ZZZ(notgame):Hesmon</name>
+	</game>
+	<game>
+		<path>./HesWriter (World) (v1.1) (Program).zip</path>
+		<name>ZZZ(notgame):Heswriter</name>
+	</game>
+	<game>
+		<path>./Hires Toolkit (World) (SYS 45056) (Program).zip</path>
+		<name>ZZZ(notgame):Hires Toolkit</name>
+	</game>
+	<game>
+		<path>./Home Babysitter (World).zip</path>
+		<name>Home Babysitter</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Educational</genre>
+	</game>
+	<game>
+		<path>./Household Finance (World) (Program).zip</path>
+		<name>ZZZ(notgame):Household Finance</name>
+	</game>
+	<game>
+		<path>./IFR (Flight Simulator) (World) (Alt 1).zip</path>
+		<name>Ifr - Flight Simulator</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Academy Software</publisher>
+		<genre>Simulation</genre>
+	</game>
+	<game>
+		<path>./IFR (Flight Simulator) (World).zip</path>
+		<name>Ifr - Flight Simulator</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Academy Software</publisher>
+		<genre>Simulation</genre>
+	</game>
+	<game>
+		<path>./In the Chips (Japan, USA).zip</path>
+		<name>In The Chips</name>
+		<desc>A business simulator which puts you in control of a Silicon Valley software firm: you&amp;apos;ve invested $100,000 in cash in the business, and now you get to call the shots. Your goal is to expand your share of the computer software market while striving against a competing company (run by the computer or by another human player).
+Each turn represents a fiscal quarter, and both companies set up a business strategy. This is done by walking your character between the company&amp;apos;s various buildings: at R&amp;amp;D, development budget is assigned for up to five potential products (games, judging by their titles). Stock levels are set at Manufacturing, and retail prices are adjusted in the Sales office. Then there&amp;apos;s Advertising, which will (literally) reach out its hand for budget.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Creative Software</developer>
+		<publisher>Creative Software</publisher>
+		<genre>Strategy</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Jawbreaker II (Europe).zip</path>
+		<name>Jawbreaker 2</name>
+		<desc>You have a screen with five horizontal levels. There are dots, candies, if you will, on each level. You must eat all the candies to get a teeth brushing and advance to the next, harder, level. Also on each level are happy faces. They are happy to knock your teeth out, which they will do if you touch them. This will lose you a life. When all lives are lost, the game is over.
+On occasion, a lollipop will appear in the center of the maze. This grants extra points. On the four corners are special dots that, when eaten, will change the color of the maze, allowing you to eat the happy faces for a short time. The maze color will change again, briefly, before returning to normal, as a warning. To move from level to level, there are moving openings on the levels. Be careful not to get trapped with a happy face with no way out.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Chuck Bueche</developer>
+		<publisher>Sierra</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Jawbreaker II (Japan, USA).zip</path>
+		<name>Jawbreaker 2</name>
+		<desc>You have a screen with five horizontal levels. There are dots, candies, if you will, on each level. You must eat all the candies to get a teeth brushing and advance to the next, harder, level. Also on each level are happy faces. They are happy to knock your teeth out, which they will do if you touch them. This will lose you a life. When all lives are lost, the game is over.
+On occasion, a lollipop will appear in the center of the maze. This grants extra points. On the four corners are special dots that, when eaten, will change the color of the maze, allowing you to eat the happy faces for a short time. The maze color will change again, briefly, before returning to normal, as a warning. To move from level to level, there are moving openings on the levels. Be careful not to get trapped with a happy face with no way out.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Chuck Bueche</developer>
+		<publisher>Sierra</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Jelly Monsters (Japan, USA).zip</path>
+		<name>Jelly Monsters</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Jungle Hunt (Japan, USA).zip</path>
+		<name>Jungle Hunt</name>
+		<desc>Jungle Hunt features four unique adventures, each repeated with increased difficulty. If you don&amp;apos;t survive these adventures, not only will you lose your life, but also that of the lovely Penelope, who has been captured by cannibals!
+The first part puts your Tarzan skills to the test: can you swing on the vines without plunging into the void? The second part pits you against a gang of nasty crocodiles in a mighty river. Luckily, you&amp;apos;ve got a knife to defend yourself. In the third part, you have to tackle boulders of different sizes. Once you&amp;apos;ve overcome all these dangers, you still have to face the fearsome cannibal, armed with a fearsome spear. Can you defeat him and save the beautiful Penelope?</desc>
+		<releasedate>19840601T000000</releasedate>
+		<developer>Taito</developer>
+		<publisher>Atarisoft</publisher>
+		<genre>Platform / Run &amp;amp; Jump Scrolling / Platform</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Jupiter Lander (Japan, USA).zip</path>
+		<name>Jupiter Lander - Vic Super Lander</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./K-Razy Antiks (Europe).zip</path>
+		<name>K-razy Antiks</name>
+		<desc>The player controls a white ant, who must infiltrate an enemy ant hill to defeat the other 3 ants. The player and enemy ants have the ability to lay eggs, and if they are killed, they will rehatch with a new egg. If the player is killed when no viable egg is available, it is game over. The goal is to have all 3 enemy ants killed by environmental dangers, while also eliminating the eggs they lay, so that they don&amp;apos;t respawn.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>K-Byte</developer>
+		<publisher>CBS Software</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./K-Star Patrol (Europe).zip</path>
+		<name>K-star Patrol</name>
+		<desc>The goal is to lead the player&amp;apos;s squadron of 8 starships through 10 sectors under alien control. The player controls a small vessel that moves vertically on the left of the screen, and fires to the right. Behind the player is their 8 wingmen, who must be protected from alien attack. The player tries to destroy incoming alien vessels before they reach their wingmen and destroy them. The player can briefly activate a shield to protect these rear ships. The player starts the game armed with 3 High Amplitude Photon Neutralizer Bomb, which will destroy all enemies on the screen, and the player gains 1 per sector completed. The player must also watch out for the Intergalactic Leech, which can not be destroyed, but only deterred by shooting at it. If the leech latches onto the player, they can no longer fire until they release a Photon Neutralizer Bomb. If the player is hit, the lead position is taken over by one of the wingmen. If all wingmen are lost, and the player is hit, it&amp;apos;s game over.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>K-Byte</developer>
+		<publisher>CBS Software</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Kids on Keys (World).zip</path>
+		<name>Kids On Keys</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Educational</genre>
+	</game>
+	<game>
+		<path>./Kindercomp (World).zip</path>
+		<name>Kindercomp</name>
+		<desc>An early learning game for kids aged 3-8. This program is a collection of 6 learning games:
+Draw, Scribble, Names, Sequence, Letters and Match.
+KinderComp helps children improve their reading and counting skills as well as familiarizing them with the computer keyboard.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Doug Davis</developer>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Educational</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Lazer Zone (World).zip</path>
+		<name>Laser Zone</name>
+		<desc>One of Jeff Minter&amp;apos;s early eighties shoot&amp;apos;em&amp;apos;ups in his typical frantical style, Laser Zone has you controlling not one, but two &amp;amp;quot;zone gunners&amp;amp;quot; in a constrained playfield. Controlled with only one joystick, you move one zone gunner on a vertical wall and one at the bottom. Wave upon wave of nasties come into the zone, and must be shot down before they reach either wall, where neither gun can reach them and they advance toward you. You can try to escape perpetually, since your movements wrap around the screen borders, at least until another enemy has reached your wall, but it is better to use up one of your electro bolts that will erase everything on the screen.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Jeff Minter</developer>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Lode Runner (World).zip</path>
+		<name>Lode Runner</name>
+		<desc>The Bungeling Empire has stolen a huge cache of gold from its rightful owners, and your mission is to infiltrate its treasury and recapture it. This entails progressing through 150 screens of platforms, ladders and ropes.
+The Empire has sent robotic guards down to protect the gold, and contact with any of these will cost you a life. Your method of escaping them is to press fire to dig a hole in their line of movement, thus causing them to fall in briefly, allowing you to move across the gap safely. Once all the gold has been collected, a ladder allowing you to move onto the next screen is added. Completing these screens often requires forward planning and precision.
+This was one of the earliest games to include a level editor, allowing the creation of new level designs with no programming skill.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Douglas E. Smith</developer>
+		<publisher>Brøderbund Software</publisher>
+		<genre>Platform / Platform / Run &amp;amp; Jump</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Lunar Leeper (Japan, USA).zip</path>
+		<name>Lunar Leeper</name>
+		<desc>In this game, you must guide your spaceship around while picking up hostages located on the surface, and bring them to safety. Your task becomes difficult by lunar leepers who leap up and try to grab you or the hostages that are picked up by your ship.
+If you approach a hostage while a leeper is nearby, the leeper will keep walking toward them until they are killed. If you are grabbed by a leeper, you lose a life. You can shoot at the leepers, but the catch is that you cannot shoot at them while they are on the surface, and you have limited ammo. You also have limited fuel, and if you are half-empty, you must refill at the gas depot in order to continue.
+In between levels, you enter a cavern where you must find a huge floating object. You must then shoot out its core to proceed to the next difficult level.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Chuck Bueche</developer>
+		<publisher>Sierra</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Mastertype (World).zip</path>
+		<name>Mastertype</name>
+		<desc>MasterType is an educational game that teaches the player how to type with the keyboard. In the game, the MasterType is a powerful wizard who is helping the player defending his command ship by using his laser-like force. The command ship is stationed in the center of the screen and from each corner of the screen, missiles are launched toward the ship. In each corner of the screen, there is a word and by successfully typing in these words the wizard uses his force to zap the missiles. The command ship has four areas and when an a</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Bruce Zweig</developer>
+		<publisher>Brøderbund Software</publisher>
+		<genre>Educational</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Maze (Japan, USA) (Alt 1).zip</path>
+		<name>Maze</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+	</game>
+	<game>
+		<path>./Maze (Japan, USA).zip</path>
+		<name>Maze</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+	</game>
+	<game>
+		<path>./Medieval Joust (World) (Alt 1).zip</path>
+		<name>Medieval Joust</name>
+		<desc>Two armored riders race towards each other with their lances draw. The distance until contact is displayed at the top of the screen. As the riders approach, the opponents appear larger in the displays at bottom of the screen. The player controls their lance, represented by a target on the opponent&amp;apos;s screen, while the opponent tracks them with their shield. The goal is to reposition the target to an undefended part of their opponent&amp;apos;s body at the time of contact, scoring higher points for a better hit. The computer also scores points for hits on the player. At higher levels the lance target becomes less responsive. The first player to reach 100 points is the victor. The player receives a Vile Varlet score for the number of opponents defeated in a row.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Thorn EMI Computer Software</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Medieval Joust (World).zip</path>
+		<name>Medieval Joust</name>
+		<desc>Two armored riders race towards each other with their lances draw. The distance until contact is displayed at the top of the screen. As the riders approach, the opponents appear larger in the displays at bottom of the screen. The player controls their lance, represented by a target on the opponent&amp;apos;s screen, while the opponent tracks them with their shield. The goal is to reposition the target to an undefended part of their opponent&amp;apos;s body at the time of contact, scoring higher points for a better hit. The computer also scores points for hits on the player. At higher levels the lance target becomes less responsive. The first player to reach 100 points is the victor. The player receives a Vile Varlet score for the number of opponents defeated in a row.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Thorn EMI Computer Software</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Menagerie (World) (Alt 1).zip</path>
+		<name>Menagerie</name>
+		<desc>Maneuver your flea through swamps where deadly spiders are found.
+Bounce it on one of the animals of the menagerie which move for the final race in the desert.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Menagerie (World) (Alt 2).zip</path>
+		<name>Menagerie</name>
+		<desc>Maneuver your flea through swamps where deadly spiders are found.
+Bounce it on one of the animals of the menagerie which move for the final race in the desert.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Menagerie (World).zip</path>
+		<name>Menagerie</name>
+		<desc>Maneuver your flea through swamps where deadly spiders are found.
+Bounce it on one of the animals of the menagerie which move for the final race in the desert.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Meteor Run (Europe).zip</path>
+		<name>Meteor Run</name>
+		<desc>The player controls a small spaceship which can move in all directions, and fires horizontally to the right. The player must shoot incoming purple alien ships while avoiding red asteroids. A small map shows the location of incoming vessels. The player starts with 3 vessels.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Roger L. Merritt</developer>
+		<publisher>UMI</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Mine Madness (Japan, USA).zip</path>
+		<name>Mine Madness</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Thorn EMI Computer Software</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Miner 2049'er (Europe) (Alt 1).zip</path>
+		<name>Miner 2049er</name>
+		<desc>You play the part of Bounty Bob, and it is your mission to explore every inch of an abandoned mine. As you walk over floor sections in the mine, the floor will change color. When all of the floor sections have been changed in color, you can move on to the next, more challenging level. To reach all of the floor sections, you will need to figure out how to get there.
+You can jump (be careful not to fall too far though, or you will be squished), climb up and down ladders, and use different transportation devices that can be found on the levels (such as an elevator, slides, a springboard, or a cannon). Wandering around the mine are numerous radioactive creatures which get in Bounty Bob&amp;apos;s way. Also scattered throughout the mines are various artifacts left behind; if Bounty Bob collects one of these, the creatures will temporarily become vulnerable. If Bounty Bob runs into one of the creatures in this state the creature will be destroyed, but if he runs into a creature while it is glowing Bounty Bob will be destroyed.</desc>
+		<releasedate>19840101T000000</releasedate>
+		<developer>Big Five Software</developer>
+		<publisher>Reston Publishing Company</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Miner 2049'er (Europe).zip</path>
+		<name>Miner 2049er</name>
+		<desc>You play the part of Bounty Bob, and it is your mission to explore every inch of an abandoned mine. As you walk over floor sections in the mine, the floor will change color. When all of the floor sections have been changed in color, you can move on to the next, more challenging level. To reach all of the floor sections, you will need to figure out how to get there.
+You can jump (be careful not to fall too far though, or you will be squished), climb up and down ladders, and use different transportation devices that can be found on the levels (such as an elevator, slides, a springboard, or a cannon). Wandering around the mine are numerous radioactive creatures which get in Bounty Bob&amp;apos;s way. Also scattered throughout the mines are various artifacts left behind; if Bounty Bob collects one of these, the creatures will temporarily become vulnerable. If Bounty Bob runs into one of the creatures in this state the creature will be destroyed, but if he runs into a creature while it is glowing Bounty Bob will be destroyed.</desc>
+		<releasedate>19840101T000000</releasedate>
+		<developer>Big Five Software</developer>
+		<publisher>Reston Publishing Company</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Mission Impossible Adventure (World) (SYS 32592).zip</path>
+		<name>Mission Impossible</name>
+		<desc>This is adventure #3 in Scott Adam&amp;apos;s text adventure series. It takes place in a nuclear power plant. You must race against time to fulfill your mission or the reactor may be doomed. You use one or two word commands to move around and manipulate objects.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Adventure</genre>
+	</game>
+	<game>
+		<path>./Mole Attack (Japan, USA) (Alt 1).zip</path>
+		<name>Mole Attack</name>
+		<desc>Moles pop up from nine holes, and the player has 60 seconds to send them fleeing back underground by bopping them on the head with a hammer.[1] Players can use joystick or the keyboard to position the hammer</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Mole Attack (Japan, USA).zip</path>
+		<name>Mole Attack</name>
+		<desc>Moles pop up from nine holes, and the player has 60 seconds to send them fleeing back underground by bopping them on the head with a hammer.[1] Players can use joystick or the keyboard to position the hammer</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Money Wars (Japan, USA) (Alt 1).zip</path>
+		<name>Money Wars</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Money Wars (Japan, USA) (Alt 2).zip</path>
+		<name>Money Wars</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Money Wars (Japan, USA) (Alt 3).zip</path>
+		<name>Money Wars</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Money Wars (Japan, USA).zip</path>
+		<name>Money Wars</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Monster Maze (World).zip</path>
+		<name>Monster Maze</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Creative Software</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+	</game>
+	<game>
+		<path>./Moon Patrol (Japan, USA).zip</path>
+		<name>Moon Patrol</name>
+		<desc>Moon Patrol is often credited with the introduction of parallax scrolling in side-scrolling video games. Taito&amp;apos;s Jungle King side-scroller, released the same year as Moon Patrol, also uses parallax scrolling.
+The player takes the role of a Luna City police officer assigned to Sector Nine, the home of the &amp;amp;quot;toughest thugs in the galaxy&amp;amp;quot;. The player controls a Moon buggy that travels over the Moon&amp;apos;s surface, viewing it from the side as it moves towards the right side of the screen. While driving it, obstacles such as craters and mines must be avoided, and various enemies such as UFOs from above and tanks on the ground must be shot down.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Irem</developer>
+		<publisher>Atarisoft</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Mosquito Infestation (Europe).zip</path>
+		<name>Mosquito Infestation</name>
+		<desc>The player moves a can of bug spray on the screen, and tries to kill mosquitoes before they reach their arm. If a mosquito makes it to the arm, the player&amp;apos;s blood pressure begins to drop. The player has limited bug spray in their can, and must refill from the tube in the center of the screen. If the blood pressure drops too low, it&amp;apos;s game over.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Tom Griner</developer>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Motocross Racer (Japan, USA).zip</path>
+		<name>Motocross Racer</name>
+		<desc>Motocross Racer is a bike racing game where you need to race through three different scenes in the shortest amount of time possible. Each scene takes place in a different location with a different perspective. First you will race through the desert with a 3-D behind the bike point of view. Rocks, cacti, scorpions, and other obstacles should be avoided or you&amp;apos;ll crash and lose valuable time. Next you&amp;apos;ll race a winding path uphill through the woods. This section has a top down view, and you&amp;apos;ll lose time if you wander off the track or crash into obstacles. The final segment of the race takes place on the beach with a side scrolling point of view. Various obstacles and other racers will all get in your way here! If you crash too many times, or take too long the game will be over.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Xonox</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Mountain King (Japan, USA).zip</path>
+		<name>Mountain King</name>
+		<desc>Deep within a multi platformed diamond mine is a valuable crown. Your goal is to locate and retrieve the crown, then make it to the top of the mine alive! There are several steps that need to be completed before you can retrieve the crown. First you need to collect enough diamonds to earn 1,000 points. After you have enough points, you need to locate the flame spirit which is hidden somewhere within the mine. Since the mine is rather dark, you carry a flashlight with you which can be used to locate objects (such as treasure chests full of diamonds and the flame spirit.) Once you have the flame spirit, you need to find the entrance to the temple the crown is in. Offer the flame spirit to the skull spirit guarding the entrance, and you can get in and take the crown. Once you have the crown, you need to make it to the top of the mine before time runs out. To make this task more challenging, numerous cave bats fly around which can steal the crown. If this happens, you need to begin again!</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Douglas D. Dragin</developer>
+		<publisher>Beyond</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Ms. Pac-Man (Japan, USA).zip</path>
+		<name>Ms. Pac-man</name>
+		<desc>In 1982, a sequel to Pac-Man was introduced in the form of his girlfriend, Ms. Pac-Man. This sequel continued on the original gameplay, but added new features to keep the title fresh.
+Ms. Pac-Man attempts to clear four various and challenging mazes filled with dots and ever-moving bouncing fruit while avoiding Inky, Blinky, Pinky and Sue. One touch from any of these ghosts means a loss of life for Ms. Pac-Man.
+Ms. Pac-Man can turn the tables on her pursuers by eating one of the four Energizers located within the maze. During this time, the ghosts turn blue, and Ms. Pac-Man can eat them for bonus points. The Energizer power only lasts for a limited amount of time, as the ghost&amp;apos;s eyes float back to their center box, and regenerate to chase after Ms. Pac-Man again.
+Survive a few rounds of gameplay, and the player will be treated to humorous intermissions showing the growing romantic relationship between Pac-Man and Ms. Pac-Man, leading all the way up to the arrival of &amp;amp;quot;Junior&amp;amp;quot;.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>General Computer Corporation</developer>
+		<publisher>Atarisoft</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+	</game>
+	<game>
+		<path>./Mutant Herd (Europe) (Alt 1).zip</path>
+		<name>Mutant Herd</name>
+		<desc>Mutant Herd starts like an usual arcade game: a powerhouse in the middle screen, monsters which want to destroy it and two laser beams (one horizontally and one vertically) at the player&amp;apos;s disposal. Those laser beams act more like moveable walls because they don&amp;apos;t destroy monsters, but push them back. They disappear for good when they are pushed outside the screen, but retaliation swiftly comes from the other side. The end goal is to destroy the monster queen&amp;apos;s burrow to stop the attacks.
+Besides monsters, there is also a friendly creature on the screen: the monster slayer. It must be guided towards the burrow entrances with the laser beams. Then the screen changes to a side view: a big ladder which leads to eight horizontal levels. The player controls the monster slayer directly towards the lower floor and needs to plant a bomb to destroy five monster eggs while avoiding falling rocks and the monster queen which moves around the levels.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Thorn EMI Computer Software</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Mutant Herd (Europe).zip</path>
+		<name>Mutant Herd</name>
+		<desc>Mutant Herd starts like an usual arcade game: a powerhouse in the middle screen, monsters which want to destroy it and two laser beams (one horizontally and one vertically) at the player&amp;apos;s disposal. Those laser beams act more like moveable walls because they don&amp;apos;t destroy monsters, but push them back. They disappear for good when they are pushed outside the screen, but retaliation swiftly comes from the other side. The end goal is to destroy the monster queen&amp;apos;s burrow to stop the attacks.
+Besides monsters, there is also a friendly creature on the screen: the monster slayer. It must be guided towards the burrow entrances with the laser beams. Then the screen changes to a side view: a big ladder which leads to eight horizontal levels. The player controls the monster slayer directly towards the lower floor and needs to plant a bomb to destroy five monster eggs while avoiding falling rocks and the monster queen which moves around the levels.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Thorn EMI Computer Software</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Number Crunch (Japan, USA).zip</path>
+		<name>Number Crunch</name>
+		<desc>The player controls the Counterpillar, who attempts to eat numbers and math symbols while avoiding bombs. The goal is to complete the math equations displayed at the bottom of the screen. The player can be hit by 3 bombs before it&amp;apos;s game over.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Gregory Carbonaro</developer>
+		<publisher>Spectravision</publisher>
+		<genre>Educational</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Number Nabber, Shape Grabber (Japan, USA).zip</path>
+		<name>Number Nabber And Shape Grabber</name>
+		<desc>The player controls a small character with a long prehensile tongue that burrows about underground trying to grab numbers or shapes. The goal is to complete mathematical formulas or create similar shapes as shown at the top of the screen. Each number, shape, or operation caught is individually placed in a slot at the top of the screen. Once the two sides balance, the player eats an &amp;apos;equals&amp;apos; sign to complete the problem. A small monster moves about the screen that will send the player back to the center of the screen if it catches the player. Both Number Nabber and Shape Grabber have four levels of difficulty.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Educational</genre>
+	</game>
+	<game>
+		<path>./Omega Race (Japan, USA).zip</path>
+		<name>Omega Race</name>
+		<desc>The Omegans, the most feared and respected star warriors throughout the galaxy, have come to Earth to challenge you to their legendary OMEGA RACE! Grab hold of your Booster-Grip and speed your Fighter around the perimeters of the mysterious cosmic arena. Ricochet off walls to outmaneuver and vaporize Omegan Droid Ships and Command Ships and avoid the deadly Photon Mines. Endurance, skill and luck are what you&amp;apos;ll need to clear the arena and destroy the madly-spinning Death Ship! But don&amp;apos;t get too confident, hotshot. The Omegans waste no time in sending new challenges your way. This is one race that never ends!</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Commodore Business Machines</developer>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Outworld (Europe).zip</path>
+		<name>Outworld</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>UMI</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Outworld (Japan, USA).zip</path>
+		<name>Outworld</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>UMI</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Pac-Man (World) (Alt 1).zip</path>
+		<name>Pac-man</name>
+		<desc>One of the most popular and influential games of the 1980&amp;apos;s, Pac-Man stars a little, yellow dot-muncher who works his way around to clear a maze of the various dots and fruit which inhabit the board.
+Pac-Man&amp;apos;s goal is continually challenged by four ghosts: The shy blue ghost Bashful (&amp;amp;quot;Inky&amp;amp;quot;), the trailing red ghost Shadow (&amp;amp;quot;Blinky&amp;amp;quot;), the fast pink ghost Speedy (&amp;amp;quot;Pinky&amp;amp;quot;), and the forgetful orange ghost Pokey (&amp;amp;quot;Clyde&amp;amp;quot;). One touch from any of these ghosts means loss of a life for Pac-Man.
+Pac-Man can turn the tables on his pursuers by eating one of the four Power-Pills located around the maze. During this time, the ghosts turn blue, and Pac-Man can eat them for bonus points. This only lasts for a limited amount of time as the ghosts&amp;apos; eyes float back to their center box and regenerate to chase after Pac-Man again.
+Survive a few rounds of gameplay, and be treated to humorous intermissions starring Pac-Man and the ghosts</desc>
+		<releasedate>19810101T000000</releasedate>
+		<developer>HAL Laboratory</developer>
+		<publisher>Commodore Business Machines</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Pac-Man (World).zip</path>
+		<name>Pac-man</name>
+		<desc>One of the most popular and influential games of the 1980&amp;apos;s, Pac-Man stars a little, yellow dot-muncher who works his way around to clear a maze of the various dots and fruit which inhabit the board.
+Pac-Man&amp;apos;s goal is continually challenged by four ghosts: The shy blue ghost Bashful (&amp;amp;quot;Inky&amp;amp;quot;), the trailing red ghost Shadow (&amp;amp;quot;Blinky&amp;amp;quot;), the fast pink ghost Speedy (&amp;amp;quot;Pinky&amp;amp;quot;), and the forgetful orange ghost Pokey (&amp;amp;quot;Clyde&amp;amp;quot;). One touch from any of these ghosts means loss of a life for Pac-Man.
+Pac-Man can turn the tables on his pursuers by eating one of the four Power-Pills located around the maze. During this time, the ghosts turn blue, and Pac-Man can eat them for bonus points. This only lasts for a limited amount of time as the ghosts&amp;apos; eyes float back to their center box and regenerate to chase after Pac-Man again.
+Survive a few rounds of gameplay, and be treated to humorous intermissions starring Pac-Man and the ghosts</desc>
+		<releasedate>19810101T000000</releasedate>
+		<developer>HAL Laboratory</developer>
+		<publisher>Commodore Business Machines</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Personal Finance (World) (Program).zip</path>
+		<name>ZZZ(notgame):Personal Finance</name>
+	</game>
+	<game>
+		<path>./PET Loader (Europe) (Program).zip</path>
+		<name>ZZZ(notgame):Pet Loader</name>
+	</game>
+	<game>
+		<path>./Pharaoh's Curse (World) (Alt 1).zip</path>
+		<name>Pharaoh&amp;apos;s Curse</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Pharaoh's Curse (World).zip</path>
+		<name>Pharaoh&amp;apos;s Curse</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Pinball (Europe).zip</path>
+		<name>Pinball</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Pinball</genre>
+	</game>
+	<game>
+		<path>./Pinball Spectacular (Japan, USA).zip</path>
+		<name>Pinball Spectacular</name>
+		<desc>The flipper simulation is a mixture of pinball and breakout. The square-cut ball is rolled over the pinball table with the help of a double board similar to Breakout. As pinball elements, there are -next to walls- also two bumpers (upper right and left), the Commodore logo (in the middle of the screen), the light C O M M O D O R E with the corresponding targets, two spinners, four sideways ball traps (middle and bottom) and a point display. Furthermore, there is a time-sensitive ball barrier to avoid the ball going into out. The overview line with ball display, active player and points is in the first line of the screen. You have 3 balls per game.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>HAL Laboratory</developer>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Pinball</genre>
+	</game>
+	<game>
+		<path>./Pipes (Japan, USA).zip</path>
+		<name>Pipes</name>
+		<desc>Your mission is to figure out the shortest, most economical way to get the neighborhood hooked up to the water supply system. Decide what kind of pipe to buy and where to put it. Remember that your budget is limited so you don&amp;apos;t have much margin for errors.
+You can choose the amount of houses you try to hook up to the system from 1 (easiest) to 5 (hardest).</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Creative Software</developer>
+		<publisher>Creative Software</publisher>
+		<genre>Educational</genre>
+	</game>
+	<game>
+		<path>./Pirate's Cove Adventure (World) (SYS 32592).zip</path>
+		<name>Pirate Cove</name>
+		<desc>&amp;amp;quot;Yo ho ho and a bottle of rum...&amp;amp;quot; You&amp;apos;ll meet up with the pirate and his daffy bird, and encounter many strange sights as you attempt to go from your London flat to Treasure Island. 
+Can you recover Long John Silver&amp;apos;s lost treasures?</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Adventure / Text / Adventure</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Poker (Japan, USA) (Alt 1).zip</path>
+		<name>Draw Poker</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Casino / Cards / Casino</genre>
+	</game>
+	<game>
+		<path>./Poker (Japan, USA).zip</path>
+		<name>Draw Poker</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Casino / Cards / Casino</genre>
+	</game>
+	<game>
+		<path>./Polaris (Japan, USA).zip</path>
+		<name>Polaris</name>
+		<desc>You&amp;apos;re the commander of a Polaris class nuclear submarine. Your mission is to defend your country from enemy attack.
+You must face one to three enemy subs and one to five bombers in a squad. You must destroy the bombers by shooting missiles. After you destroy the bomber squadron, you must face a dive bomber dropping torpedoes that plunge to your depth then move horizontally. After destroying him, you must navigate through a channel, avoiding or torpedoing mines to reach the next level. Occasionally, an enemy destroyer will move across the screen and will drop a depth charge.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Tigervision</publisher>
+		<genre>Shooter / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pole Position (Japan, USA).zip</path>
+		<name>Pole Position</name>
+		<desc>Pole Position is a Formula 1 racing game. Enter the Grand Prix, race against other racing cars to achieve the highest score possible in the shortest amount of time.nnnnBefore the player can enter the Grand Prix, the player must first qualify by competing in the Qualifying Lap within 73 seconds or less. If the player, however, does not qualify in the Qualifying Lap, the player may continue to race until the Race Timer runs after 90 seconds. The player will score 50 points per 5 meters and additionally 50 points for every racing car passed. When the time runs out - Game Over. The player will have to restart the Qualifying Lap.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Namco</developer>
+		<publisher>Atarisoft</publisher>
+		<genre>Racing, Driving</genre>
+	</game>
+	<game>
+		<path>./Predator (Europe).zip</path>
+		<name>Predator</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Predator (Japan, USA).zip</path>
+		<name>Predator</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Princess and Frog (Japan, USA).zip</path>
+		<name>Princess And Frog</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Romox</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Programmer's Aid Cartridge (World) (SYS 28681) (Program).zip</path>
+		<name>ZZZ(notgame):Programmer&amp;apos;s Aid Cartridge</name>
+	</game>
+	<game>
+		<path>./Protector (World).zip</path>
+		<name>Protector</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Q-bert (Japan, USA).zip</path>
+		<name>Q-bert</name>
+		<desc>Q * bert is a platform video game in 2-dimensional graphics. The objective is to change the color of all the cubes in a pyramid by making the protagonist jump on top of each cube while avoiding obstacles and enemies. Players use a joystick to control the character.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Atari</developer>
+		<publisher>Parker Brothers</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Quackers (Europe) (Alt 1).zip</path>
+		<name>Quackers</name>
+		<desc>Roll up! Roll up! All the fun of the fair! The object of this game is to kill four lines of targets consisting of space invaders, rabbits, and ducks before time runs out. In addition, you must kill melons that are sitting behind a moving brick wall, and you must shoot through the gaps in the wall to reach them. You have limited time, so you need to kill all of them quickly or you will lose one of your four lives. Once you have shot all targets, you are treated to a scene involving a turtle dancing across the screen and then the game proceeds to the next level.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Rabbit Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Quackers (Europe).zip</path>
+		<name>Quackers</name>
+		<desc>Roll up! Roll up! All the fun of the fair! The object of this game is to kill four lines of targets consisting of space invaders, rabbits, and ducks before time runs out. In addition, you must kill melons that are sitting behind a moving brick wall, and you must shoot through the gaps in the wall to reach them. You have limited time, so you need to kill all of them quickly or you will lose one of your four lives. Once you have shot all targets, you are treated to a scene involving a turtle dancing across the screen and then the game proceeds to the next level.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Rabbit Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Quick Brown Fox (World) (SYS 32692) (Program).zip</path>
+		<name>ZZZ(notgame):Quick Brown Fox</name>
+	</game>
+	<game>
+		<path>./Raid on Fort Knox (World) (Alt 1).zip</path>
+		<name>Raid On Fort Knox</name>
+		<desc>In this arcade-ish game you are raiding the famous Fort Knox, known for having a lot of gold bars saved.
+You want to steal the aforementioned gold bars and bring them to your starting point. However, there are critters which guard this place and you have limited time for every gold bar picked up</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Raid on Fort Knox (World).zip</path>
+		<name>Raid On Fort Knox</name>
+		<desc>In this arcade-ish game you are raiding the famous Fort Knox, known for having a lot of gold bars saved.
+You want to steal the aforementioned gold bars and bring them to your starting point. However, there are critters which guard this place and you have limited time for every gold bar picked up</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Rat Hotel (Europe).zip</path>
+		<name>Rat Hotel</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Creative Software</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Rat Hotel (Japan, USA).zip</path>
+		<name>Rat Hotel</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Creative Software</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Renaissance (Japan, USA).zip</path>
+		<name>Renaissance</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>UMI</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./River Rescue (World) (Alt 1).zip</path>
+		<name>River Rescue</name>
+		<desc>Navigate a river boat through the jungle!
+Three intrepid explorer are lost in the jungle. As Captain of a powerful river boat, you hope to claim the reward offered for their rescue.
+Navigating one of the wildest and most hazardous rivers in the world is not easy, but speed is essential as there are others on the trail.
+As you avoid or shoot the obstacles in this winding river, listen for signal from the explorers&amp;apos; weak radio transmitter, telling you that your are close to your bonus.
+This arcade-style game features a rolling river with full joystick or keyboard control and a free life at 7,000 points.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Thorn EMI Computer Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./River Rescue (World).zip</path>
+		<name>River Rescue</name>
+		<desc>Navigate a river boat through the jungle!
+Three intrepid explorer are lost in the jungle. As Captain of a powerful river boat, you hope to claim the reward offered for their rescue.
+Navigating one of the wildest and most hazardous rivers in the world is not easy, but speed is essential as there are others on the trail.
+As you avoid or shoot the obstacles in this winding river, listen for signal from the explorers&amp;apos; weak radio transmitter, telling you that your are close to your bonus.
+This arcade-style game features a rolling river with full joystick or keyboard control and a free life at 7,000 points.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Thorn EMI Computer Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Road Race (Japan, USA) (Alt 1).zip</path>
+		<name>Midnight Drive</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Racing, Driving / Action</genre>
+	</game>
+	<game>
+		<path>./Road Race (Japan, USA) (Alt 2).zip</path>
+		<name>Midnight Drive</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Racing, Driving / Action</genre>
+	</game>
+	<game>
+		<path>./Road Race (Japan, USA).zip</path>
+		<name>Midnight Drive</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Racing, Driving / Action</genre>
+	</game>
+	<game>
+		<path>./Robin Hood (Japan, USA).zip</path>
+		<name>Robin Hood</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Xonox</publisher>
+		<genre>Adventure</genre>
+	</game>
+	<game>
+		<path>./Robot Panic (World) (Alt 1).zip</path>
+		<name>Robot Panic</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Robot Panic (World).zip</path>
+		<name>Robot Panic</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Sargon II Chess (Japan, USA) (Alt 1).zip</path>
+		<name>Sargon 2 Chess</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Board game</genre>
+	</game>
+	<game>
+		<path>./Sargon II Chess (Japan, USA).zip</path>
+		<name>Sargon 2 Chess</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Board game</genre>
+	</game>
+	<game>
+		<path>./Satellite Patrol (Japan, USA).zip</path>
+		<name>Satellite Patrol</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Satellites and Meteorites! (Europe).zip</path>
+		<name>Satellites And Meteorites</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>UMI</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Satellites and Meteorites! (Japan, USA).zip</path>
+		<name>Satellites And Meteorites</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>UMI</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Scorpion (Europe) (Alt 1).zip</path>
+		<name>Scorpion</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>LiveWire Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Scorpion (Europe).zip</path>
+		<name>Scorpion</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>LiveWire Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Scram 20 (World).zip</path>
+		<name>Scram 20</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Artic Computing</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Screen Master (World) (Program).zip</path>
+		<name>ZZZ(notgame):Screen Master</name>
+	</game>
+	<game>
+		<path>./Sea Wolf (Japan, USA).zip</path>
+		<name>Seawolf</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Seafox (Japan, USA).zip</path>
+		<name>Seafox</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Brøderbund Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Serpentine (Europe).zip</path>
+		<name>Serpentine</name>
+		<desc>In Serpentine you control a multi-segmented snake in a maze; your goal is to survive and earn as many points as possible. At the beginning of each level, three enemy snakes will also enter the maze. To complete the level, you need to eat all of the enemy snakes. If an enemy snake has more segments than your snake, you can only eat segments that form the tail of the snake; a collision with the head is lethal! Each time you eat a segment, the enemy snake will become smaller until eventually you can devour it completely.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Creative Software</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Serpentine (Japan, USA).zip</path>
+		<name>Serpentine</name>
+		<desc>In Serpentine you control a multi-segmented snake in a maze; your goal is to survive and earn as many points as possible. At the beginning of each level, three enemy snakes will also enter the maze. To complete the level, you need to eat all of the enemy snakes. If an enemy snake has more segments than your snake, you can only eat segments that form the tail of the snake; a collision with the head is lethal! Each time you eat a segment, the enemy snake will become smaller until eventually you can devour it completely.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Creative Software</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Shamus (Japan, USA).zip</path>
+		<name>Shamus</name>
+		<desc>Infiltrate the lair of the elusive Shadow, shoot and sneak your way through his army of robotic minions, and hunt him down before he does the same to you. Starring in the titular role of Shamus, you will have to find your way through over 120 rooms in this cross between Berzerk&amp;apos;s &amp;amp;quot;robots in a maze&amp;amp;quot; action and Adventure&amp;apos;s exploration of a predefined game world.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Synapse Software Corporation</developer>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./Sir Lancelot (World).zip</path>
+		<name>Sir Lancelot</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Xonox</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Skibbereen (Europe).zip</path>
+		<name>Skibbereen</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>UMI</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Skibbereen (Japan, USA).zip</path>
+		<name>Skibbereen</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>UMI</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Skyblazer (Japan, USA).zip</path>
+		<name>Sky Blazer</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Brøderbund Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Snake Byte (Japan, USA).zip</path>
+		<name>Snake Byte</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Sirius</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Space Ric-O-Shay (Japan, USA) [b].zip</path>
+		<name>Space Ric-o-shay</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>OEM</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Space Snake (Netherlands).zip</path>
+		<name>Space Snake</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Speed Math &amp; Bingo Math (Japan, USA) (Alt 1).zip</path>
+		<name>Speed Math And Bingo Math</name>
+		<desc>Speed Math / Bingo Math is a collection of two educational math games. The game helps improve addition, subtraction, multiplication and division skills. Points are awarded based on speed and math problems become more difficult the higher the current score is. The level of difficulty automatically adapts to the player&amp;apos;s ability.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Educational</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Speed Math &amp; Bingo Math (Japan, USA).zip</path>
+		<name>Speed Math And Bingo Math</name>
+		<desc>Speed Math / Bingo Math is a collection of two educational math games. The game helps improve addition, subtraction, multiplication and division skills. Points are awarded based on speed and math problems become more difficult the higher the current score is. The level of difficulty automatically adapts to the player&amp;apos;s ability.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Educational</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Spider City (Japan, USA) (Alt 1).zip</path>
+		<name>Spider City</name>
+		<desc>Urgent! Federal Patrol Cruiser a été saisi. Tout l&amp;apos;équipage retenu captif à Spider City. Chasseur de classe A avec carte radar détaillée prête pour votre départ immédiat. Procéder avec prudence! Spider City est une mystérieuse forteresse souterraine. Les gousses d&amp;apos;éclosion contenant de jeunes araignées guerrières sont nombreuses. Des perturbateurs mortels se cachent dans les tunnels sombres. Patrouilles d&amp;apos;araignées dans chaque couloir. Détruis les! Les membres de l&amp;apos;équipage comptent sur vous.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Sirius</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Spider City (Japan, USA).zip</path>
+		<name>Spider City</name>
+		<desc>Urgent! Federal Patrol Cruiser a été saisi. Tout l&amp;apos;équipage retenu captif à Spider City. Chasseur de classe A avec carte radar détaillée prête pour votre départ immédiat. Procéder avec prudence! Spider City est une mystérieuse forteresse souterraine. Les gousses d&amp;apos;éclosion contenant de jeunes araignées guerrières sont nombreuses. Des perturbateurs mortels se cachent dans les tunnels sombres. Patrouilles d&amp;apos;araignées dans chaque couloir. Détruis les! Les membres de l&amp;apos;équipage comptent sur vous.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Sirius</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Spiders of Mars (Europe).zip</path>
+		<name>Spiders Of Mars</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>UMI</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Spike's Peak (Japan, USA).zip</path>
+		<name>Spike&amp;apos;s Peak</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Xonox</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Spills &amp; Fills (Japan, USA).zip</path>
+		<name>Spills And Fills</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Creative Software</publisher>
+		<genre>Educational</genre>
+	</game>
+	<game>
+		<path>./Springer (Japan, USA).zip</path>
+		<name>Springer</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Tigervision</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Squish'Em (Japan, USA).zip</path>
+		<name>Squish&amp;apos;em</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Sirius</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Star Battle (Japan, USA).zip</path>
+		<name>Star Battle</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Shooter / Space Invaders Like / Shoot&amp;apos;em Up / Shooter</genre>
+	</game>
+	<game>
+		<path>./Star Post (Japan, USA).zip</path>
+		<name>Star Post</name>
+		<desc>You are the sole guardian of an outpost in a distant part of the galaxy, and you are under attack. Aliens of various sorts are tumbling towards you, and you must rotate and fire your laser beam to destroy them before they hit your base. In addition to the slower tumbling aliens, there is the occasional &amp;amp;quot;superalien&amp;amp;quot; who flies in a flickering helical path before hitting you. A total of 8 hits to your base during a single wave will destroy your base, finishing your game. Successive waves consist of more and faster aliens, until you are eventually overwhelmed.
+As a last resort, you can use one of the charges of your superzap which will destroy all aliens on the screen. Only one charge is provided per wave, although the number of uses accumulates if they are not used.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Shooter / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Star Trek - Strategic Operations Simulator (World) (Alt 1).zip</path>
+		<name>Star Trek - S.o.s.</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>SEGA</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Star Trek - Strategic Operations Simulator (World).zip</path>
+		<name>Star Trek - S.o.s.</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>SEGA</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Story Machine (World) (Alt 1).zip</path>
+		<name>Story Machine</name>
+		<desc>Story Machine is a product aimed at children for teaching language skills.nnnnnnThe product contains animations assigned to key nouns, and verbs. By typing phrases such as &amp;amp;quot;The Girl Jumps Over the Flower&amp;amp;quot; will show the player an animation of a girl jumping over a flower. Through this method, players are able to create short &amp;amp;quot;stories&amp;amp;quot; of about 40 words long and have the computer animate them. These stories are also limited to having 4 &amp;amp;quot;actors&amp;amp;quot; (animated noun objects) in each.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>DesignWare</developer>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Educational</genre>
+	</game>
+	<game>
+		<path>./Story Machine (World).zip</path>
+		<name>Story Machine</name>
+		<desc>Story Machine is a product aimed at children for teaching language skills.nnnnnnThe product contains animations assigned to key nouns, and verbs. By typing phrases such as &amp;amp;quot;The Girl Jumps Over the Flower&amp;amp;quot; will show the player an animation of a girl jumping over a flower. Through this method, players are able to create short &amp;amp;quot;stories&amp;amp;quot; of about 40 words long and have the computer animate them. These stories are also limited to having 4 &amp;amp;quot;actors&amp;amp;quot; (animated noun objects) in each.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>DesignWare</developer>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Educational</genre>
+	</game>
+	<game>
+		<path>./Sub Chase (Europe).zip</path>
+		<name>Sub Chase</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>UMI</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Submarine Commander (World).zip</path>
+		<name>Submarine Commander</name>
+		<desc>Your mission is to destroy all enemy merchant shipping in Mediterranean waters. You have Sonar to help you find them when you are submerged.
+If you are attacked you can dive deep (not too deep, or the hull will crack) and try to dodge the depth-charges; then you can rise to periscope level for another attack on the convoy.
+But check the instruments for your oxygen level, fuel, battery charge, depth under your keel, and watch out for enemy destroyer, or it may all end in disaster!</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Thorn EMI Computer Software</publisher>
+		<genre>Strategy</genre>
+	</game>
+	<game>
+		<path>./Super Amok (Japan, USA) (Alt 1).zip</path>
+		<name>Super Amok!</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>UMI</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Super Amok (Japan, USA).zip</path>
+		<name>Super Amok!</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>UMI</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Super Expander (World) (Program).zip</path>
+		<name>ZZZ(notgame):Super Expander</name>
+	</game>
+	<game>
+		<path>./Super Smash (Europe).zip</path>
+		<name>Super Smash</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Super Smash (Japan, USA) (Alt 1).zip</path>
+		<name>Super Smash</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Super Smash (Japan, USA).zip</path>
+		<name>Super Smash</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Synthesound (World) (Program).zip</path>
+		<name>ZZZ(notgame):Synthesound</name>
+		<publisher>Home Entertainment Suppliers</publisher>
+		<genre>Various</genre>
+	</game>
+	<game>
+		<path>./Tank Atak (Europe).zip</path>
+		<name>Tank Atak</name>
+		<desc>Tank Atak plays similar to the Atari arcade game Battlezone, in which you control a tank which must drive left or right across a landscape, shooting enemy tanks and flying saucers in the process. Your tank is equipped with a radar that can be used to help you locate them. Once you do, you need to line them up in your sights and fire missiles once they are within range. Taking too long results in the windscreen getting smashed and the loss of one of your three lives. Lose all your lives and the game is over.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Supersoft</publisher>
+		<genre>Shoot&amp;apos;em Up / Shooter / Vehicle, FPV / Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Terraguard (Europe).zip</path>
+		<name>Terraguard</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Creative Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Terraguard (Japan, USA).zip</path>
+		<name>Terraguard</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Creative Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Threshold (Japan, USA).zip</path>
+		<name>Threshold</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Sierra</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Titan (World).zip</path>
+		<name>Titan</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Tomarc the Barbarian (World).zip</path>
+		<name>Tomarc The Barbarian</name>
+		<releasedate>19840101T000000</releasedate>
+		<publisher>Xonox</publisher>
+		<genre>Adventure</genre>
+	</game>
+	<game>
+		<path>./Tooth Invaders (Japan, USA).zip</path>
+		<name>Tooth Invaders</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Topper (Japan, USA).zip</path>
+		<name>Topper</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Romox</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Trashman (World).zip</path>
+		<name>Trashman</name>
+		<desc>This is a Pacman-style maze game in which you control a garbage truck and try to collect all the trash pieces and bring them to the city dump. Collect all the trash pieces to advance to the next level. While collecting the trash pieces you must avoid the enemies, which kind of look like birds, maybe like you would find at the dump. There are 6 &amp;apos;trash can&amp;apos; power ups per level that allow you to catch the enemies for more points. (Just like how eating a power pill will allow you to eat the ghosts in Pacman). The game maze features wrap-arounds both at the sides and top to bottom.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Creative Software</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Turmoil (Japan, USA).zip</path>
+		<name>Turmoil</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Sirius</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Turtle Graphics (World) (Alt 1) (Program).zip</path>
+		<name>ZZZ(notgame):Turtle Graphics</name>
+	</game>
+	<game>
+		<path>./Turtle Graphics (World) (Alt 2) (Program).zip</path>
+		<name>ZZZ(notgame):Turtle Graphics</name>
+	</game>
+	<game>
+		<path>./Turtle Graphics (World) (Program).zip</path>
+		<name>ZZZ(notgame):Turtle Graphics</name>
+	</game>
+	<game>
+		<path>./Tutankham (World).zip</path>
+		<name>Tutankham</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Parker Brothers</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Type Attack (Japan, USA).zip</path>
+		<name>Type Attack</name>
+		<desc>A Space Invaders inspired typing game. Letters slowly descend from the sky, type them in order to destroy them. Any letter that is at the bottom of a column is a valid input; mistakenly inputting another drains energy.
+There are 99 speeds (Anything above 80 requires a genetic mutation), and 39 lessons. These can include upper and lower case, symbols and special keys as options. Each lesson finishes with a sequence of words using the featured letters, to be input in as little time as possible, allowing for use of the delete key.
+Score is based on WPM, letters destroyed, minus mistakes. There is a savable high score table plus you can save your game at any time. The package includes finger placement diagrams for all variants of the host platform.</desc>
+		<releasedate>19830401T000000</releasedate>
+		<developer>Sirius Software</developer>
+		<publisher>Sirius</publisher>
+		<genre>Educational</genre>
+	</game>
+	<game>
+		<path>./Typo (Japan, USA).zip</path>
+		<name>Typo</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Romox</publisher>
+		<genre>Educational</genre>
+	</game>
+	<game>
+		<path>./VC Extra (World) (Program).zip</path>
+		<name>ZZZ(notgame):Vc Extra</name>
+	</game>
+	<game>
+		<path>./VC Song-Cartridge - Inventio-Pac (Germany) (Program) [b].zip</path>
+		<name>ZZZ(notgame):Vc Song-cartridge - Inventio-pac</name>
+	</game>
+	<game>
+		<path>./VC Song-Cartridge - The Mad Boogy (Germany) (Alt 1) (Program).zip</path>
+		<name>ZZZ(notgame):Vc Song-cartridge - The Mad Boogy</name>
+	</game>
+	<game>
+		<path>./VC Song-Cartridge - The Mad Boogy (Germany) (Program).zip</path>
+		<name>ZZZ(notgame):Vc Song-cartridge - The Mad Boogy</name>
+	</game>
+	<game>
+		<path>./VC Song-Cartridge - The Synthe-Song (Germany) (Program).zip</path>
+		<name>ZZZ(notgame):Vc Song-cartridge - The Synthe-song</name>
+	</game>
+	<game>
+		<path>./VC-20 Diagnostic (Europe) (Program).zip</path>
+		<name>ZZZ(notgame):Vc-20 Diagnostic</name>
+	</game>
+	<game>
+		<path>./VIC 20 Micromon (World) (v1.2) (Program).zip</path>
+		<name>ZZZ(notgame):Vic 20 Micromon</name>
+	</game>
+	<game>
+		<path>./VIC Color Test (Germany) (Program).zip</path>
+		<name>ZZZ(notgame):Vic Color Test</name>
+	</game>
+	<game>
+		<path>./VIC Debug 98 (World) (SYS 40960) (Program).zip</path>
+		<name>ZZZ(notgame):Vic Debug 98</name>
+	</game>
+	<game>
+		<path>./VIC Forth (World) (v1.0) (Program).zip</path>
+		<name>ZZZ(notgame):Vic Forth</name>
+	</game>
+	<game>
+		<path>./VIC Forth (World) (v1.1) (Program).zip</path>
+		<name>ZZZ(notgame):Vic Forth</name>
+	</game>
+	<game>
+		<path>./VIC Graph (World) (Program).zip</path>
+		<name>ZZZ(notgame):Vic Graph</name>
+	</game>
+	<game>
+		<path>./VIC Music Composer, The (Japan, USA) (Alt 1) (Program).zip</path>
+		<name>ZZZ(notgame):Vic Music Composer, The</name>
+	</game>
+	<game>
+		<path>./VIC Music Composer, The (Japan, USA) (Program).zip</path>
+		<name>ZZZ(notgame):Vic Music Composer, The</name>
+	</game>
+	<game>
+		<path>./VIC Rabbit (World) (Program) [b].zip</path>
+		<name>ZZZ(notgame):Vic Rabbit</name>
+	</game>
+	<game>
+		<path>./VIC Radar Rat Race (Europe).zip</path>
+		<name>Radar Rat Race</name>
+		<desc>Radar Rat Race takes the gameplay of Rally X and puts it into a rodent context. You control a rat, who must grab all the pieces of cheese in a maze, and flee from all the other rats. Once you reach a barrier in the maze, you are automatically rotated, but you can always manually change direction.
+There are red ones who chase after you, and black ones who are activated when you get close to them - both types kill you on contact. When they are close, you can activate a Star Screen to block them off.
+The Radar of the title is on the right of the screen, and shows you where each piece of cheese is, although the actual maze is not illuminated, so your next snack might be further away than you think.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1</players>
+		<rating>1.0</rating>
+	</game>
+	<game>
+		<path>./VIC Radar Rat Race (Japan, USA) (Alt 1).zip</path>
+		<name>Radar Rat Race</name>
+		<desc>Radar Rat Race takes the gameplay of Rally X and puts it into a rodent context. You control a rat, who must grab all the pieces of cheese in a maze, and flee from all the other rats. Once you reach a barrier in the maze, you are automatically rotated, but you can always manually change direction.
+There are red ones who chase after you, and black ones who are activated when you get close to them - both types kill you on contact. When they are close, you can activate a Star Screen to block them off.
+The Radar of the title is on the right of the screen, and shows you where each piece of cheese is, although the actual maze is not illuminated, so your next snack might be further away than you think.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1</players>
+		<rating>1.0</rating>
+	</game>
+	<game>
+		<path>./VIC Radar Rat Race (Japan, USA).zip</path>
+		<name>Radar Rat Race</name>
+		<desc>Radar Rat Race takes the gameplay of Rally X and puts it into a rodent context. You control a rat, who must grab all the pieces of cheese in a maze, and flee from all the other rats. Once you reach a barrier in the maze, you are automatically rotated, but you can always manually change direction.
+There are red ones who chase after you, and black ones who are activated when you get close to them - both types kill you on contact. When they are close, you can activate a Star Screen to block them off.
+The Radar of the title is on the right of the screen, and shows you where each piece of cheese is, although the actual maze is not illuminated, so your next snack might be further away than you think.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1</players>
+		<rating>1.0</rating>
+	</game>
+	<game>
+		<path>./VIC Stat (World) (Program).zip</path>
+		<name>ZZZ(notgame):Vic Stat</name>
+	</game>
+	<game>
+		<path>./VIC Super Lander (Japan, USA).zip</path>
+		<name>Jupiter Lander - Vic Super Lander</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./VIC Super Slot (Japan, USA) (Alt 1).zip</path>
+		<name>Super Slot</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Casino</genre>
+	</game>
+	<game>
+		<path>./VIC Super Slot (Japan, USA).zip</path>
+		<name>Super Slot</name>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Casino</genre>
+	</game>
+	<game>
+		<path>./VICMon (World) (SYS 24576) (Program).zip</path>
+		<name>ZZZ(notgame):Vicmon</name>
+	</game>
+	<game>
+		<path>./VICMon (World) (SYS 45056) (Program).zip</path>
+		<name>ZZZ(notgame):Vicmon</name>
+	</game>
+	<game>
+		<path>./VICMon 2 (World) (SYS 24576) (Program).zip</path>
+		<name>ZZZ(notgame):Vicmon 2</name>
+	</game>
+	<game>
+		<path>./Victerm 40 (World) (Program).zip</path>
+		<name>ZZZ(notgame):Victerm 40</name>
+	</game>
+	<game>
+		<path>./VicTool (World) (SYS 45056) (Program).zip</path>
+		<name>ZZZ(notgame):Victool</name>
+	</game>
+	<game>
+		<path>./Video Vermin (World).zip</path>
+		<name>Video Vermin</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>UMI</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Videomania (Europe).zip</path>
+		<name>Videomania</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Creative Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Videomania (Japan, USA).zip</path>
+		<name>Videomania</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Creative Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Visible Solar System, The (World) (Alt 1).zip</path>
+		<name>Visible Solar System</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Educational</genre>
+	</game>
+	<game>
+		<path>./Visible Solar System, The (World) (Alt 2).zip</path>
+		<name>Visible Solar System</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Educational</genre>
+	</game>
+	<game>
+		<path>./Visible Solar System, The (World).zip</path>
+		<name>Visible Solar System</name>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Educational</genre>
+	</game>
+	<game>
+		<path>./Voodoo Castle Adventure (World) (SYS 32592).zip</path>
+		<name>Voodoo Castle</name>
+		<desc>The goal is to wake up Count Cristo, who is lying in a coffin at the starting location in the game. In order to do so, the player needs to obtain certain items, which requires overcoming certain obstacles, such as an exploding test tubes and a doorway that&amp;apos;s too small to pass through normally.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Adventure International</developer>
+		<publisher>Commodore Electronics</publisher>
+		<genre>Adventure / Text / Adventure</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./W&amp;T Parallel-Interface (World) (Program).zip</path>
+		<name>ZZZ(notgame):W And T Parallel-interface</name>
+	</game>
+	<game>
+		<path>./Wacky Waiters (Europe) (SYS 48896).zip</path>
+		<name>Wacky Waiters</name>
+		<desc>In Wacky Waiters you control a waiter that has to get from one end of the screen to the other to deliver drinks to the beckoning customers waiting there. Each level consists of platforms and elevators and you have to use the elevators to move across the level and up/down platforms.
+If you drop into one of the elevator shafts or if the time runs out you are fired. Get fired three times and it&amp;apos;s Game Over.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Imagine</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Wordcraft 20 (World) (Alt 1) (Program).zip</path>
+		<name>ZZZ(notgame):Wordcraft 20</name>
+	</game>
+	<game>
+		<path>./Wordcraft 20 (World) (Alt 2) (Program).zip</path>
+		<name>ZZZ(notgame):Wordcraft 20</name>
+	</game>
+	<game>
+		<path>./Wordcraft 20 (World) (Program).zip</path>
+		<name>ZZZ(notgame):Wordcraft 20</name>
+	</game>
+	<game>
+		<path>./World at War, A (World).zip</path>
+		<name>World At War, A</name>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Handic</publisher>
+		<genre>Strategy</genre>
+	</game>
+	<game>
+		<path>./Write Now! (World) (SYS 41000) (Program).zip</path>
+		<name>ZZZ(notgame):Write Now!</name>
+	</game>
+</gameList>

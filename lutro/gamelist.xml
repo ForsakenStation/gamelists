@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./Deep Dungeon.zip</path>
+		<name>Deep Dungeon</name>
+		<desc>Madō Senki is set in the town of Dorl. One day, monsters raided the town, stealing both the treasures and Princess Etna&amp;apos;s soul. Despite the attempts of brave warriors to retrieve her soul, none have been successful.
+In the dungeon, the player is given a command list. The player can choose to attack if an enemy is in the vicinity, view allocated items, escape from battle, examine the area for items, and talk if there are people nearby. The character&amp;apos;s effectiveness in battle is largely determined by numerical values for attacking power (AP), defensive power (AC), and health (HP). These values are determined by the character&amp;apos;s experience level (LEVEL), which raises after the character&amp;apos;s accumulated experience (EX) reaches a certain point.</desc>
+		<developer>Kivutar</developer>
+		<genre>Role Playing Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Game of Life.zip</path>
+		<name>Game Of Life</name>
+		<desc>A recreation of Conway&amp;apos;s The Game Of Life. Press one of the buttons to regenerate the algorithm again. Can be quite CPU intensive depending on the system and environment you run Lutro on and/or whether or not LuaJIT is available.</desc>
+		<genre>Simulation</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./In Your Face City Trains.zip</path>
+		<name>In Your Face City Trains</name>
+		<desc>IYFCT is a simple but fun one-button-game similar to Canabalt.
+The goal of the game is to survive as long as you can. Jump over trains with closed doors and try (as much as possible) to run through trains with open doors to avoid birds and tunnels. Some open trains will give you coffee. When your coffee-meter is full, you have one extra life.</desc>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Platformer.zip</path>
+		<name>Platformer</name>
+		<desc>One of kivutar&amp;apos;s first proof of concept demos showing off Lutro. It&amp;apos;s a scrolling 2D platform game with no real game mechanics beyond jumping.</desc>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pong.zip</path>
+		<name>Pong</name>
+		<desc>A recreation of the game Pong for Lutro.</desc>
+		<genre>Sports / Table tennis / Sports</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Sienna.zip</path>
+		<name>Sienna</name>
+		<desc>This is a Love2D-based endless runner game that has been ported to Lutro.</desc>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Snake.zip</path>
+		<name>Snake</name>
+		<desc>A recreation of the Snake game for Lutro.</desc>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Spaceship.zip</path>
+		<name>Spaceship</name>
+		<desc>Another 2D platformer showcase example for Lutro, this time illustrating how a Metroidvania-style game could work as a Lutro game. It has several screens which were implemented and some game mechanics including combat, item collecting, jumping, etc.</desc>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Tetris.zip</path>
+		<name>Tetris</name>
+		<desc>A version of Tetris for Lutro.</desc>
+		<genre>Puzzle / Fall / Puzzle</genre>
+		<players>1</players>
+	</game>
+</gameList>

@@ -1,0 +1,578 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./4 in 1 - Cube Up + Mini Golf + Vindicators + Brick Blaster (World).zip</path>
+		<name>4 in 1</name>
+		<desc>Bit Corporation&amp;apos;s 4-in-1 is the only multi-game cartridge known and released for the Gamate. It includes the games &amp;amp;quot;CUBE UP, MINIGOLF, BRICK BLASTER and VINDICATORS&amp;amp;quot;.</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Compilation</genre>
+	</game>
+	<game>
+		<path>./Bao Qing Tian (Taiwan).zip</path>
+		<name>Bao Qing Tian</name>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>UMC</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Baseball (World).zip</path>
+		<name>Baseball</name>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<genre>Sports / Baseball / Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Basketball (World).zip</path>
+		<name>Basketball</name>
+		<desc>Cry!! The annual International Basketball Summer Camp is about to begin. The content of this summer camp includes shooting practice, a dunk competition, a three-point line champion, and a bull throw. The friends who came to participate in the summer camp are from all walks of life. Sprinters, all-round athletes, movie stars, and others like Supergirl and Superboy are all dressed up and full of confidence. We can&amp;apos;t wait to see what they do on the court and look forward to discovering what the world of basketball summer camp is like.</desc>
+		<developer>Bit</developer>
+		<publisher>UMC</publisher>
+		<genre>Sports / Basketball / Sports</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Bomb Blaster (World).zip</path>
+		<name>Bomb Blaster</name>
+		<desc>Evil spirits have invaded a gigantic mansion. The hero, who has mastered the art of planting bombs, must drive them out of this house. Use explosives to fight your way through the maze of rooms and eliminate the ghosts that attack you!</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>YENO</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./Boom! (World).zip</path>
+		<name>Boom!</name>
+		<desc>The international ball shooting competition is about to begin. Athletes from all over the world are gathering for this important competition. Every athlete who competes is the best in his region.</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Box Forum (World).zip</path>
+		<name>Box Forum</name>
+		<desc>The marvelous Royal Circus is in town. Among many attractions in and around the Big Top is a show by Clever Pongo, a chimpanzee trained to position a number of balls into its designated positions. You are the trainer of this primate, you have to guide him through scores of complicated maze. Show business is rough, you have to success or there will be shoes, beer cans and rotten fruits all over the place.</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Puzzle</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Brick Blaster (World).zip</path>
+		<name>Brick Blaster</name>
+		<desc>Brick Blaster is a game where the player uses a paddle at the bottom of the screen to bounce a ball up to the top of the screen, trying to hit a wall pf bricks. The object of the game is to clear away the brick wall by hitting all of the bricks; the bricks disappear as they are hit. Each game has five turns. There are fifteen stages in the game, each having a different brick formation. When all fifteen stages have been cleared, the final &amp;amp;quot;win screen&amp;amp;quot; will appear.</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Bit</developer>
+		<genre>Action / Breakout games / Action</genre>
+		<players>1-2</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./Cosmic Fighter (World).zip</path>
+		<name>Cosmic Fighter</name>
+		<desc>In 2001, a cargo ship carrying secret weapons was robbed by the evil robots of the planet Hell. Universal Command has ordered Cosmic Fighter to retrieve it. You, the most valiant warrior in the universe, must pilot Cosmic Fighter to victory in the war, otherwise the robots will take over the entire universe.</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Cube Up (World).zip</path>
+		<name>Cube Up</name>
+		<desc>Cube-up is a game unlike any other. Without shooting or bombing, it is no less exciting but more fascinating and intriguing. The cubes fall all the time and you have to stack them in the best way in a short time. Give it a try and test your IQ.</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Devil Castle (World).zip</path>
+		<name>Devil Castle</name>
+		<desc>Henry Po, a detective, has entered the terrifying devil&amp;apos;s castle to check if the beautiful princess was locked up there. To his horror, he has discovered something else: the castle is haunted by spirits! Rocks falling from the ceiling without warning, skeletons dancing in the dark, menacing vampires and bats everywhere! Brr, how scary!</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./Dino Ball (World).zip</path>
+		<name>Dino Ball</name>
+		<desc>Do you know what&amp;apos;s wrong with arcade pinball? That you can&amp;apos;t take it home! Well, this pinball machine is different. I wear it everywhere. You can play it by standing or sitting, running, walking, or sleeping (if you can do that). When do you swim? Well, it&amp;apos;s better not to!</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Pinball</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Dino Bibo (World).zip</path>
+		<name>Dino Bibo</name>
+		<desc>Dino, a petite dinosaur, has to save his girlfriend that has been kidnapped by Frog Tribe. But the road is long and harsh. Dino has to blast holes to make way, wag his tail to lash off incoming enemies and leaps through obstacles.</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Adventure</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Dinosaur Park (World).zip</path>
+		<name>Dinosaur Park</name>
+		<desc>While on the move, Xiaomei encountered a very nasty groundhog blocking the way, who unintentionally dug a large hole in the middle of the road, passing by the car will definitely fall in! Seeing such a mischievous groundhog, Xiaomei immediately scolded it, and got out of the car to take a posture, ready to fight with it while holding an umbrella in his hand. Both sides kept attacking, you came and went, the battle was fierce. Both sides used their housekeeping skills, and there were some strange tricks, which were really inseparable... Later, Xiaomei had a few adventures, with cats, a great Elvis, Noiraudes, etc... .Xiaomei also learned their skills of fists and feet one by one, guess what, who is the most powerful character?</desc>
+		<releasedate>19930720T000000</releasedate>
+		<developer>Phinnex</developer>
+		<publisher>UMC</publisher>
+		<genre>Fighting / 2D / Fighting</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Enchanted Bricks (World).zip</path>
+		<name>Enchanted Bricks</name>
+		<desc>To save her grandmother, Little Red Riding Hood entered the Val du Loup. Armed with crystal balls, tear down the walls that were built by the big bad wolf and free the grandmother!</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Bit</developer>
+		<genre>Action / Breakout games / Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Famous 7 (World).zip</path>
+		<name>Famous 7</name>
+		<desc>Midge is a fierce warrior who enjoys the excitement of battle. He is trained in warfare and is also an explosives expert. When his close friend sends for help, Midge sets off immediately to the rescue, though this means entering the camp of the evil necromancer, who has recently extended his power in the world. The necromancer&amp;apos;s camp is situated in a children&amp;apos;s fun fair. The little children and the small animals have all become demons under the necromancer&amp;apos;s evil influence. Arming himself with powerful weapons, Midge alone sets out to break into the necromancer&amp;apos;s camp. A terrible battle is about to begin!!</desc>
+		<releasedate>19930101T000000</releasedate>
+		<developer>UMC</developer>
+		<publisher>UMC</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Fantasy Travel (World).zip</path>
+		<name>Fantasy Travel</name>
+		<releasedate>19930101T000000</releasedate>
+		<developer>UMC</developer>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Fist of Thunder (World).zip</path>
+		<name>Fist of Thunder</name>
+		<desc>Dragon warrior has to wipe out an Evil Sect which is composed of some baneful martial art masters. They are trained in boxing, Karate, Thal style boxing, an other fighting method. Each also has his specialized lethal techniques.</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>UMC</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Flipuzzle (World).zip</path>
+		<name>Flipuzzle</name>
+		<desc>Jack&amp;apos;s girlfriend has been taken by a gang of evil giants. To save her, Jack must use his intelligence to solve the puzzles placed by the six giants, only then will he be able to reach the giants&amp;apos; apartment and save his beautiful girlfriend.</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Flying Goblin (World).zip</path>
+		<name>Flying Goblin</name>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Fortress of Fierceness (World).zip</path>
+		<name>Fortress of Fierceness</name>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<genre>Shooter / Run and Gun / Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Fortune 'n Luck (World).zip</path>
+		<name>Fortune &amp;apos;n Luck</name>
+		<desc>To travel arount the world is not a dream anymore and to become the richest person in the world is not an impossible thing. If you join the Game, you are under free charge to travel all over the world. We guarantee that you can play and make money as much as you can. To get start now and go!</desc>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>UMC</publisher>
+		<genre>Board game</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Further Adventures of Hannibal The Cat (World).zip</path>
+		<name>Further Adventures of Hannibal The Cat</name>
+		<releasedate>19930101T000000</releasedate>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Galaxy Invaders (World).zip</path>
+		<name>Galaxy Invaders</name>
+		<desc>There is a swarm of alien bees that travel to the earth with the intention of turning it into a giant hive. Your Firestar 100 space fighter is all that stands between the earth and those ferocious bees. The survival of the land depends on your skill.</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Golden Pyramid, The (World).zip</path>
+		<name>Golden Pyramid, The</name>
+		<desc>Ah Rong and Ami, are childhood sweethearts, in order to stay together for life, had to accept the compromise of Ami&amp;apos;s father who asked them for a dowry of 20 million payable in only five years. Since then, Ah Rong will travel to the five major cities of the world, experience all kinds of gambling, from lottery, horse games, to real estate, etc., commute across the country, chasing money. On the way, there are all kinds of unexpected encounters, setbacks, surprises, Ah Rong is determined to overcome all kinds of difficulties, to raise 20 million before 2000 AD, but when the goal is achieved, will Cai Gong really keep his promise?</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>UMC</developer>
+		<publisher>UMC</publisher>
+		<genre>Adventure</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./GP Race (World).zip</path>
+		<name>GP Race</name>
+		<desc>Covering the four continents of Asia, Europe, the Americas, and Africa, 1994&amp;apos;s Super Grand-Proix Formula Racing is coming up, and all eyes are riveted on the opening ceremonies. Drivers are arriving from all nations to take part in this great race, and the intensity of the competition is evident. In this long and grueling competition, race tracks in Germany, Japan, the USA, China, Brazil, Mexico, Kenya, and Monaco will all be inclued The magnitude of this competition will test it&amp;apos;s driver&amp;apos;s will power and strength. It remains to be seen which driver will be blessed by fate and mount the race drivers throne, to become the world&amp;apos;s &amp;amp;quot;Super Driver.&amp;amp;quot;</desc>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>UMC</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Hot Hero (World).zip</path>
+		<name>Hot Hero</name>
+		<releasedate>19940101T000000</releasedate>
+		<genre>Beat&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Incantational Couple (World).zip</path>
+		<name>Incantational Couple</name>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Bit</developer>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Insect War (World).zip</path>
+		<name>Insect War</name>
+		<releasedate>19950101T000000</releasedate>
+		<developer>UMC</developer>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Jewelriss (World).zip</path>
+		<name>Jewelriss</name>
+		<desc>Hundreds of gems are falling from the sky, and it is all yours if you manage them nicely into your pit. You can change the combination and them the position. But you just can&amp;apos;t stop them falling. You are racing with gravity, don&amp;apos;t let them overflow your pit!</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>UMC</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Kiki Inland (World).zip</path>
+		<name>Kiki Inland</name>
+		<desc>It was been for ages, the masterious tropical island: kiki inland remains to be a forbidden area. No one has the courage to step into this dangerous area. Pick, a great adventurer, is not a superstitious person. To discover the mystery of kiki Inland, he starts to the inland alone for an exploration. The hazard of his trip is really imaginable. He is about to arrive, will Rick be back alive?!</desc>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>UMC</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Kill Shot (World).zip</path>
+		<name>Kill Shot</name>
+		<desc>The main spaceship tunnel of the Centurion combat satellite is clogged by a plant from outer space, a plant that is capable of multiplying with incredible speed. Lieutenant Speedy, from the disaster emergency team, was called in to deal with this problem. Let&amp;apos;s give him a hand!</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Kung-Fu Fighter (World).zip</path>
+		<name>Kung-Fu Fighter</name>
+		<desc>The Chinese Boxing Tournament, which is held every ten years, has been a great event in this year. Among all the competitors, Beard Guy, Hook Hand, Corpse Face, Black Shadow, and Hot Leg are the top players. Victory or defeat, it depends on how you are going to beat them.</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Legend of Dragon Knight (World).zip</path>
+		<name>Legend of Dragon Knight</name>
+		<desc>The Green Warrior Lin Chung is the only descendant of the Dragon Clan. He has been orphaned since childhood and was raised by his grandfather. Just before departing this world Lin Chung&amp;apos;s grandfather told him to seek for the Dragon Pearl and the Golden Dragon image, both are spirits of Dragon Clan.</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>UMC</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Magic Jigsaw (World).zip</path>
+		<name>Magic Jigsaw</name>
+		<desc>The hottest and most intriguing electronic puzzle has arrived. In this puzzle, you will not only face the confusion and excitement of a regular puzzle, but also a gang of small creatures who will do their best to stop Mr. Q from completing his work!</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Marauder (World).zip</path>
+		<name>Marauder</name>
+		<desc>The B-26 is a magnificent bomber that has been seen in action in many war scenarios, including the Battle of Normandy. Now, this aircraft in the aerodynamic fleet is taking off on its most dangerous mission yet. Fly with him!</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Mars Voyage (World).zip</path>
+		<name>Mars Voyage</name>
+		<desc>Spaceshuttle Viking carries the mission to land Mars in the mid 21st century. Unexpectedly, on the barren surface of Mars, they encountered a fleet of invasive jetfighters. It&amp;apos;s your duty to shut them off.</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>UMC</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Mighty Boxer (World).zip</path>
+		<name>Mighty Boxer</name>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<genre>Sports / Boxing / Sports</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Mighty Tank (World).zip</path>
+		<name>Mighty Tank</name>
+		<desc>Driving a tank, you must recapture the 15 positions that are occupied by the enemy in the strategic area of East Delta.</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>YENO</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Mini Golf (World).zip</path>
+		<name>Mini Golf</name>
+		<desc>Holding the club, deciding the direction, pulling. The one who hits the target with the fewest hits will win. Come on, let&amp;apos;s see what you can do!</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Sports / Golf / Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Money Maze (World).zip</path>
+		<name>Money Maze</name>
+		<desc>Someone left a trail of coins all through the maze, how many can you get before the guards catch up with you? If the guards catch you, your turn is over. You can get the guards but you must be quick.</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Monster Pitfall (World).zip</path>
+		<name>Monster Pitfall</name>
+		<desc>Jones, a treasure hunter, began his search for the diamond ring called The Eye of the Nile. To get to his destination he will have to pass through the desert, the forest and the caves. Be careful, if you don&amp;apos;t fall into caves, you&amp;apos;ll be a billionaire.</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Adventure</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Myth of Asamia (World).zip</path>
+		<name>Myth of Asamia</name>
+		<desc>One day, Pierre picked up an abandoned bottle in the schoolyard. It contained a plan. Once the plane was unfolded, a yawning chasm opened up before him, and then a long plant rose from the bottom of this precipice. Listening only to his courage, Pierre jumped into the hole. He had entered a mysterious world. To be able to return to his country, he will have to free the princess of Asamia from the curse that imprisons her.</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>YENO</publisher>
+		<genre>Platform</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Nightmare of Santa Claus (World).zip</path>
+		<name>Nightmare of Santa Claus</name>
+		<desc>&amp;amp;quot;Where did my costume go?&amp;amp;quot; shouted Santa. His sacks of presents, his hat, his boots, and even his red clothes had been stolen the night before Christmas. Fortunately, he had found suspicious fingerprints in his hallway. To fulfill the dreams of all children, Santa Claus went out to take back his costume. Let&amp;apos;s cheer him on!</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./One Million Whys (World).zip</path>
+		<name>One Million Whys</name>
+		<releasedate>19930101T000000</releasedate>
+		<developer>UMC</developer>
+		<genre>Adventure</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pharaoh Revenger (World).zip</path>
+		<name>Pharaoh Revenger</name>
+		<desc>Pharaoh Ramses II had laid in tranquility for 3500 years. But at present, just as the oracle inscribed on his sarcophagus says, he has ressurected. And now, he has to release his lover, the beautiful queen Nefertete from the curse of the wicked wizard Ajada.</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pipemania (World).zip</path>
+		<name>Pipemania</name>
+		<desc>This is a game that will push your reflexes and your brain to the limit. You are racing against the clock, you have to guide all the balls into their holes before the time limit. Otherwise...</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Puzzle</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Punk Boy (World).zip</path>
+		<name>Punk Boy</name>
+		<desc>One bright beautiful morning when Billy and Chiclet were outside playing in the yard, a horrific witch swooped from a cloud in the sky and carried poor Chiclet off! Mercy! Poor Chic! Billy chased after them with all his strength, he ran and ran, he yelled and screamed, but to no avail... Billy must overcome the rotting Zombie, the Giant Vampire Bat, friggin&amp;apos; Frankenstein, and dirty old Dracula, if he&amp;apos;s ever going to see his best friend Chiclet again.</desc>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>UMC</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./QuizFighter (World).zip</path>
+		<name>QuizFighter</name>
+		<releasedate>19930101T000000</releasedate>
+		<developer>UMC</developer>
+		<genre>Fighting / 2D / Fighting</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Riddle of the Ancient Tomb (World).zip</path>
+		<name>Riddle of the Ancient Tomb</name>
+		<releasedate>19940101T000000</releasedate>
+		<publisher>UMC</publisher>
+		<genre>Quiz</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Robin Hood (World).zip</path>
+		<name>Robin Hood</name>
+		<desc>At the time of Henry II of England, due to the Branda Gisset family&amp;apos;s struggle for the throne in England, the country was in chaos and the people were not happy, but the nobles were still extravagant and the yellow wind was rising, which made the people in deep misery. The chivalrous Robin Hood decided to revolt against privilege, starting with Shah&amp;apos;s Forest, Klossa&amp;apos;s Village, the Land of Oaks, and the Sunny Gorm Brown. A series of adventures begins. He must first rescue the widow&amp;apos;s son, find his missing companion, visit the evil governor and help the king in the search for those who don&amp;apos;t want him, and then rescue his girlfriend Marianne, who, if she succeeds, can accept the king&amp;apos;s blessing to marry Marianne.</desc>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Phinnex</developer>
+		<publisher>UMC</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Snowman Legend (World).zip</path>
+		<name>Snowman Legend</name>
+		<desc>Mace, the chief of all snowmen has to fight off evil goblins in order to protect the existence of snowmen in the world. He can transform them into snowballs by throwing snow pellets at them, then he can use the snowball to fill holes in various part of the ground.</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Tennis (World).zip</path>
+		<name>Tennis</name>
+		<desc>World Cup Tennis Competition has entered the final, the champion and the second runner-up will be turned out very soon. Who is going to be the champion? The competittion has just begun.</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>UMC</publisher>
+		<genre>Sports / Tennis / Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Time Warrior (World).zip</path>
+		<name>Time Warrior</name>
+		<desc>Time warrior is going back to his own age. Unfortunately, after he has traveled through different ages, he has forgotten the path home. Moreover, monsters are waiting to grab him. Let&amp;apos;s see how Time Warrior retreats them and returns to his own age.</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Platform</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Tornado (World).zip</path>
+		<name>Tornado</name>
+		<desc>Dr. Meyers has disappeared! There is evidence that there is a conspiracy going on. Can the earth escape the impending crisis? Tornado, a valiant warrior, has vowed to save the land from annihilation.</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Tough Guy (World).zip</path>
+		<name>Tough Guy</name>
+		<desc>The prosperous Kingdom of Baizan suddenly comes under attack from the terrible demon King. He has sent his four lieutenants, the rhinoceros monster, the King of the bees, the fly and the false Knight to take over Baizan. Tou are the final hope, Prince Adam. Possessing powerful magic weapons only you can restore the Kingdom and save the people. Setting out against your opponents, you must first overcome many monsters and traps on your road. You must persevere till the end, until you finally meet the demon King face to face!!</desc>
+		<releasedate>19930101T000000</releasedate>
+		<developer>UMC</developer>
+		<publisher>UMC</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Treasure Hunter (World).zip</path>
+		<name>Treasure Hunter</name>
+		<desc>The coin catcher is a nimble boy who runs inside the treasure house. His only interest is to collect all those gold coins that are scattered around the building. But the Ugly Head won&amp;apos;t let him do it. Get rid of the coins or trap these unpleasant enemies in the hole.</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Vindicators (World).zip</path>
+		<name>Vindicators</name>
+		<desc>A crucial area, the &amp;amp;quot;East Delta&amp;amp;quot;, has been occupied by the enemy for three months. Now we have sent our mighty tank to retake it. A big fight has begun...</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Shooter / Vehicle, TPV / Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Volcano Panic (World).zip</path>
+		<name>Volcano Panic</name>
+		<desc>Volcano Clints that had been dormant for years suddenly become active again. The Igmi Tribe that live just beneath the volcano was in danger. Baba, a strong young lad was selected to reach the peak of the volcano and fill the crater with stones.</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Strategy</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Witty Apee (World).zip</path>
+		<name>Witty Apee</name>
+		<desc>There was a wonderland - the Kingdom of Fruits. Many people risked their lives to get the fruits. One day Appe came. See how he graps a lot o fruits but not gets caught...</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Bit</developer>
+		<publisher>Bit</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./World Cup Soccer (World).zip</path>
+		<name>World Cup Soccer</name>
+		<developer>Bit</developer>
+		<genre>Sports / Football (Soccer) / Sports</genre>
+		<players>1-2</players>
+	</game>
+</gameList>

@@ -1,0 +1,564 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./- Demos -/Engine Analyzer (1983).zip</path>
+		<name>ZZZ(notgame):Engine Analyzer</name>
+		<desc>Engine Analyzer was a diagnostic tool released by GCE for the Vectrex in 1983.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Various</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Demos -/Exec Rom Dumper (2000) (Ronen Habot).zip</path>
+		<name>ZZZ(notgame):Exec Rom Dumper</name>
+	</game>
+	<game>
+		<path>./- Demos -/Scorefont 3 by Manu (Aug 26) (2002).zip</path>
+		<name>ZZZ(notgame):##démos##</name>
+		<releasedate>19990101T000000</releasedate>
+	</game>
+	<game>
+		<path>./- Demos -/Star Seige by John Dondzila (1999).zip</path>
+		<name>ZZZ(notgame):Star Seige By John Dondzila</name>
+		<desc>Lo scopo di questo gioco - un semplice gioco in stile &amp;amp;quot;sparatutto&amp;amp;quot; per uno o due giocatori - è viaggiare nello spazio e distruggere le navi Klingon e Romulane.</desc>
+		<publisher>Dondzila, John</publisher>
+	</game>
+	<game>
+		<path>./- Demos -/VecSports Kingpin Bowling by Manu (2002).zip</path>
+		<name>Vecsports Kingpin Bowling By Manu</name>
+		<releasedate>20020819T000000</releasedate>
+		<publisher>Parssinen, Manu</publisher>
+		<genre>Sports / Bowling / Sports</genre>
+	</game>
+	<game>
+		<path>./- Demos -/Vector Vaders by John Dondzila (1996).zip</path>
+		<name>Vector Vaders Remix by John Dondzila</name>
+		<desc>March 8, 1996 marked a day of the rebirth of Vectrex games, as programmer John Dondzila unveiled Vector Vaders, which was not only the very first homebrew game for the machine, but it also started the plethora of new games for the Vectrex as well.
+Aside from having vector graphics and running a bit slow (although the game does speed up as more and more invaders are shot), this is a pretty standard Space Invaders-type game for the most part.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>John Dondzila</developer>
+		<publisher>Classic Game Creations</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Demos -/Vector Vaders Remix by John Dondzila (1999).zip</path>
+		<name>Vector Vaders Remix by John Dondzila</name>
+		<desc>March 8, 1996 marked a day of the rebirth of Vectrex games, as programmer John Dondzila unveiled Vector Vaders, which was not only the very first homebrew game for the machine, but it also started the plethora of new games for the Vectrex as well.
+Aside from having vector graphics and running a bit slow (although the game does speed up as more and more invaders are shot), this is a pretty standard Space Invaders-type game for the most part.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>John Dondzila</developer>
+		<publisher>Classic Game Creations</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Demos -/Vectrace (2000) (Ronen Habot).zip</path>
+		<name>Vectrace</name>
+		<desc>The player has a certain amount of time to pass a certain amount of cars during a race before time runs out or the player destroys their car. If the player doesn&amp;apos;t occasionally increase their speed, their car will slow down by itself. The race takes place on a three lane road and other cars tend to overlap with each other, making the passing of the cars difficult at times.
+The player&amp;apos;s speed, car&amp;apos;s &amp;amp;quot;shape&amp;amp;quot;, score, high score, and time is displayed on the screen.
+Whenever the player strikes a car, the shape goes down, which, if it reaches zero, the player loses one of their five cars and they will have to start the race over. The player starts with a shape of 10 with each race.</desc>
+		<releasedate>20000101T000000</releasedate>
+		<publisher>Habot, Ronen</publisher>
+	</game>
+	<game>
+		<path>./- Demos -/Vectrex BIOS (1982).zip</path>
+		<name>ZZZ(notgame):Vectrex Bios</name>
+		<desc>Bios imaage used to initialise the Vectrex and control it&amp;apos;s functions.</desc>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Demos -/VecVoice Demo by Richard Hutchinson (2002).zip</path>
+		<name>ZZZ(notgame):##démos##</name>
+		<releasedate>19990101T000000</releasedate>
+	</game>
+	<game>
+		<path>./- Demos -/Verzerk by Alex Herbert (2002).zip</path>
+		<name>Verzerk by Alex Herbert</name>
+		<desc>Verzerk is a hack of Berzerk, adding speech this time around, with a robotic voice welcoming the player during the attract mode, then states &amp;amp;quot;this is Verzerk&amp;amp;quot;. The phrases from the original arcade version of &amp;amp;quot;shoot him&amp;amp;quot;, &amp;amp;quot;chicken, fight like a robot&amp;amp;quot;, &amp;amp;quot;got you humanoid&amp;amp;quot;, etc. are included in this release. The game plays identically to Berzerk though, aside from that and only being for one player.</desc>
+		<releasedate>20020101T000000</releasedate>
+		<developer>Herber, Axel</developer>
+		<publisher>Herber, Axel</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Demos -/Vexperience - B.E.T.H. &amp; Vecsports Boxing by Manu (2000).zip</path>
+		<name>ZZZ(notgame):Vexperience - B.e.t.h. And Vecsports Boxing By Manu</name>
+		<desc>Demo of Battle Earth Terror Hazard and VecSports Boxing, which published as a package called Vexperience.</desc>
+		<releasedate>20000201T000000</releasedate>
+		<developer>Manu</developer>
+		<publisher>Manu</publisher>
+		<genre>Demo</genre>
+	</game>
+	<game>
+		<path>./All Good Things by John Dondzila (1996).zip</path>
+		<name>All Good Things</name>
+		<desc>All Good Things, was the world´s first 16K Vectrex cartridge, created by John Dondzila. Compiled together were four great games on the one cartridge.
+The games are:
+- More Invaders
+- Rockaroids
+- Vectris
+- Spike´s Water Balloons
+Plus there is a secret bonus game too!
+</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>John Dondzila</developer>
+		<publisher>Classic Game Creations</publisher>
+		<genre>Compilation</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Animaction (1983).zip</path>
+		<name>Animaction - Advanced Animation</name>
+		<desc>ANIMACTION is the first video craft of its kind that enables you to create and animate your own art like never before! ANIMACTION&amp;apos;s totally new concept lets you create any scene using pre-drawn figures and shapes... and then combine those with other figures, backgrounds and scenery you draw yourself!</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Educational</genre>
+		<players>1</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./Armor Attack (1982).zip</path>
+		<name>Armor Attack</name>
+		<desc>Maneuver your jeep through the streets and alleys of an occupied town. Hide from the enemy tanks behind buildings and launch your own surprise attack! Improve your chance of survival by playing with an alley. But beware of the deadly helicopter flying overhead . . . no place is safe from this treacherous enemy.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>Milton Bradley</publisher>
+		<genre>Shooter / Shooter / Vehicle, TPV</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./Art Master (1983).zip</path>
+		<name>Art Master</name>
+		<desc>ART MASTER is a high performance, state-of-the-art experience that takes you into a world of art exploration you&amp;apos;ve never seen before! Finally, sketching comes of age... and your creativity comes to life.
+Advanced electronics technology now makes it possible for you to design, draw, and animate your own art! Draw a bird. Then watch it fly! Sketch a train. Then send it speeding down the railroad tracks! Watch a flower blow in the wind or children walk to school. What you create... you can animate.
+You don&amp;apos;t have to be a super-artist to use and enjoy Art Master. All you need is a sense of adventure, fun and a little imagination! We&amp;apos;ll show you how to make Art Master the key that unlocks all the creativity you&amp;apos;ve always known you had!</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Educational</genre>
+		<players>1</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./Bedlam (1983).zip</path>
+		<name>Bedlam</name>
+		<desc>Your home galaxy has been invaded by alien colonists hoping to claim all inhabited worlds as their own. Unacceptable!
+You have been given the ultimate responsibility of protecting your galactic neighbors from the invaders. Blasting the aliens with the amazing anti-molecular cannon transports them thousands of light years away where they will cause no further bedlam. But beware, the invaders will be increasingly ruthless.
+The future of the galaxy rests on your shoulders. Good luck!</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>Milton Bradley Co.</publisher>
+		<genre>Shooter</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./Berzerk (1982).zip</path>
+		<name>Berzerk</name>
+		<desc>Maneuver your humanoid through the electrified mazes of robot filled rooms. You may kill the first group of robots but initial success does not mean survival... 
+future groups begin firing at you! Added danger lurks when Evil Otto enters. He can jump the maze walls and squash you if you linger too long!</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Stern</developer>
+		<publisher>GCE</publisher>
+		<genre>Action / Labyrinth / Shooter / Action</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./Birds of Prey by John Dondzila (1999).zip</path>
+		<name>Birds Of Prey By John Dondzila</name>
+		<desc>Birds of Prey is a Vectrex game similar to the Galaxian series, some might call it a homebrew port of Phoenix. The gameplay is similar to Galaga and consists of five waves that simply loop with increasing difficulty.</desc>
+		<releasedate>19990101T000000</releasedate>
+		<developer>John Dondzila</developer>
+		<publisher>Classic Game Creations</publisher>
+		<genre>Shoot&amp;apos;em Up / Shoot&amp;apos;em Up / Vertical</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Blitz! - Action Football (1982).zip</path>
+		<name>Blitz! Action Football</name>
+		<desc>Will you have a championship season or just be an also-ran?  You&amp;apos;re in control as head coach of this championship caliber squad.  Run, pass, punt, kick field goals -- all the excitement of a real game.  Play against the computer&amp;apos;s tough defense or invite a visiting coach to join in a real showdown!</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Sports / Sports / Football (American)</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./Clean Sweep (1982).zip</path>
+		<name>Clean Sweep</name>
+		<desc>Evil bank robbers have just blown your bank to smithereens. As bank president, you only have a vacuum available to recover the money strewn among the rubble, before the thieves destroy you! The thieves get increasingly anxious, but for added challenge, turn off the lights of the bank&amp;apos;s corridors and gather the money through a blind maze.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+		<rating>0.55</rating>
+	</game>
+	<game>
+		<path>./Cosmic Chasm (1982).zip</path>
+		<name>Cosmic Chasm</name>
+		<desc>Can you save the galaxy by blowing up the alien-inhabited planet ... and get off the planet before you explode too? You must burrow deep inside, finding your way through the underground maze while battling the Planet Protectors. If you can get to the center, plant your one bomb and try to find your way out. It&amp;apos;s only a matter of seconds before the planet goes BOOM!</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>Milton Bradley Co.</publisher>
+		<genre>Shooter</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./Dark Tower (1983).zip</path>
+		<name>Dark Tower</name>
+		<desc>Enter the fantastic world of the Dark Tower -- a world filled with adventure, danger and all the mysteries of ancient times. You control a squadron of warriors as you search an adventure-filled forest for the magical keys that will unlock the entrance to the Dark Tower. Guide your warriors to the enchanted chests scattered throughout the forest -- each will contain a new puzzle, adventure, terror or treasure. Use your warriors wisely and beware the evils of the forest!
+Dark Tower is a fully playable unreleased prototype role playing game programmed in 1983. It was inspired by the 1981 Milton Bradley board game of the same name. The game was considered only a rumor for many years until it was finally made available for download and is now available for play on most multicarts.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Role Playing Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Fortress of Narzod (1982).zip</path>
+		<name>Fortress Of Narzod</name>
+		<desc>A long time ago, before our history began, wizards - both good and evil - battled for supremacy of the earth. It was a time of magic and adventure when all men possessed special powers.
+The most evil wizard, Narzod, gained the power to enslave all mankind. You are the only remaining honorable wizard with the knowledge to harness all the forces of good to defeat Narzod and destroy his sinister fortress. But Narzod has prepared for your approach and guards his realm with deadly creatures of darkness, including the Mystic Hurler. Beware, and approach the Fortress of Narzod with great caution!</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Shooter / Vehicle, Diagonal / Shooter</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./Gravitrex by John Dondzila (2002).zip</path>
+		<name>Gravitrex By John Dondzila</name>
+		<desc>Gravitrex is a clone of Gravitar, although with many differences, such as the addition of humans dotting the planetary landscapes that have to be rescued.</desc>
+		<releasedate>20020101T000000</releasedate>
+		<developer>John Dondzila</developer>
+		<publisher>Classic Game Creations</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Heads Up - Action Soccer (1983).zip</path>
+		<name>Heads Up - Action Soccer</name>
+		<desc>Take the ultimate soccer challenge... without ever leaving your seat! Play with a friend or tackle the computer itself in an action-packed soccer game that takes all the concentration, strategy and split-second reactions of the real thing! You&amp;apos;re in control as the realistic, dimensional players get the ball down the field by passing, bouncing and kicking it back and forth to one another - just like a real soccer game!
+HEADS-UP! And get ready for an exciting and demanding soccer tournament... complete with the roar of the crowd!</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>Milton Bradley Co.</publisher>
+		<genre>Sports / Sports / Football (Soccer)</genre>
+		<players>1-2</players>
+		<rating>0.45</rating>
+	</game>
+	<game>
+		<path>./Hyperchase (1982).zip</path>
+		<name>Hyperchase</name>
+		<desc>Watch our for the guardrail! You&amp;apos;re behind the wheel of your formula one racer about to start the world&amp;apos;s toughest grand prix. Try to stay alive through city streets and country roads. Start your engine - the start lights are counting down!</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Racing, Driving / Racing / Racing, Driving</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./Melody Master (1983).zip</path>
+		<name>Melody Master - Music Composition And Entertainment</name>
+		<desc>MELODY MASTER is a high performance learning tool that&amp;apos;s easy, educational and most of all...fun! Join the electronic revolution and let your own musical creativity come to life! State-of-the-art technology now makes it possible for you to read music, recognize notes by ear and create anything you can hear. Try to compose a hit song! Play and old favorite! Watch your musical dreams take shape and sound!</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Educational</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./Mine Storm (1982).zip</path>
+		<name>Mine Storm</name>
+		<desc>The game begins with a large enemy ship dropping mines onto the field as an ominous jingle plays, and moves from the top to the bottom of the screen, where it disappears. The player&amp;apos;s ship starts in the middle of the field with 5 lives. Numerous mines then start popping up. The player must destroy all of the mines in order to progress to the next minefield. All of the mines can be destroyed with one shot, or hit with the player&amp;apos;s ship, costing the player a life. There are 4 types of mines.
+This game came programmed onto the Vectrex.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Shooter</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Mine Storm II (1983).zip</path>
+		<name>Mine Storm 2</name>
+		<desc>Mine Storm is the built-in game that came with every Vectrex unit. It was also released in a 3-D version that required the use of the Vectrex 3D Imager and Mine Storm 2 is a debugged version of Mine Storm.
+One of the built-in versions of Mine Storm had a glitch that made the game crash at level 13, so GCE decided to send a copy of Mine Storm 2 to gamers that wrote to the company and complained.
+This game is rare, because most of the gamers didn&amp;apos;t know about the offer, and also because not many gamers got to level 13.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Shooter</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Nona3 by Manu (Mar 10) (2003).zip</path>
+		<name>Nona3 By Manu</name>
+		<desc>A golf game or perhaps a mini-golf game for the Vectrex.</desc>
+		<releasedate>20030310T000000</releasedate>
+		<publisher>Parssinen, Manu</publisher>
+		<genre>Sports / Golf / Sports</genre>
+	</game>
+	<game>
+		<path>./Patriots by John Dondzila (1996).zip</path>
+		<name>Patriots By John Dondzila</name>
+		<desc>Patriots is a clone of a popular arcade game from the 80&amp;apos;s. Patriots is faster and more challenging than other missile games. It is visually exciting, with many special effects, including fades, scaling and rotation. Game control is solid with additional options for those who need them.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>John Dondzila</developer>
+		<publisher>Classic Game Creations</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Patriots III - BALListics Busters by John Dondzila (1996-2002).zip</path>
+		<name>Patriots 3 - Ballistics Busters By John Dondzila</name>
+		<desc>Patriots III Ballistics Busters is a completely rewritten version of the original game with three cannons and unlimited ammo. In this version, the player&amp;apos;s cannons will require time to reload, but they will never run out of missiles like in the previous versions. Additionally, this version also has an option to control the player&amp;apos;s sites or reticle through analog controls, instead of just digital controls. These controls are more like the controls used in the arcade version which were those of a trackball.</desc>
+		<releasedate>20020101T000000</releasedate>
+		<developer>John Dondzila</developer>
+		<publisher>Classic Game Creations</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Patriots Remix by John Dondzila (1999).zip</path>
+		<name>Patriots Remix By John Dondzila</name>
+		<desc>The player controls a series of ground-level cannons and must use them to protect six bases which have no defenses. Waves of missiles will descend on a course to take out both the player&amp;apos;s cannons and bases. The farther along the waves get, the more missiles will attack simultaneously in addition to descending at a faster rate. To create even more difficulty, later in each wave, there will both be ships that fly over and release more missiles and smart bombs will fall from the sky. The ships&amp;apos; missiles acts just as the common missiles; however, the smart bombs will pick a target and avoid the player&amp;apos;s cannon fire. These smart bombs will stop and even rise to avoid the player&amp;apos;s fire. If an enemy successfully destroys a cannon, the player will lose the ability to fire from that cannon for the remainder of that wave. If all bases are destroyed, the game will be over.</desc>
+		<releasedate>19990101T000000</releasedate>
+		<developer>John Dondzila</developer>
+		<publisher>Classic Game Creations</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Polar Rescue (1983).zip</path>
+		<name>Polar Rescue</name>
+		<desc>Journey to the icy waters beneath the North Pole. As commander of a powerful and highly maneuverable submarine, you must rescue the survivors of an ill-fated expedition.
+Seek out the survivors on your sonar screen and pilot your sub to their rescue! To complete your mission, you must avoid deadly mine fields, enemy submarines and the terror of the maelstrom! Monitor your oxygen supply carefully and hurry! Lives are at stake!</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Action / Shooter / Vehicle, FPV / Shooter</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./Pole Position (1982).zip</path>
+		<name>Pole Position</name>
+		<desc>The spectacular arcade game, Pole Position, takes on an exciting new look through the magic of Vectrex! Experience all the challenge of a Grand Prix racing event with non-stop action that&amp;apos;ll leave you breathless!
+Do you possess the skill, dexterity and courage to pull out from the crowd for qualification in one of the exclusive starting positions... or will you end up as an also ran?</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./Repulse by John Dondzila (1999).zip</path>
+		<name>Repulse By John Dondzila</name>
+		<desc>Este es un clon de Eliminator, donde el jugador debe destruir una fortaleza flotante mientras evade las naves centinela. Las naves centinelas se descontrolarán cuando disparen, pero no pueden ser destruidas; el jugador solo puede dispararles y, con suerte, golpearlos contra la fortaleza, que los destruirá temporalmente (aunque reaparecerán en segundos), y también pueden dispararte de la misma manera. Si la fortaleza no se destruye después de un tiempo, su alienígena emergerá de ella y te perseguirá, pero si se dispara varias veces, volverá a aparecer dentro de la fortaleza.
+Chocar con la fortaleza o ser disparado por el alienígena hará que el jugador pierda una nave; Después de que se hayan agotado todas las naves, el juego termina. Se otorga un barco adicional cada vez que se destruye la fortaleza, pero cada vez que esto se logra, se agregan más y más barcos centinela a cada nivel sucesivo.</desc>
+		<releasedate>19990101T000000</releasedate>
+		<developer>John Dondzila</developer>
+		<publisher>Classic Game Creations</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Rip-Off (1982).zip</path>
+		<name>Rip Off</name>
+		<desc>Beware of scavenging pirates trying to steal your precious fuel cells! The more pirates you destroy, the faster their successors become. Guard your tanks carefully... you are always outnumbered!</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>Milton Bradley</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./Rockaroids Remix - 3rd Rock by John Dondzila (1996).zip</path>
+		<name>Rockaroids Remix - 3rd Rock By John Dondzila</name>
+		<desc>This is an Asteroids clone, where the player controls a ship that must destroy rockaroids by shooting at them. Large rockaroids will split into two medium ones when hit, which in turn split into two small ones. Bonus U.F.O.s can also be destroyed for large points, but they shoot back at the player. Additional ships are awarded with every 10,000 points and hyperspace can be used in an emergency to send the player&amp;apos;s ship to a random location on the screen, but they might explode upon re-entry.
+Being destroyed upon re-entry, being hit by a rockaroid or U.F.O. fire will destroy the player&amp;apos;s ship and the game will end when there are no more ships left.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>John Dondzila</developer>
+		<publisher>Classic Game Creations</publisher>
+		<genre>Simulation</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Ronen's Game Cart (2000) (Ronen Habot).zip</path>
+		<name>Ronen&amp;apos;s Game Cart</name>
+		<desc>This is a multicart that contains two games: Vaboom! and Vectrace. 
+Vaboom! - Like with Kaboom!, it is the player&amp;apos;s job to catch all of the bombs &amp;amp;quot;the man&amp;amp;quot; (as he is called in this version) at the top of the screen drops down with a set of paddles. Unlike with Kaboom! though, the game starts off faster, and if the player misses a bomb, the action keeps right on going, with a paddle being lost, unlike how it will stop with the original before starting over at the previous round. But like the original though, the game will pause in between every successful round. If the player loses all of their paddles the game will end. 
+Vectrace - The player has a certain amount of time to pass a certain amount of cars during a race before time runs out or the player destroys their car. If the player doesn&amp;apos;t occasionally increase their speed, their car will slow down by itself. The race takes place on a three lane road and other cars tend to overlap with each other, making the passing of the cars difficult at times.</desc>
+		<releasedate>20000101T000000</releasedate>
+		<developer>Ronen Habot</developer>
+		<publisher>Classic Game Creations</publisher>
+		<genre>Compilation</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Scramble (1982).zip</path>
+		<name>Scramble</name>
+		<desc>Watch out for that next mountain! Maneuver your ship over a rough terrain in an effort to destroy the enemy base. Careful piloting alone won&amp;apos;t get you to your destination... You must brave rockets, UFOs, flamoids and some very tight tunnels. Few people have ever seen the enemy base, let alone destroy it. Will you be one of the select few?
+</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Konami</developer>
+		<publisher>GCE</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./Solar Quest (1982).zip</path>
+		<name>Solar Quest</name>
+		<desc>How many types of alien vessels will you be able to destroy? Seven different types are after you. You must first destroy them and then attempt to rescue the survivors before that float into the sun. Don&amp;apos;t get your ship too close to the sun... its high temperatures can destroy you.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>Milton Bradley</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./Space Wars (1982).zip</path>
+		<name>Space Wars</name>
+		<desc>Who says there are no rules in intergalactic warfare. Pick your own - bounce, expanded universe, black hole - as you embark on a deadly dogfight.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>Milton Bradley</publisher>
+		<genre>Shooter</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./Spike (1983).zip</path>
+		<name>Spike</name>
+		<desc>The dastardly villain, Spud, has kidnapped our heroine, the lovely and oh so innocent, Molly, and taken her far away to his secret hideout. &amp;amp;quot;Eek! Help, Spike!&amp;amp;quot;
+Spike, our courageous hero and Molly&amp;apos;s true love, races to her rescue. He&amp;apos;ll be relying on your skills and split-second timing to help him in his quest to save poor Molly. Maneuver Spike through treacherous obstacles and avoid the dangerous creatures along the way to Spud&amp;apos;s hideout. If you&amp;apos;re successful, Spike can rescue Molly and the two will live happily ever after - that is until Spud strikes again. &amp;amp;quot;Oh. No!&amp;amp;quot;</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Platform / Action</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./Spike Hoppin' by John Dondzila (1998).zip</path>
+		<name>Spike Hoppin&amp;apos; By John Dondzila</name>
+		<desc>Spike Hoppin&amp;apos; is a game where you make Spike hop on blocks, and change all their &amp;amp;quot;colors&amp;amp;quot;. Spud returns and will try to stop Spike, as well as other enemies and a few friends too.
+Spike Hoppin&amp;apos; includes digitized speech (Spike talks again!), as well as a bonus hidden game and a few other surprises !</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>John Dondzila</developer>
+		<publisher>Classic Game Creations</publisher>
+		<genre>Compilation</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Spinball (1983).zip</path>
+		<name>Spin Ball</name>
+		<desc>Get ready for even more excitement and split-second action than traditional arcade pinball. SpinBall&amp;apos;s special features like a ball splitter, drop targets and ball savers will give you the ultimate pinball challenge. It even TILTS!
+SpinBall&amp;apos;s action moves fast and furious. You&amp;apos;ll need your sharpest reflexes to keep the ball in play and rack up bonus points.
+</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Pinball</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./Star Castle (1983).zip</path>
+		<name>Star Castle</name>
+		<desc>You and other experienced intergalactic voyagers have heard about and shared the legend of Star Castle - a mysterious fortress in a far away galaxy filled with incredible riches and surrounded by revolving walls of shimmering solid gold. Yet no one, until now, has ever actually seen the Castle - or lived to tell about it!
+As you approach, you are overwhelmed with the beauty of the Castle but you suddenly realize that the golden walls hide a deadly arsenal. To survive you must destroy the walls and the powerful Energy Cannon they shield. Perhaps you will be the first to survive the Star Castle&amp;apos;s arsenal and prove the legend true. Perhaps not!</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Cinematronics</developer>
+		<publisher>GCE</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./Star Fire Spirits by John Dondzila (1999).zip</path>
+		<name>Star Fire Spirits By John Dondzila</name>
+		<desc>This is a clone of the Atari Star Wars Vector game, which consists of three waves. The player starts with six shield units, which will drop whenever a spaceship or other obstacle collides with the player or the player is hit by enemy fire; if the player is hit when he has no more shields left, the game will end.</desc>
+		<releasedate>19990101T000000</releasedate>
+		<developer>John Dondzila</developer>
+		<publisher>Classic Game Creations</publisher>
+		<genre>Simulation</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Star Hawk (1982).zip</path>
+		<name>Starhawk</name>
+		<desc>Fasten your seatbelt... you&amp;apos;re the pilot defending the sovereignty of your planet. Don&amp;apos;t blink - you might miss one of the alien vessels.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>Milton Bradley</publisher>
+		<genre>Shoot&amp;apos;em Up / Shooter / Shooter / Vehicle, FPV</genre>
+		<players>1-2</players>
+		<rating>0.65</rating>
+	</game>
+	<game>
+		<path>./Star Ship (1982).zip</path>
+		<name>Star Trek - The Motion Picture</name>
+		<desc>Welcome, Captain Kirk, to your command on the Starship Enterprise. Your mission is to seek out and destroy the enemy Klingon Mothership. Travel through nine sectors of space, each more difficult, or take a shortcut through the Black Hole. Be careful ... the Klingons and Romulans are hiding in space, waiting to destroy you at every turn!
+</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Shooter / Shooter / Vehicle, FPV</genre>
+		<players>1</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./Star Trek - The Motion Picture (1982).zip</path>
+		<name>Star Trek - The Motion Picture</name>
+		<desc>Welcome, Captain Kirk, to your command on the Starship Enterprise. Your mission is to seek out and destroy the enemy Klingon Mothership. Travel through nine sectors of space, each more difficult, or take a shortcut through the Black Hole. Be careful ... the Klingons and Romulans are hiding in space, waiting to destroy you at every turn!
+</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Shooter / Shooter / Vehicle, FPV</genre>
+		<players>1</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./Tour De France (1983).zip</path>
+		<name>Tour De France</name>
+		<desc>A one player racing game published and developed by GCE in 1983.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Sports / Cycling / Racing, Driving / Sports</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Web Warp (1983).zip</path>
+		<name>Web Wars</name>
+		<desc>Enter a galaxy of the future filled with adventure and danger - a galaxy unlike any you have imagined before.
+You become the Hawk King - a creature capable of incredible speed and power - as you attempt to capture the amazing creatures that inhabit the speeding Web of Fantasy. All 20 creatures are protected by guardians and the dreaded Cosmic Dragon and each will become progressively more difficult to capture. No one has ever captured the elusive twentieth creature. Will you?</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>GCE</developer>
+		<publisher>GCE</publisher>
+		<genre>Shooter / Vehicle, Diagonal / Shooter</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+</gameList>

@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./- Demos -/Bricks (Demo).zip</path>
+		<name>Demo Bricks</name>
+		<desc>A simple proof of concept for an Arkanoid style game. Movement and collisions are fully working, but you can&amp;apos;t beat the level or die.</desc>
+		<releasedate>20210921T000000</releasedate>
+		<developer>Carra</developer>
+		<genre>Action / Breakout games / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Demos -/Pseudo-3D Racer (Demo).zip</path>
+		<name>ZZZ(notgame):Demo-Pseudo3DRacer</name>
+		<desc>A demo showing some advanced pseudo-3D effects. With these techniques you could create an old-school racer like OutRun for Vircon32.</desc>
+		<releasedate>20230203T000000</releasedate>
+		<developer>Carra</developer>
+		<genre>Racing TPV / Racing, Driving</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Demos -/Triple Bubble (Demo).zip</path>
+		<name>Demo-TripleBubble</name>
+		<desc>A bubble shooting game where you can control 3 launchers to cover a wider playfield, or play a classic mode with a single launcher.</desc>
+		<releasedate>20211226T000000</releasedate>
+		<developer>Carra</developer>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Demos -/Virconstein 3D (Demo).zip</path>
+		<name>ZZZ(notgame):Virconstein3D</name>
+		<desc>An impressive first-person 3D environment you can navigate. Remember that this console has no 3D graphics! To achieve this, heavy assembly optimizations were used.</desc>
+		<releasedate>20220320T000000</releasedate>
+		<developer>r2d2rigo</developer>
+		<genre>Demo</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./2048.zip</path>
+		<name>2048</name>
+		<desc>A port of the classic puzzle game, with improved graphics and sound.</desc>
+		<releasedate>20210921T000000</releasedate>
+		<developer>Carra</developer>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Basic Platformer.zip</path>
+		<name>BasicPlatformer</name>
+		<desc>A platformer game, simple but quite polished. Includes 30 levels split into 3 worlds. This game is also meant as an example project showing how to make a basic full game for the console.</desc>
+		<releasedate>20211207T000000</releasedate>
+		<developer>Carra</developer>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Bricks (Demo).zip</path>
+		<name>Demo Bricks</name>
+		<desc>A simple proof of concept for an Arkanoid style game. Movement and collisions are fully working, but you can&amp;apos;t beat the level or die.</desc>
+		<releasedate>20210921T000000</releasedate>
+		<developer>Carra</developer>
+		<genre>Action / Breakout games / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Chip-8 Emulator.zip</path>
+		<name>Chip8Emulator</name>
+		<desc>This is not a game in itself, but an emulator of another little virtual console called Chip-8. You can play Chip-8 games by converting them into Vircon32 memory cards!</desc>
+		<releasedate>20221013T000000</releasedate>
+		<developer>Carra</developer>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Fierce Soldier.zip</path>
+		<name>FierceSoldier</name>
+		<desc>This is a Contra style game where you shoot at enemies in 3 levels. This game was made in 10 days, during the First Vircon32 Jam held at itch.io.</desc>
+		<releasedate>20220320T000000</releasedate>
+		<developer>Carra</developer>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./JellyFish.zip</path>
+		<name>JellyFish</name>
+		<desc>As a jellyfish, you must try to dodge other sea creatures to stay alive. Try to get a high score, and you can save it if you use a memory card!</desc>
+		<releasedate>20221010T000000</releasedate>
+		<developer>The R</developer>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Mahjong.zip</path>
+		<name>Mahjong</name>
+		<desc>A Vircon32 version of Mahjong solitaire. Includes 4 different layouts and quality of life features like hints and option to undo/redo.</desc>
+		<releasedate>20230611T000000</releasedate>
+		<developer>Carra</developer>
+		<genre>Mahjong / Asiatic board game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./MineSweeper.zip</path>
+		<name>MineSweeper</name>
+		<desc>A Vircon32 version of the classic Windows game. It features the same 3 board sizes but adapted to a more arcade-like experience.</desc>
+		<releasedate>20220722T000000</releasedate>
+		<developer>Carra</developer>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./One Skill.zip</path>
+		<name>One Skill</name>
+		<desc>In this platformer you have 4 different skills but you can only use one at a time. Choose a skill to complete each of the sections across 4 levels.</desc>
+		<releasedate>20231015T000000</releasedate>
+		<developer>Carra</developer>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Party Man.zip</path>
+		<name>PartyMan</name>
+		<desc>A simple pacman clone for Vircon32. Just drink the beer and avoid the cops :)</desc>
+		<releasedate>20220320T000000</releasedate>
+		<developer>SrxRaposo</developer>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pseudo-3D Racer (Demo).zip</path>
+		<name>ZZZ(notgame):Demo-Pseudo3DRacer</name>
+		<desc>A demo showing some advanced pseudo-3D effects. With these techniques you could create an old-school racer like OutRun for Vircon32.</desc>
+		<releasedate>20230203T000000</releasedate>
+		<developer>Carra</developer>
+		<genre>Racing TPV / Racing, Driving</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Puzzle Land.zip</path>
+		<name>Puzzle Land</name>
+		<desc>Puzzle Land is a remake of the gameboy game Daedalian opus also known as puzzle road. The game play and levels are the same but the graphics, music sounds have changed. It&amp;apos;s a puzzle game with 36 levels.</desc>
+		<releasedate>20240819T000000</releasedate>
+		<developer>Willems Davy aka Joyrider3774</developer>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./RetroTime.zip</path>
+		<name>Retrotime</name>
+		<desc>RetroTime for vircon32 is a game containing 8 retro based games playable in 3 game modes being Retro Carousel, Time Attack and Lives mode. The game is a port from the Playdate version which was a port from the SDL2 version from a competition entry for Fuze 4 for Nintendo switch, in collaboration with Wireframe magazine.</desc>
+		<releasedate>20240814T000000</releasedate>
+		<developer>Willems Davy aka Joyrider3774</developer>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Simple Tennis.zip</path>
+		<name>SimpleTennis</name>
+		<desc>A Vircon32 version of the classic Pong. It allows you to play either 2-player matches, or against the CPU with 3 difficulty settings.</desc>
+		<releasedate>20220102T000000</releasedate>
+		<developer>Jack Brian</developer>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Solitaire.zip</path>
+		<name>Solitaire</name>
+		<desc>The classic card solitaire, now for Vircon32. Updated version with difficulty selection (drawing 1, 2 or 3 cards).</desc>
+		<releasedate>20220810T000000</releasedate>
+		<developer>Carra</developer>
+		<genre>Playing cards</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Tic Tac Toe.zip</path>
+		<name>vircon32-tic-tac-toe</name>
+		<desc>A simple Tic Tac Toe port, for 2 players only. They both share the same gamepad. This game was made in a single day!</desc>
+		<releasedate>20220912T000000</releasedate>
+		<developer>Chandler Kluser</developer>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Triple Bubble (Demo).zip</path>
+		<name>Demo-TripleBubble</name>
+		<desc>A bubble shooting game where you can control 3 launchers to cover a wider playfield, or play a classic mode with a single launcher.</desc>
+		<releasedate>20211226T000000</releasedate>
+		<developer>Carra</developer>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Virconstein 3D (Demo).zip</path>
+		<name>ZZZ(notgame):Virconstein3D</name>
+		<desc>An impressive first-person 3D environment you can navigate. Remember that this console has no 3D graphics! To achieve this, heavy assembly optimizations were used.</desc>
+		<releasedate>20220320T000000</releasedate>
+		<developer>r2d2rigo</developer>
+		<genre>Demo</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Vitris.zip</path>
+		<name>Vitris</name>
+		<desc>The classic puzzle, ported to Vircon32! This is a basic but polished version. It&amp;apos;s likely that it will get updated with extra game modes, so stay tuned.</desc>
+		<releasedate>20230410T000000</releasedate>
+		<developer>Carra</developer>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+</gameList>

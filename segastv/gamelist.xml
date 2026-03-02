@@ -1,0 +1,935 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./astrass.zip</path>
+		<name>Astra Superstars</name>
+		<desc>An anime style fighting game reminiscent of &amp;amp;quot;Waku Waku 7&amp;amp;quot;, also by Sunsoft.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Sunsoft</developer>
+		<publisher>Sunsoft</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./bakubaku.zip</path>
+		<name>Baku Baku Animal</name>
+		<desc>A &amp;amp;quot;Columns&amp;amp;quot; style puzzle game where you attempt to line up blocks featuring the animal&amp;apos;s favorite food. When this happens, the animal eats the food causing the other player to receive more blocks.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Puzzle / Puzzle / Fall</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./batmanfr.zip</path>
+		<name>Batman Forever</name>
+		<desc>A side scrolling beat&amp;apos;em-up for one or two players based on the movie of the same name, featuring the Dark Knight and his side-kick, Robin. Players control either Batman or Robin as they fight their way through numerous stages, facing battles with two of Batman&amp;apos;s notorious foes, &amp;apos;Two-Face&amp;apos; and &amp;apos;The Riddler&amp;apos;.
+Numerous weapons can be used throughout the game to aid Batman in his quest; including the Bat-a-rang, Batrope, Gas Gun and the Metal Cutter. Batman can reach high platforms with the use of the Batrope.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Acclaim Entertainment</developer>
+		<publisher>Acclaim Entertainment</publisher>
+		<genre>Beat&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./choroqhr.zip</path>
+		<name>Choro Q Hyper Racing 5</name>
+		<desc>Choro-Q is a racing game based on a series starring Choro-Q, the spring-powered minicar created by Takara (now Takara Tomy).</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Takara</developer>
+		<publisher>SEGA</publisher>
+		<genre>Racing, Driving</genre>
+	</game>
+	<game>
+		<path>./colmns97.zip</path>
+		<name>Columns &amp;apos;97</name>
+		<desc>Sets of colored jewels fall in random order. The object of the game is to arrange the jewels vertically, horizontally or diagonally in rows of three or more to make them disappear.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Puzzle / Puzzle / Fall</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./cotton2.zip</path>
+		<name>Cotton 2</name>
+		<desc>Far south of the Kingdom of Filament, the land of witches and fairies, lies the Pumpkin Kingdom. The people live in peace because of the power of the &amp;amp;quot;Water Willow&amp;amp;quot;, a magical treasure that protects them and preserves the magical balance of the land.
+One day, one of the kingdom&amp;apos;s princesses, the headstrong witch Appli, secretly takes the Water Willow from the castle in the middle of the night to fulfill her own wishes. However, a sudden wind blows Appli and the Water Willow into the forest on the edge of the city. She searches for the Water Willow but cannot find it. The witch Cotton happens by and overhears that Appli is searching for a Willow. Obsessed with the magical candy Willow, Cotton sets off to find the Water Willow herself so she can eat it.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Success</developer>
+		<publisher>Success</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./cottonbm.zip</path>
+		<name>Cotton Boomerang</name>
+		<desc>Cotton Boomerang, the sequel to Cotton 2, reuses the same graphics, sound, and enemies, but with revamped gameplay. Gone are life bars and extra lives — you now play with a tag-team of 3 characters, each with unique magic and secondary attacks. Experience is gained through bonus items, and full-screen spells are replaced by smart-bombs triggered when switching characters. The game also introduces new moves, counters, power-ups, and combos. While Cotton 2 leaned more tactical, Boomerang cranks up the speed and chaos for pure, all-out action.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Success</developer>
+		<publisher>Success</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./critcrsh.zip</path>
+		<name>Critter Crusher</name>
+		<desc>Critter Crusher is a wake a mole game called Tatakot in Japan.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Various</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./danchih.zip</path>
+		<name>Danchi De Hanafuda</name>
+		<desc>
+A Japanese hanafuda card game.</desc>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Tecmo</developer>
+		<publisher>Altron</publisher>
+		<genre>Asiatic board game / Hanafuda</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./danchiq.zip</path>
+		<name>Danchi De Quiz - Okusan Yontaku Desuyo!</name>
+		<desc>Danchi de Quiz: Okusan Yontaku Desuyo! is a japanese quiz game.</desc>
+		<releasedate>20000101T000000</releasedate>
+		<developer>Altron</developer>
+		<publisher>Altron</publisher>
+		<genre>Quiz / Japanese / Quiz</genre>
+		<players>1</players>
+		<rating>0.3</rating>
+	</game>
+	<game>
+		<path>./decathlt.zip</path>
+		<name>Decathlete</name>
+		<desc>Decathlete is a sports game in which ten events from the Summer Olympic Games are offered to you.
+Choose your character carefully, because everyone has their favorite disciplines, and get started! You will need to demonstrate dexterity and perfect timing in order to succeed in your test.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Multisports / Sports</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./decathlto.zip</path>
+		<name>Decathlete</name>
+		<desc>Decathlete is a sports game in which ten events from the Summer Olympic Games are offered to you.
+Choose your character carefully, because everyone has their favorite disciplines, and get started! You will need to demonstrate dexterity and perfect timing in order to succeed in your test.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Multisports / Sports</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./dfeverg.zip</path>
+		<name>Dancing Fever Gold</name>
+		<desc>Relive your neon-lit arcade days and rule the dance floors once again! Slide, swipe, and spin following the arrows to win big prizes. Enter the Dancing Fever slot casino booth now. Burn up the dance floor with your feverish dance moves in the form of free spins and multipliers. Wow the crowd and claim the crown for a chance to win a massive arcade jackpot worth 65,000x your stake. Show the kids how it&amp;apos;s done on the dance floor of the Dancing Fever Bitcoin slot.</desc>
+		<releasedate>20010101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Music and Dancing</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./diehard.zip</path>
+		<name>Hard Arcade, Die</name>
+		<desc>Players take on the role of two SWAT team members who must fight their way through a terrorist-filled sky scraper to eventually reach and defeat the head of the terrorist organisation and rescue the President&amp;apos;s daughter. Players must clear each area of all terrorists before they can progress to the next. The terrorists can be defeated by punching and kicking them until their health bars are depleted. In addition to hand-to-hand combat, players can also utilise various weapons and objects, including handguns, machine guns, missile launchers, anti-tank cannons, knives, sticks, fireaxes, spray cans, pepper shakers, steel pipes, brooms, bottles and, at one point, a grandfather clock.
+When the SWAT members finally confront the crime boss, they will have to face him twice; first in the office and then on the rooftop. On the rooftop, he will be armed with swords and more difficult to hurt. After the boss is defeated for the second time, The President&amp;apos;s daughter is rescued.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Beat&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./dnmtdeka.zip</path>
+		<name>Hard Arcade, Die</name>
+		<desc>Players take on the role of two SWAT team members who must fight their way through a terrorist-filled sky scraper to eventually reach and defeat the head of the terrorist organisation and rescue the President&amp;apos;s daughter. Players must clear each area of all terrorists before they can progress to the next. The terrorists can be defeated by punching and kicking them until their health bars are depleted. In addition to hand-to-hand combat, players can also utilise various weapons and objects, including handguns, machine guns, missile launchers, anti-tank cannons, knives, sticks, fireaxes, spray cans, pepper shakers, steel pipes, brooms, bottles and, at one point, a grandfather clock.
+When the SWAT members finally confront the crime boss, they will have to face him twice; first in the office and then on the rooftop. On the rooftop, he will be armed with swords and more difficult to hurt. After the boss is defeated for the second time, The President&amp;apos;s daughter is rescued.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Beat&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./ejihon.zip</path>
+		<name>Ejihon Tantei Jimusyo</name>
+		<desc>Ejihon Tantei Jimusho is a 1995 arcade game in which you use a magnifying glass to find clues to solve a mystery.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./elandore.zip</path>
+		<name>Elan Doree - Legend Of Dragoon</name>
+		<desc>The game is a 3D fighting game in which fighters battle each other while riding dragons.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Sai-Mate</developer>
+		<publisher>Sai-Mate</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./fanzonem.zip</path>
+		<name>Fantasy Zone</name>
+		<desc>The Fantasy Zone is under attack by an army of ruthless, yet undeniably cute, alien enemies. A fearless space fighter by the name of &amp;apos;Opa-opa&amp;apos; (a craft that is as cute as the game&amp;apos;s enemies, featuring wings and feet - the latter appearing whenever the player flies down to ground level at the bottom of the screen) must stop the alien invasion to restore peace to the Fantasy Zone, as well as finding his missing father, &amp;apos;Opapa&amp;apos;, in the process.</desc>
+		<releasedate>19860101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./ffreveng.zip</path>
+		<name>Final Fight Revenge</name>
+		<desc>Final Fight Revenge is a 1-on-1 fighting game based on the &amp;amp;quot;Final Fight&amp;amp;quot; series.</desc>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./fhboxers.zip</path>
+		<name>Funky Head Boxers</name>
+		<desc>A comical and utterly bizarre 3-D boxing game from Sega featuring boxers with, what else, FUNKY HEADS!</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Sports / Boxing</genre>
+		<players>1-4</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./findlove.zip</path>
+		<name>Zenkoku Seifuku Bishoujo Grand Prix Find Love</name>
+		<desc>Find Love is an adult jigsaw puzzle game featuring ten different girls to choose from. Players must successfully complete the puzzle in the allotted time limit in order to see the next image and continue through the game.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Daiki</developer>
+		<publisher>Tecmo</publisher>
+		<genre>Puzzle / Puzzle / Glide</genre>
+		<players>1-4</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./finlarch.zip</path>
+		<name>Super Major League / Final Arch</name>
+		<desc>Super Major League ist ein Baseball-Sport-Videospiel, das 1995 von Sega für Arkaden entwickelt und veröffentlicht wurde. Es ist ein Nachfolger von Segas Arcade-Baseballspiel Major League aus dem Jahr 1985.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Sports / Baseball</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./gaxeduel.zip</path>
+		<name>Golden Axe - The Duel</name>
+		<desc>A one-on-one fighting game based on the popular series.</desc>
+		<releasedate>19940101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./grdforce.zip</path>
+		<name>Guardian Force</name>
+		<desc>The player controls a tank that can fire in eight directions. While the body of the tank can be moved freely around the screen, each press of the outer buttons will rotate the tank&amp;apos;s turret 45 degrees clockwise or counter-clockwise. The tank/screen will scroll vertically for much of the game, but will sometimes be reoriented midlevel to scroll horizontally or diagonally.
+There are five unique weapons which can be used, each of them has a designated color (red, yellow, green, purple, and blue respectively) and special attack (bomb equivalent), and will increase in damage/ability as the tank&amp;apos;s level increases. The tank also has a standard repeating shot that will always fire in the direction the screen is scrolling.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Success</developer>
+		<publisher>Success</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1-4</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./groovef.zip</path>
+		<name>Groove On Fight - Gouketsuji Ichizoku 3</name>
+		<desc>A Tag-Team 2-D fighting game from Atlus. Select a team of 2 characters and face off against the rest. Players can &amp;apos;tag&amp;apos; their ally watching from the sideline to recover stamina.
+The game features an original cast of characters, and also features the Goketsuji sister Oume and Utane (Stuck together back-to back) from &amp;amp;quot;Power Instinct 2&amp;amp;quot;, and Popura - who is similar to Kurara from PI2.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Atlus</developer>
+		<publisher>Atlus</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./hanagumi.zip</path>
+		<name>Hanagumi Taisen Columns - Sakura Wars</name>
+		<desc>A competitive variation of Columns featuring characters from the Sakura Taisen series.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Puzzle / Puzzle / Fall</genre>
+		<players>1-4</players>
+		<rating>0.65</rating>
+	</game>
+	<game>
+		<path>./introdon.zip</path>
+		<name>Karaoke Quiz Intro Don Don!</name>
+		<desc>Karaoke Quiz Intro Don Don! is a karaoke quiz game.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Success</developer>
+		<publisher>Sunsoft</publisher>
+		<genre>Quiz / Quiz / Japanese</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./kiwames.zip</path>
+		<name>Pro Mahjong Kiwame S</name>
+		<desc>Again a Mahjong game</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Athena</developer>
+		<publisher>Athena</publisher>
+		<genre>Asiatic board game / Mahjong</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./magzun.zip</path>
+		<name>Magical Zunou Power</name>
+		<desc>Magical Zunou Power is a colorful and dynamic arcade trivia and logic game based on the popular Japanese television show of the same name broadcast on NTV. Its title translates as Magical Brain Power, and that&amp;apos;s precisely what it challenges: the player&amp;apos;s mental agility. The cartoonish characters and vibrant use of colors make it accessible and appealing to all ages, although it requires quick reflexes and a good understanding of Japanese to progress through the levels.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Quiz / Quiz / Japanese</genre>
+	</game>
+	<game>
+		<path>./maruchan.zip</path>
+		<name>Maru-chan De Goo!</name>
+		<desc>Maru-Chan de Goo! is a minigame set on Maruchan Noodle.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Compilation</genre>
+		<players>1-2</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./mausuke.zip</path>
+		<name>Mausuke No Ojama The World</name>
+		<desc>Mausuke no Ojama the World is a Puyo Puyo clone, by Data East. The major difference is that color cells fall three by three, rather than two by two. The rest of the gameplay is otherwise fairly identical.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Data East</developer>
+		<publisher>Data East</publisher>
+		<genre>Puzzle / Fall / Puzzle</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./micrombc.zip</path>
+		<name>Microman Battle Charge</name>
+		<desc>From Microman Series and Toys, control your minirobot to exterminate your ennemis.</desc>
+		<releasedate>19990101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Various</genre>
+		<players>1-4</players>
+		<rating>0.3</rating>
+	</game>
+	<game>
+		<path>./myfairld.zip</path>
+		<name>Virtual Mahjong 2 - My Fair Lady</name>
+		<desc>Virtual Mahjong 2 - My Fair Lady is a Mahjong game.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Micronet</developer>
+		<publisher>Micronet</publisher>
+		<genre>Asiatic board game / Mahjong</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./nameclub.zip</path>
+		<name>ZZZ(notgame):Name Club</name>
+		<releasedate>19960101T000000</releasedate>
+	</game>
+	<game>
+		<path>./nclubv2.zip</path>
+		<name>ZZZ(notgame):Name Club Ver.2</name>
+		<releasedate>19960101T000000</releasedate>
+	</game>
+	<game>
+		<path>./nclubv3.zip</path>
+		<name>ZZZ(notgame):Name Club Ver.3</name>
+		<desc>Name Club (c) 1996 Sega.  - TRIVIA -  This game runs on the Sega Titan Video (ST-V) hardware.  - SOURCES -  Game&amp;apos;s rom.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Various</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./othellos.zip</path>
+		<name>Othello Shiyouyo</name>
+		<desc>Othello or Reversi is a strategy board game for two players, played on an 8×8 uncheckered board. There are sixty-four identical game pieces called disks (often spelled &amp;amp;quot;discs&amp;amp;quot;), which are light on one side and dark on the other. Players take turns placing disks on the board with their assigned color facing up. During a play, any disks of the opponent&amp;apos;s color that are in a straight line and bounded by the disk just placed and another disk of the current player&amp;apos;s color are turned over to the current player&amp;apos;s color.</desc>
+		<releasedate>19980401T000000</releasedate>
+		<developer>Success</developer>
+		<publisher>Success</publisher>
+		<genre>Asiatic board game / Othello</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./patocar.zip</path>
+		<name>Hashire Patrol Car</name>
+		<desc>Hashire Patrol car is a rare STV Cartridge with a similar feeling to Waku Waku Patrol Car and possibly a medal game or a kids game because his simplicity</desc>
+		<releasedate>20010101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./pblbeach.zip</path>
+		<name>Pebble Beach - The Great Shot</name>
+		<desc>Pebble Beach - The Great Shot is a golf game taking his name from the californian golf circuit.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>T&amp;amp;E Soft</developer>
+		<publisher>T&amp;amp;E Soft</publisher>
+		<genre>Sports / Sports / Golf</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./pckobe99.zip</path>
+		<name>ZZZ(notgame):Print Club 2 Kobe Luminaire &amp;apos;99</name>
+		<releasedate>19970101T000000</releasedate>
+	</game>
+	<game>
+		<path>./pclb2elk.zip</path>
+		<name>ZZZ(notgame):Print Club 2 Earth Limited Kobe</name>
+		<desc>Print Club 2 Earth Limited Kobe (c) 1997 Atlus Co., Ltd.  - SOURCES -  Game&amp;apos;s ROM.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Atlus</developer>
+		<publisher>Atlus</publisher>
+		<genre>Various / Print Club / Various</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./pclove.zip</path>
+		<name>ZZZ(notgame):Print Club Lovelove</name>
+		<releasedate>19970101T000000</releasedate>
+	</game>
+	<game>
+		<path>./pclove2.zip</path>
+		<name>ZZZ(notgame):Print Club Lovelove Ver 2</name>
+		<releasedate>19970101T000000</releasedate>
+	</game>
+	<game>
+		<path>./pclub2.zip</path>
+		<name>ZZZ(notgame):Print Club 2</name>
+		<desc>Print Club 2 (c) 1997 Atlus.  - TRIVIA -  Michael Jackson used to own this game (Seral number 848196). It was sold at the official Michael Jackson Auction on Apr. 24th, 2009.  - SOURCES -  Game&amp;apos;s ROM.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Atlus</developer>
+		<publisher>Atlus</publisher>
+		<genre>Various / Print Club / Various</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./pclub26w.zip</path>
+		<name>ZZZ(notgame):Print Club 2 Vol. 6 Winter</name>
+		<releasedate>19970101T000000</releasedate>
+	</game>
+	<game>
+		<path>./pclub26wa.zip</path>
+		<name>ZZZ(notgame):Print Club 2 Vol. 6 Winter</name>
+		<releasedate>19970101T000000</releasedate>
+	</game>
+	<game>
+		<path>./pclub27s.zip</path>
+		<name>ZZZ(notgame):Print Club 2 Vol. 7 Spring</name>
+		<releasedate>19970101T000000</releasedate>
+	</game>
+	<game>
+		<path>./pclub2fc.zip</path>
+		<name>ZZZ(notgame):Print Club 2 Felix The Cat</name>
+		<releasedate>19990101T000000</releasedate>
+	</game>
+	<game>
+		<path>./pclub2kc.zip</path>
+		<name>ZZZ(notgame):Print Club Kome Kome Club</name>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Atlus</developer>
+		<publisher>Atlus</publisher>
+		<genre>Various / Print Club / Various</genre>
+	</game>
+	<game>
+		<path>./pclub2pe.zip</path>
+		<name>ZZZ(notgame):Print Club 2 Pepsiman</name>
+		<releasedate>19970101T000000</releasedate>
+	</game>
+	<game>
+		<path>./pclub2pf.zip</path>
+		<name>ZZZ(notgame):Print Club 2 Puffy</name>
+		<releasedate>19980101T000000</releasedate>
+	</game>
+	<game>
+		<path>./pclub2v3.zip</path>
+		<name>ZZZ(notgame):Print Club 2 Vol. 3</name>
+		<releasedate>19990101T000000</releasedate>
+	</game>
+	<game>
+		<path>./pclub2wb.zip</path>
+		<name>ZZZ(notgame):Print Club 2 Warner Bros</name>
+		<releasedate>19970101T000000</releasedate>
+	</game>
+	<game>
+		<path>./pclubol.zip</path>
+		<name>ZZZ(notgame):Print Club Olive</name>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Atlus</developer>
+		<publisher>Atlus</publisher>
+		<genre>Various / Print Club / Various</genre>
+	</game>
+	<game>
+		<path>./pclubor.zip</path>
+		<name>ZZZ(notgame):Print Club Goukakenran</name>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Atlus</developer>
+		<publisher>Atlus</publisher>
+		<genre>Various / Print Club / Various</genre>
+	</game>
+	<game>
+		<path>./pclubpok.zip</path>
+		<name>ZZZ(notgame):Print Club Pokemon B</name>
+		<desc>Print Club Pokemon (c) 1999 Atlus.  - SOURCES -  Game&amp;apos;s ROM.</desc>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Atlus</developer>
+		<publisher>Atlus</publisher>
+		<genre>Various / Print Club / Various</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./pclubyo2.zip</path>
+		<name>ZZZ(notgame):Print Club Yoshimoto V2</name>
+		<releasedate>19970101T000000</releasedate>
+	</game>
+	<game>
+		<path>./pclubys.zip</path>
+		<name>Puzzle Club (Yun Sung)</name>
+		<desc>This game contains 6 games: Magic Eye (150 levels and different backgrounds), Box Logic (a &amp;amp;quot;Logic Pro&amp;amp;quot; clone with 72 nudity background), Mad Ball (a breakout featuring 42 levels and 72 nudity background), Magic Bubble (a &amp;amp;quot;Puzzle Bobble&amp;amp;quot; clone featuring 30 levels and as usual 72 nudity background), Bogle Puyo (a &amp;amp;quot;Puyo Puyo&amp;amp;quot; clone), Rocktris (a &amp;amp;quot;Tetris&amp;amp;quot; clone featuring 72 nudity background).</desc>
+		<releasedate>20000101T000000</releasedate>
+		<developer>Yun Sung</developer>
+		<publisher>Yun Sung</publisher>
+		<genre>Adults / Action / Breakout games / Action</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./pclubysa.zip</path>
+		<name>Puzzle Club (Yun Sung)</name>
+		<desc>This game contains 6 games: Magic Eye (150 levels and different backgrounds), Box Logic (a &amp;amp;quot;Logic Pro&amp;amp;quot; clone with 72 nudity background), Mad Ball (a breakout featuring 42 levels and 72 nudity background), Magic Bubble (a &amp;amp;quot;Puzzle Bobble&amp;amp;quot; clone featuring 30 levels and as usual 72 nudity background), Bogle Puyo (a &amp;amp;quot;Puyo Puyo&amp;amp;quot; clone), Rocktris (a &amp;amp;quot;Tetris&amp;amp;quot; clone featuring 72 nudity background).</desc>
+		<releasedate>20000101T000000</releasedate>
+		<developer>Yun Sung</developer>
+		<publisher>Yun Sung</publisher>
+		<genre>Adults / Action / Breakout games / Action</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./pcpooh2.zip</path>
+		<name>ZZZ(notgame):Print Club Winnie-the-pooh Vol. 2</name>
+		<releasedate>19970101T000000</releasedate>
+	</game>
+	<game>
+		<path>./pcpooh3.zip</path>
+		<name>ZZZ(notgame):Print Club Winnie-the-pooh Vol. 3</name>
+		<releasedate>19980101T000000</releasedate>
+	</game>
+	<game>
+		<path>./prc28su.zip</path>
+		<name>ZZZ(notgame):Print Club 2 Vol. 8 Summer</name>
+		<releasedate>19970101T000000</releasedate>
+	</game>
+	<game>
+		<path>./prc297wi.zip</path>
+		<name>ZZZ(notgame):Print Club 2 &amp;apos;97 Winter Ver</name>
+		<desc>Print Club es un pequeño fotomatón que se encuentra en las salas de videojuegos de Japón. Las máquinas del Print Club producen estas pequeñas pegatinas fotográficas (de unos 2,5 x 2 cm, ligeramente más pequeñas que un sello de correos) que presentan una gran variedad de marcos superpuestos que complementan las caras del sujeto. 
+Sólo tienes que pagar 300 yenes, pararte frente a un monitor de vídeo que muestra tu cara, elegir el marco deseado, posar para la foto y esperar a que aparezca una hoja de 16 pegatinas de fotos que la máquina expulsa en aproximadamente un minuto. 
+La calidad de la imagen no es tan alta (esto es probablemente parte del encanto), pero la pegatina es tan pequeña que realmente no importa. Las personas pegan las pegatinas en artículos personales como cuadernos, teléfonos celulares, etc. Pero sobre todo, las colegialas las coleccionan para mostrar a sus amigos.</desc>
+		<releasedate>19970101T000000</releasedate>
+	</game>
+	<game>
+		<path>./prc297wia.zip</path>
+		<name>ZZZ(notgame):Print Club 2 &amp;apos;97 Winter Ver</name>
+		<desc>Print Club es un pequeño fotomatón que se encuentra en las salas de videojuegos de Japón. Las máquinas del Print Club producen estas pequeñas pegatinas fotográficas (de unos 2,5 x 2 cm, ligeramente más pequeñas que un sello de correos) que presentan una gran variedad de marcos superpuestos que complementan las caras del sujeto. 
+Sólo tienes que pagar 300 yenes, pararte frente a un monitor de vídeo que muestra tu cara, elegir el marco deseado, posar para la foto y esperar a que aparezca una hoja de 16 pegatinas de fotos que la máquina expulsa en aproximadamente un minuto. 
+La calidad de la imagen no es tan alta (esto es probablemente parte del encanto), pero la pegatina es tan pequeña que realmente no importa. Las personas pegan las pegatinas en artículos personales como cuadernos, teléfonos celulares, etc. Pero sobre todo, las colegialas las coleccionan para mostrar a sus amigos.</desc>
+		<releasedate>19970101T000000</releasedate>
+	</game>
+	<game>
+		<path>./prc298au.zip</path>
+		<name>ZZZ(notgame):Print Club 2 &amp;apos;98 Autumn Ver</name>
+		<releasedate>19980101T000000</releasedate>
+	</game>
+	<game>
+		<path>./prc298sp.zip</path>
+		<name>ZZZ(notgame):Print Club 2 &amp;apos;98 Spring Ver</name>
+		<releasedate>19980101T000000</releasedate>
+	</game>
+	<game>
+		<path>./prc298su.zip</path>
+		<name>ZZZ(notgame):Print Club 2 &amp;apos;98 Summer Ver</name>
+		<releasedate>19980101T000000</releasedate>
+	</game>
+	<game>
+		<path>./prc29au.zip</path>
+		<name>ZZZ(notgame):Print Club 2 Vol. 9 Autumn</name>
+		<releasedate>19970101T000000</releasedate>
+	</game>
+	<game>
+		<path>./prc2ksu.zip</path>
+		<name>ZZZ(notgame):Print Club 2 2000 Summer</name>
+		<releasedate>20000101T000000</releasedate>
+	</game>
+	<game>
+		<path>./prikura.zip</path>
+		<name>Princess Clara Daisakusen</name>
+		<desc>A spin-off of the Power Instinct series, starring Clara. Unlike the main series which were fighters, Prikura Daisakusen is an isometric action/shooter.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Atlus</developer>
+		<publisher>Atlus</publisher>
+		<genre>Shoot&amp;apos;em Up / Action / Adventure / Action</genre>
+		<players>1-4</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./puyosun.zip</path>
+		<name>Puyo Puyo Sun</name>
+		<desc>Puyo Puyo Sun is the third installment of the Puyo Puyo games series, and the sequel to Puyo Puyo 2, made in 1996 by Compile. After the highly acclaimed success of its predecessor, Compile took a slightly more retro approach, so players had a more original feel to the game over that of 2.
+The name of Puyo Puyo Sun comes from a Japanese pun on san, and also indicates a new Puyo brought into the game. As Sun Puyo were used in this game, and the game itself is not only set on a tropical beach, but is the third in the series (san is the Japanese word for the number three), the name served multiple purposes.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Compile</developer>
+		<publisher>Compile</publisher>
+		<genre>Puzzle / Puzzle / Fall</genre>
+		<players>1-4</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./rsgun.zip</path>
+		<name>Radiant Silvergun</name>
+		<desc>The story of Radiant Silvergun begins with the end of the world. As the pilot of the starfighter Radiant Silvergun you are sent back in time in search of the key to save the planet. In various time periods you will battle hordes of enemies in search for an alien being knows as the Origin. Only by destroying the Origin can the dark future of the planet be altered.
+To tackle the swarm of enemies that fill your screen you got three different means of attack. A straight shot, a homing laser and a devastating spread shot.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Treasure</developer>
+		<publisher>SEGA</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1-4</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./sackids.zip</path>
+		<name>ZZZ(notgame):Soreyuke Anpanman Crayon Kids</name>
+		<releasedate>20000101T000000</releasedate>
+	</game>
+	<game>
+		<path>./sandor.zip</path>
+		<name>Puzzle And Action - Treasure Hunt</name>
+		<desc>Like the previous games, players play a series of timed mini games to overcome enemies. Gameplay is similar to the previous games, although the games are in 3D. There are four rounds of a number of timed mini games, and two players are supported.
+Twenty-two categorized mini games are featured, and like the previous instalments, there is a &amp;apos;Free Play&amp;apos; mode where they can be practiced.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Puzzle / Compilation</genre>
+		<players>1-4</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./sanjeon.zip</path>
+		<name>Taisen Tanto-r Sashissu!!</name>
+		<desc>Taisen Tanto-R - Sasi-Su!! (c) 1996 Sega.  - TECHNICAL -  Sega Titan Video hardware (STV)  Main CPU : (2x) SH-2 (@ 28.6364 Mhz), 68000 (@ 11.45456 Mhz) Sound Chips : SCSP (@ 11.45456 Mhz)  Screen orientation : Horizontal Video resolution : 704 x 513 pixel</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./sasissu.zip</path>
+		<name>Taisen Tanto-r Sashissu!!</name>
+		<desc>Taisen Tanto-R - Sasi-Su!! (c) 1996 Sega.  - TECHNICAL -  Sega Titan Video hardware (STV)  Main CPU : (2x) SH-2 (@ 28.6364 Mhz), 68000 (@ 11.45456 Mhz) Sound Chips : SCSP (@ 11.45456 Mhz)  Screen orientation : Horizontal Video resolution : 704 x 513 pixel</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./seabass.zip</path>
+		<name>Sea Bass Fishing</name>
+		<desc>Sea Bass Fishing is a fishing game.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>A Wave Inc</developer>
+		<publisher>A Wave Inc</publisher>
+		<genre>Fishing / Hunting and Fishing</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./shanhigw.zip</path>
+		<name>Shanghai - The Great Wall / Shanghai Triple Threat</name>
+		<desc>This is a mahjongg tile-matching collection pack of 4 games.  A player can also choose which type of mahjongg game they wish to play and which tile-set to use. The tile sets include: a set made from art masterpieces, American folk songs, famous lovers, great scientists/inventions, and old Sci-fi films. When a tile is matched with its partner-tile, an animated video and audio clip is played. Players can also play in Solitaire mode, 2-player mode or tournaments.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Activision</developer>
+		<publisher>Sunsoft</publisher>
+		<genre>Mahjong / Asiatic board game</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./shienryu.zip</path>
+		<name>Shienryu</name>
+		<desc>Shienryu take place in the distant future, Earth&amp;apos;s people starts their search for new planets to colonize, specifically those similar to it. The colony ships, known as the Caravans, travel deep into space until Caravan 7861 discovers a suitable fourth planet from an alien sun. However, none of the other Caravans had followed. After 93 years of civilization on the new Mother Planet, the investigation of the missing Caravans finally leads to a horrible discovery: the previous Caravans had been attacked and conquered by a powerful regime of alien-humans. Commanded by the mysterious Shienryu, the alien space fleet invades the Mother Planet and constructs fortresses across the world, destroying and replacing any established human influence. In response, a defense team called &amp;amp;quot;Burn Dragoon&amp;amp;quot; is founded which calls for the best pilots and navigators to defend the new planet from the invading regime.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Warashi</developer>
+		<publisher>Warashi</publisher>
+		<genre>Shoot&amp;apos;em Up / Shoot&amp;apos;em Up / Vertical</genre>
+		<players>1-2</players>
+		<rating>0.65</rating>
+	</game>
+	<game>
+		<path>./skychal.zip</path>
+		<name>Sky Challenger</name>
+		<desc>&amp;amp;quot;Sky Challenger&amp;amp;quot; is a flying game in which the player operates a hang glider.</desc>
+		<releasedate>20000101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Racing, Driving / Plane / Racing, Driving</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./smleague.zip</path>
+		<name>Super Major League / Final Arch</name>
+		<desc>Super Major League ist ein Baseball-Sport-Videospiel, das 1995 von Sega für Arkaden entwickelt und veröffentlicht wurde. Es ist ein Nachfolger von Segas Arcade-Baseballspiel Major League aus dem Jahr 1985.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Sports / Baseball</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./sokyugrt.zip</path>
+		<name>Soukyugurentai / Terra Diver</name>
+		<desc>After exhausting the Earth&amp;apos;s resources, particularly fossil fuel, innumerable trade companies team up with NASA and begin initiating space programs dedicated to finding resources outside the planet Earth. Mining facilities are established in different areas outside of Earth, particularly on large asteroids near the Moon and most especially on Mars. Various resources are found from these areas and distributed to Earth which aid in the world economy. The largest company that is established from this is the Jin-Sei (Exhausting Star) Corporation set in Japan which is worth 1 trillion in New Yen investments, founded by the Miama family.
+However, after years of space resource distribution, the separate companies started initiating attacks that would dominate other company&amp;apos;s resources. The strongest of these attacks started on Martian colonies established by the second largest company on Earth, Eight Luck Interstellar Development Inc., which banded with smaller companies across Earth including ones in China, England, and America. Eight Luck planned on claiming Mars for its own so as to monopolize on the outsourcing of minerals as well as developing terraformed areas.
+In response to these attacks, the Jin-Sei formed a union with the JDF (a future version of the JSDF) and began working on a space fighter program organized by Defensive Section 2 of the JDF known as the Soukyugurentai (SOQ for short), which utilized a unique laser technology fighting system known as NALS (Non-blind spot All range Laser System) in combat. The threat of eco-terrorism was on the rise as out-spoken ecosystem protectionism groups opposed the company&amp;apos;s outsourcing of materials; these were used as subsequent cover-up stories to hide the company war waging between Jin-Sei and Eight Luck from public awareness. Made up of the best fighters adapted to this combat system as well as innumerable stamina strengthening tests for space travel, the SOQ are sent in to defend company territory from rival companies on Earth and space at all costs.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Raizing</developer>
+		<publisher>Raizing</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./sss.zip</path>
+		<name>Steep Slope Sliders</name>
+		<desc>A snowboarding game. Select your boarder and perform as many tricks as you can, going as fast as possible down the hill before time runs out or the track ends. Courses include Canada, Italy and Japan.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Sports / Sports / Skiing</genre>
+		<players>1</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./stress.zip</path>
+		<name>Stress Busters</name>
+		<desc>The game determines the stress level of a “busy modern day Japanese person”, as it is described by the game. First, the game asks to choose gender, age and the birthday and also the type of questions related to either school, work, family, relationships and others. The game evaluates the data and prints out papers with tips and solutions on how to reduce the current stress level of the user. While the game evaluates the data and prints the paper, four stress relieving mini games using a rubber hammer on the touch sensitive touch screen can be played.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Various</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./suikoenb.zip</path>
+		<name>Suiko Enbu / Outlaws Of The Lost Dynasty</name>
+		<desc>In the foggy marshes of the Liang Shan Mountains, an army assembles... Outlaws of the Lost Dynasty. 11 Superheroes from the Orient in a struggle for power and conquest!
+Data East&amp;apos;s second attempt at a Versus fighting franchise after their Fighter&amp;apos;s History series. 11 Superheroes gather in the marshes of the Liang Shan mountains in a struggle for power.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Data East</developer>
+		<publisher>Data East</publisher>
+		<genre>Fighting</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./supgoal.zip</path>
+		<name>Nerae! Super Goal</name>
+		<releasedate>19980101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Casino / Sports / Football (Soccer) / Sports</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./tatacot.zip</path>
+		<name>Critter Crusher</name>
+		<desc>Critter Crusher is a wake a mole game called Tatakot in Japan.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Various</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./techbowl.zip</path>
+		<name>Technical Bowling</name>
+		<desc>&amp;amp;quot;Technical Bowling&amp;amp;quot; is the classic bowling game with the special feature of the spherical trackpad as a controller.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Sports / Bowling</genre>
+		<players>1</players>
+		<rating>0.4</rating>
+	</game>
+	<game>
+		<path>./thunt.zip</path>
+		<name>Puzzle And Action - Treasure Hunt</name>
+		<desc>Like the previous games, players play a series of timed mini games to overcome enemies. Gameplay is similar to the previous games, although the games are in 3D. There are four rounds of a number of timed mini games, and two players are supported.
+Twenty-two categorized mini games are featured, and like the previous instalments, there is a &amp;apos;Free Play&amp;apos; mode where they can be practiced.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Puzzle / Compilation</genre>
+		<players>1-4</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./thuntk.zip</path>
+		<name>Puzzle And Action - Treasure Hunt</name>
+		<desc>Like the previous games, players play a series of timed mini games to overcome enemies. Gameplay is similar to the previous games, although the games are in 3D. There are four rounds of a number of timed mini games, and two players are supported.
+Twenty-two categorized mini games are featured, and like the previous instalments, there is a &amp;apos;Free Play&amp;apos; mode where they can be practiced.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Puzzle / Compilation</genre>
+		<players>1-4</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./twcup98.zip</path>
+		<name>Tecmo World Cup &amp;apos;98</name>
+		<desc>YuGiOhFan2012 rates this game: 2/5Tecmo World Cup &amp;apos;98 is the 1998 iteration of the famous Tecmo World Cup series of games, containing 16 national soccer teams (including Brazil, Japan, France, and the USA).
+Unlike the real World Cup, which features a group stage and playoff tournament, the player, upon selecting his/her favorite team, must defeat all 15 other teams to win the Tecmo World Cup. 
+There are 90 seconds (plus stoppage time, known as &amp;amp;quot;LOSSTIME&amp;amp;quot; in-game) in a one-player game, and 120 seconds (plus LOSSTIME) in a two-player game. If a match ends in a draw, the game continues with a 30-second sudden-death period (called VGOAL), and a sudden-death penalty shootout.
+The winner of a two-player match continues his/her quest for the Tecmo World Cup.
+Each team has its own special power-ups which can be activated by pressing certain button combinations. During the course of the game, if the player wins enough matches, he/she can add additional power-ups to his/her team.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Tecmo</developer>
+		<publisher>Tecmo</publisher>
+		<genre>Sports / Sports / Football (Soccer)</genre>
+		<players>1-4</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./twsoc98.zip</path>
+		<name>Tecmo World Soccer &amp;apos;96</name>
+		<desc>Tecmo World Soccer &amp;apos;96 is a 2D soccer game. The game has a total of 32 playable teams, each with its own starting formation as well as ratings in three attributes: speed, power, and press. The teams are divided by groups of four into eight world regions: Europe I-IV, North America, South America, Africa, and Asia and Oceania. 
+On offense you can perform short or long passes with the A and C buttons, respectively, while the B button performs a scoring kick. While on defense you can manually switch player control with the B button or slide tackle the opposing ball carrier with the A button. Most of the time the game plays like a traditional 2D soccer title, but when the ball carrier and a defending player face off against each other, the game changes into a feinting interface.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Tecmo</developer>
+		<publisher>SNK</publisher>
+		<genre>Sports / Sports / Football (Soccer)</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./vfkids.zip</path>
+		<name>Virtua Fighter Kids</name>
+		<desc>Virtua Fighter Kids is based on the Sega Saturn conversion of &amp;amp;quot;Virtua Fighter 2&amp;amp;quot;. The differences are mostly art-related: Virtua Fighter Kids&amp;apos; character cast are now drawn in a super-deformed style.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-4</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./vfremix.zip</path>
+		<name>Virtua Fighter Remix</name>
+		<desc>An updated version of the Sega Saturn conversion. Changes include: use of texture mapping, a higher polygon count (compared to the 1994 Sega Saturn conversion), and the inclusion of the Player&amp;apos;s Grade Qualification feature from Virtua Fighter 2.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Fighting / 3D / Fighting</genre>
+		<players>1-4</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./vmahjong.zip</path>
+		<name>Virtual Mahjong</name>
+		<desc>Virtual Mahjong is a Mahjong game.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Micronet</developer>
+		<publisher>Micronet</publisher>
+		<genre>Asiatic board game / Mahjong</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./winterht.zip</path>
+		<name>Winter Heat</name>
+		<desc>Winter Heat is an Olympic Games type title, in the long tradition of games like Track&amp;apos;n Field or Epyx&amp;apos;s long-running PC &amp;amp;quot;Winter / Summer / World Games&amp;amp;quot; series. Most of the gameplay revolves around rapidly moving the joystick and mashing buttons.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Sports / Skiing</genre>
+		<players>1-4</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./znpwfv.zip</path>
+		<name>Zen Nippon Pro-wrestling Featuring Virtua</name>
+		<desc>The title of the game is mostly self-explanatory, as it is wrestling game with an all-Japanese cast of fighters. The game is licensed title, based on the real &amp;amp;quot;All Japan Pro Wrestling&amp;amp;quot; (Zen Nihon Puroresu) wrestling promotion. The &amp;amp;quot;featuring Virtua&amp;amp;quot;-part of the title is related to the implementation of Wolf and Jeffrey from the game Virtua Fighter as playable characters.
+Like Virtua Fighter, the graphics of the game are fully in 3D. The action is shown from changing perspectives. There is a large variety of moves available; apart from basic like attack or hold (which can also be modified with the D-pad) there are also taunts and counter moves available, for example. Furthermore, the game features a injury system: when a high amount of damage is inflicted, the game pauses shortly to show an X-ray picture and the increased damage of the corresponding section of the body.
+Apart from single player mode, the game also features a multiplayer and a training mode.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Sports / Wrestling</genre>
+		<players>1-4</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./znpwfvt.zip</path>
+		<name>Zen Nippon Pro-wrestling Featuring Virtua</name>
+		<desc>The title of the game is mostly self-explanatory, as it is wrestling game with an all-Japanese cast of fighters. The game is licensed title, based on the real &amp;amp;quot;All Japan Pro Wrestling&amp;amp;quot; (Zen Nihon Puroresu) wrestling promotion. The &amp;amp;quot;featuring Virtua&amp;amp;quot;-part of the title is related to the implementation of Wolf and Jeffrey from the game Virtua Fighter as playable characters.
+Like Virtua Fighter, the graphics of the game are fully in 3D. The action is shown from changing perspectives. There is a large variety of moves available; apart from basic like attack or hold (which can also be modified with the D-pad) there are also taunts and counter moves available, for example. Furthermore, the game features a injury system: when a high amount of damage is inflicted, the game pauses shortly to show an X-ray picture and the increased damage of the corresponding section of the body.
+Apart from single player mode, the game also features a multiplayer and a training mode.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Sports / Wrestling</genre>
+		<players>1-4</players>
+		<rating>0.7</rating>
+	</game>
+</gameList>

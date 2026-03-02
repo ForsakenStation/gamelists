@@ -1,0 +1,4206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./- Alternates -/1010 (World) (v0.96) (Erwin's Collection).zip</path>
+		<name>1010</name>
+		<desc>A 1010 block puzzle game</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Mike Meyer (mwm)</developer>
+		<publisher>Mike Meyer (mwm)</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/1943 (World) (Erwin's Collection).zip</path>
+		<name>1943</name>
+		<desc>A version of the classic WWII game 1943: The Battle of Midway. Destroy the enemy Zeroes and Bombers. Zeros with solid wings will die on one shot, others will take multiple hits before they die. Watch your fuel, your health and ammunition - replenish these by running over the power ups!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/1943 (World) (v1.0.3) (Alt).zip</path>
+		<name>1943</name>
+		<desc>A version of the classic WWII game 1943: The Battle of Midway. Destroy the enemy Zeroes and Bombers. Zeros with solid wings will die on one shot, others will take multiple hits before they die. Watch your fuel, your health and ammunition - replenish these by running over the power ups!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/1944 (World) (Erwin's Collection).zip</path>
+		<name>1944</name>
+		<desc>A version of the classic WWII game 1943: The Battle of Midway. Destroy the enemy Zeroes and Bombers. Zeros with solid wings will die on one shot, others will take multiple hits before they die. Watch your fuel, your health and ammunition - replenish these by running over the power ups!</desc>
+		<releasedate>20181031T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<publisher>Press Play on Tape</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/1nvader (World) (Erwin's Collection).zip</path>
+		<name>1nvader</name>
+		<desc>A one-button classic.</desc>
+		<releasedate>20210705T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<publisher>Press Play on Tape</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/1nvader (World) (v1.0) (Alt).zip</path>
+		<name>1nvader</name>
+		<desc>A one-button classic.</desc>
+		<releasedate>20210705T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<publisher>Press Play on Tape</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/1nvader (World) (v1.0).zip</path>
+		<name>1nvader</name>
+		<desc>A one-button classic.</desc>
+		<releasedate>20210705T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<publisher>Press Play on Tape</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/2048 (World) (v0.5) (Erwin's Collection).zip</path>
+		<name>2048</name>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Yuki</developer>
+		<publisher>Yuki</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/ABAsm DP1 (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):ABAsm DP1</name>
+		<desc>ABasm is an Arduboy game that lets you program your own Arduboy games, on your Arduboy! It uses an assembly language-style of programming with its own bytecode format.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>fuopy</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/Abshell (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Abshell</name>
+		<desc>Abshell is a command shell for Arduboy. You can send commands from PC to Arduboy via USB-serial port. No programming skills needed to draw graphics on Arduboy screen !</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>boochow</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/AbSynth FM (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):abSynth FM</name>
+		<desc>FM Synthesizer with step sequencer</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>boochow</developer>
+		<genre>Various</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Arcodia (World) (Erwin's Collection).zip</path>
+		<name>Arcodia</name>
+		<desc>A port of the classic ZX Spectrum game &amp;apos;Arcadia&amp;apos;.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Mike McRoberts (TheArduinoGuy)</developer>
+		<publisher>TheArduinoGuy</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Ardu-EZ Button (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Ardu-EZ Button</name>
+		<desc>The Ardu-EZ button is the perfect way to relish your daily successes! Just one press and you&amp;apos;ll be greeted with a satisfying reminder of the ease with which you dispatch even the most pesky problems. A &amp;amp;quot;Most Useless&amp;amp;quot; entry to Game Jam 4.</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>shiyouganai</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/Ardu-Racer (World) (Erwin's Collection).zip</path>
+		<name>Ardu-Racer</name>
+		<desc>A Time Racing Trial Game for Arduboy</desc>
+		<releasedate>20200516T000000</releasedate>
+		<developer>tonym128</developer>
+		<publisher>tonym128</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./- Alternates -/Ardu-Racer (World) (v1.0).zip</path>
+		<name>Ardu-Racer</name>
+		<desc>A Time Racing Trial Game for Arduboy</desc>
+		<releasedate>20200516T000000</releasedate>
+		<developer>tonym128</developer>
+		<publisher>tonym128</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./- Alternates -/Ardu-Racer (World) (v1.1).zip</path>
+		<name>Ardu-Racer</name>
+		<desc>A Time Racing Trial Game for Arduboy</desc>
+		<releasedate>20200516T000000</releasedate>
+		<developer>tonym128</developer>
+		<publisher>tonym128</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./- Alternates -/Ardu-Racer (World) (v1.2).zip</path>
+		<name>Ardu-Racer</name>
+		<desc>A Time Racing Trial Game for Arduboy</desc>
+		<releasedate>20200516T000000</releasedate>
+		<developer>tonym128</developer>
+		<publisher>tonym128</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./- Alternates -/Ardu-Whack (World) (Erwin's Collection).zip</path>
+		<name>Ardu-Whack</name>
+		<desc>Whack them all to make the highest score!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>zeduckmaster</developer>
+		<publisher>zeduckmaster</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Ardu-Whack (World) (v1.1).zip</path>
+		<name>Ardu-Whack</name>
+		<desc>Whack them all to make the highest score!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>zeduckmaster</developer>
+		<publisher>zeduckmaster</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/ArduBall (World) (Erwin's Collection).zip</path>
+		<name>ArduBall</name>
+		<desc>sort of 1 v 1 basketball game between you and the cpu that is fairly difficult.</desc>
+		<releasedate>20171126T000000</releasedate>
+		<developer>2BarrelShotgun</developer>
+		<publisher>2BarrelShotgun</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Arduboy Assistant (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Arduboy Assistant</name>
+		<desc>Arduboy Assistant allows you to view raw EEPROM data, back it up through the Arduino IDE&amp;apos;s serial monitor, restore EEPROM data the same way, and even clear the entirety of the EEPROM data. Additionally, you can also test buttons, LED&amp;apos;s, speaker, serial port, and screen.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>crait</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/Arduboy Calendar (World) (Program) (Alt).zip</path>
+		<name>ZZZ(notgame):Arduboy Calendar</name>
+		<desc>You can go through all the dates but saving the notes to the eeprom is not implemented correctly</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>hartmann1301</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/Arduboy Calendar (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Arduboy Calendar</name>
+		<desc>You can go through all the dates but saving the notes to the eeprom is not implemented correctly</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>hartmann1301</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/Arduboy Says (World) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Arduboy Says</name>
+		<desc>The game is simple. Remember and repeat the sequences as they show on screen. There are twenty levels generated randomly, so the game should be replayable. The random generation isn&amp;apos;t quite working perfectly, sometimes sequences repeat through the same levels (ie, level 1 is almost always Left then Right).</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Slade1972</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Arduboy Sprite Editor (World) (v0.3) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Arduboy Sprite Editor</name>
+		<desc>ASE - a sprite editor for Arduboy games that runs on the Arduboy.</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>Paul Wasson</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/ArduboyLife (World) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):ArduboyLife</name>
+		<desc>Conway&amp;apos;s Life, a cellular automaton, for the Arduboy</desc>
+		<releasedate>20190510T000000</releasedate>
+		<developer>Scott Allen (MLXXXp)</developer>
+		<genre>Various</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/ArduBrain (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):ArduBrain</name>
+		<desc>ArduBrain is an application that helps you keeping your brain sharp training your reflexes, memory, focus and much more!</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>renato-grottesi</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/ARDUBULLETs (World) (v0.10).zip</path>
+		<name>ARDUBULLETs</name>
+		<desc>Avoid voluminous bullets and defeat enemy squadron in one minute.</desc>
+		<releasedate>20200328T000000</releasedate>
+		<developer>OBONO</developer>
+		<publisher>OBONO</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/ARDUBULLETs (World) (v0.11) (Alt).zip</path>
+		<name>ARDUBULLETs</name>
+		<desc>Avoid voluminous bullets and defeat enemy squadron in one minute.</desc>
+		<releasedate>20200328T000000</releasedate>
+		<developer>OBONO</developer>
+		<publisher>OBONO</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/ARDUBULLETs (World) (v0.11) (Erwin's Collection).zip</path>
+		<name>ARDUBULLETs</name>
+		<desc>Avoid voluminous bullets and defeat enemy squadron in one minute.</desc>
+		<releasedate>20200328T000000</releasedate>
+		<developer>OBONO</developer>
+		<publisher>OBONO</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/ArduCC (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):ArduCC</name>
+		<desc>Change your credit card sized gaming system into a real credit card</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>Vincentius Madya</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/ArduGolf (World) (FX Only).zip</path>
+		<name>ArduGolf - 18-Hole Mini Golf</name>
+		<desc>Simple mini golf game rendered in 3D.</desc>
+		<releasedate>20220531T000000</releasedate>
+		<developer>brow1067</developer>
+		<publisher>brow1067</publisher>
+		<genre>Sports / Golf / Sports</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/ArduGolf - 18-Hole Mini Golf (World).zip</path>
+		<name>ArduGolf - 18-Hole Mini Golf</name>
+		<desc>Simple mini golf game rendered in 3D.</desc>
+		<releasedate>20220531T000000</releasedate>
+		<developer>brow1067</developer>
+		<publisher>brow1067</publisher>
+		<genre>Sports / Golf / Sports</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/ArduIndy (World) (Erwin's Collection).zip</path>
+		<name>ArduIndy</name>
+		<desc>Inspired by ZX Spectrum game &amp;apos;Sabre Wulf&amp;apos;. An action game where you shall find 4 keys in the dungeons. After finding the 4 keys, the door to freedom opens. Beware of the skull monster, you can only kill it if you have found potion. From version 2.5 it is possible to save progress in the game and start again from where you were later on.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>JacosteCode</developer>
+		<publisher>JacosteCode</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Ardulem (World) (Erwin's Collection).zip</path>
+		<name>Ardulem</name>
+		<desc>Ardulem is an attempt to bring the legendary &amp;amp;quot;Lemmings&amp;amp;quot; game to the Arduboy platform</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>banban</developer>
+		<publisher>banban</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/ArduLO (World) (Erwin's Collection).zip</path>
+		<name>ArduLO</name>
+		<desc>ArduLO is a clone of the puzzle game Lights Out for the Arduboy.</desc>
+		<releasedate>20210601T000000</releasedate>
+		<developer>Jon Thysell</developer>
+		<publisher>Jon Thysell</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/ArduMetronome (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):ArduMetronome</name>
+		<desc>A simple metronome</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>raspberrybrain</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/ArduMetronome (World) (v1.0.0) (Program).zip</path>
+		<name>ZZZ(notgame):ArduMetronome</name>
+		<desc>A simple metronome</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>raspberrybrain</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/Arduminer (World) (Erwin's Collection).zip</path>
+		<name>Arduminer</name>
+		<desc>Mining, crafting and combat on your arduboy. Explore 64 procedurally generated levels, conquer dungeons and upgrade your kit to survive progressively stronger enemies.</desc>
+		<releasedate>20170507T000000</releasedate>
+		<developer>Bergasms</developer>
+		<publisher>Bergasms</publisher>
+		<genre>Role Playing Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Arduminer (World) (v1.0).zip</path>
+		<name>Arduminer</name>
+		<desc>Mining, crafting and combat on your arduboy. Explore 64 procedurally generated levels, conquer dungeons and upgrade your kit to survive progressively stronger enemies.</desc>
+		<releasedate>20170507T000000</releasedate>
+		<developer>Bergasms</developer>
+		<publisher>Bergasms</publisher>
+		<genre>Role Playing Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/ArduRemote (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):ArduRemote</name>
+		<desc>Virtual mouse and keyboard for Arduboy</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>eried</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/ArduRogue (World) (Alt).zip</path>
+		<name>ArduRogue</name>
+		<desc>Retrieve the amulet of Yendor from the dungeon&amp;apos;s lowest level and return with it to the surface.</desc>
+		<releasedate>20220502T000000</releasedate>
+		<developer>brow1067</developer>
+		<publisher>brow1067</publisher>
+		<genre>Action RPG / Role Playing Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/ArduSaver (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):ArduSaver</name>
+		<desc>Do you feel your OLED is suffering from critical levels of burn-in? Is nostalgia spoiling your working day? ArduSaver to the rescue!</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>Bert Veer</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/ArduTosh (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Ardutosh</name>
+		<desc>Ardutosh is an OS/desktop environment for the Arduboy made for the Arduboy game jam 4 (theme: not a game)</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>James Howard</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/ArduTosh (World) (v1.0) (Program).zip</path>
+		<name>ZZZ(notgame):Ardutosh</name>
+		<desc>Ardutosh is an OS/desktop environment for the Arduboy made for the Arduboy game jam 4 (theme: not a game)</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>James Howard</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/ArduTosh (World) (v1.0.1) (Program).zip</path>
+		<name>ZZZ(notgame):Ardutosh</name>
+		<desc>Ardutosh is an OS/desktop environment for the Arduboy made for the Arduboy game jam 4 (theme: not a game)</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>James Howard</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/Arduventure - Trial of the Blade (World).zip</path>
+		<name>Arduventure - Trial of the Blade</name>
+		<desc>Arduventure is a classic top-down 8-Bit RPG with original monochrome graphics and musical score made exclusively for the Arduboy.
+Collect items, weapons, armor, amulets and magic to fight enemies in turn-based battle system.</desc>
+		<releasedate>20180501T000000</releasedate>
+		<developer>Team A.R.G.</developer>
+		<publisher>Team A.R.G.</publisher>
+		<genre>Action RPG / Role Playing Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Ardynia (World) (Erwin's Collection).zip</path>
+		<name>Ardynia</name>
+		<desc>An adventure game in the style of Zelda</desc>
+		<releasedate>20181003T000000</releasedate>
+		<developer>city41</developer>
+		<publisher>city41</publisher>
+		<genre>Role Playing Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/ARtillery (World) (Erwin's Collection).zip</path>
+		<name>ARtillery</name>
+		<desc>An Arduboy game inspired by Amiga Tanx by Gary Roberts.</desc>
+		<releasedate>20170507T000000</releasedate>
+		<developer>Bergasms</developer>
+		<publisher>Bergasms</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./- Alternates -/ASTEROIDS (World) (Erwin's Collection).zip</path>
+		<name>ASTEROIDS </name>
+		<desc>The unique 2D space shooter. Ammo in the bottomless box.</desc>
+		<releasedate>20180628T000000</releasedate>
+		<developer>CDR_Xavier</developer>
+		<publisher>CDR_Xavier</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/ASTEROIDS (World) (FP).zip</path>
+		<name>ASTEROIDS </name>
+		<desc>The unique 2D space shooter. Ammo in the bottomless box.</desc>
+		<releasedate>20180628T000000</releasedate>
+		<developer>CDR_Xavier</developer>
+		<publisher>CDR_Xavier</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/BEGEMMED (World) (No QR Code).zip</path>
+		<name>Begemmed</name>
+		<desc>Get three or more matching gems in a row by swapping adjacent gems.</desc>
+		<releasedate>20210906T000000</releasedate>
+		<developer>JO3RI</developer>
+		<publisher>Team ARG</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/BitWars (World) (v1.0).zip</path>
+		<name>BitWars</name>
+		<desc>You play a space ship that must shoot down bits to solve the bitwise operations problem or face a game over. You only have one shot at each problem, or it will be a game over. Good luck on your adventure of learning some bitwise operations while defending the galaxy from the evil Binpire.</desc>
+		<releasedate>20180508T000000</releasedate>
+		<developer>RetrobitCoder</developer>
+		<publisher>RetrobitCoder</publisher>
+		<genre>Educational</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Blackjack (World) (Erwin's Collection).zip</path>
+		<name>Blackjack</name>
+		<desc>This is a &amp;apos;unified&amp;apos; version of the various BlackJack games from different casinos around the world. It allows splits, double up and insurance on a dealer blackjack and so forth.</desc>
+		<releasedate>20181029T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<publisher>Press Play on Tape</publisher>
+		<genre>Casino / Cards / Casino</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Blackjack (World).zip</path>
+		<name>Blackjack</name>
+		<desc>This is a &amp;apos;unified&amp;apos; version of the various BlackJack games from different casinos around the world. It allows splits, double up and insurance on a dealer blackjack and so forth.</desc>
+		<releasedate>20181029T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<publisher>Press Play on Tape</publisher>
+		<genre>Casino / Cards / Casino</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Blob Attack (World) (No QR Code).zip</path>
+		<name>Blob Attack</name>
+		<releasedate>20210906T000000</releasedate>
+		<developer>Team ARG</developer>
+		<publisher>Team ARG</publisher>
+		<genre>Puzzle / Fall / Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Book Reader - The Pig and the Box (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Book Reader - The Pig and the Box</name>
+		<desc>portable book reader</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>drummyfish</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/Boris Goes Skiing (World) (Erwin's Collection).zip</path>
+		<name>Boris goes skiing</name>
+		<desc>A clone of the ZX Spectrum game Horace goes skiing for the Arduboy</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Tom Sparrow (sones857)</developer>
+		<publisher>sones857</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Bounce (World) (v1.0).zip</path>
+		<name>Bounce</name>
+		<desc>2 Player Game. A paddle and ball game in the vein on Atari&amp;apos;s Pong. Two dogs are trying to hit the ball back and forth without the ball going past them. If the ball does go past them, that is a point for the other dog. The dog with the highest score when the player(s) stop, wins.</desc>
+		<releasedate>20170507T000000</releasedate>
+		<developer>RetrobitCoder</developer>
+		<publisher>RetrobitCoder</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Bounce! (World) (Erwin's Collection).zip</path>
+		<name>Bounce</name>
+		<desc>2 Player Game. A paddle and ball game in the vein on Atari&amp;apos;s Pong. Two dogs are trying to hit the ball back and forth without the ball going past them. If the ball does go past them, that is a point for the other dog. The dog with the highest score when the player(s) stop, wins.</desc>
+		<releasedate>20170507T000000</releasedate>
+		<developer>RetrobitCoder</developer>
+		<publisher>RetrobitCoder</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Brainfuck Interpreter (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Brainfuck interpreter</name>
+		<desc>Arduboy Brainfuck interpreter. Current version has 512 characters of program memory, 256 characters of data memory, 40 characters of input and 40 characters of output with NO overflow check. Standard version is shipped with Hello World demo program</desc>
+		<releasedate>20190329T000000</releasedate>
+		<developer>red-hara</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/Breakout-V (World) (Erwin's Collection).zip</path>
+		<name>Breakout-V</name>
+		<desc>Simple vertical screen version of Breakout for Arduboy.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>boochow</developer>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Bubble Pop (World) (No QR Code).zip</path>
+		<name>Bubble Pop</name>
+	</game>
+	<game>
+		<path>./- Alternates -/BurgardTime (World) (Erwin's Collection).zip</path>
+		<name>BurgardTime</name>
+		<desc>Just a little homage to the classic BurgerTime.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>pixelplatforms</developer>
+		<publisher>pixelplatforms</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Catacombs of the Damned (World) (Erwin's Collection).zip</path>
+		<name>Catacombs of the damned!</name>
+		<desc>Escape from the catacomb</desc>
+		<releasedate>20190817T000000</releasedate>
+		<developer>James Howard</developer>
+		<publisher>James Howard</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Catacombs of the Damned (World) (v0.1) (Demo).zip</path>
+		<name>Catacombs of the damned!</name>
+		<desc>Escape from the catacomb</desc>
+		<releasedate>20190817T000000</releasedate>
+		<developer>James Howard</developer>
+		<publisher>James Howard</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Chicken Launcher (World) (Erwin's Collection).zip</path>
+		<name>Chicken Launcher</name>
+		<desc>Chicken Launcher is a fun lil&amp;apos; game I made based off of Kitten Cannon. Shoot a chicken as far as you can, trying to hit springboards to give you a boost, but watch out for spikes! Your high score is recorded and saved. If you think you get a big high score, tweet me a pic!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>crait</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Chie Magari Ita (World) (v0.10) (Erwin's Collection).zip</path>
+		<name>Chiemagari</name>
+		<desc>There are 10 different pieces. You must place all of them into the frame without overlapping.</desc>
+		<releasedate>20180301T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Chirp (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Chirp</name>
+		<desc>Make someone go crazy with your Arduboy. Just hide it, he will briefly chirp every 1 to 15 minutes.</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>eried</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/Choplifter (World) (Erwin's Collection).zip</path>
+		<name>Choplifter</name>
+		<desc>The classic Choplifter game for the Arduboy!</desc>
+		<releasedate>20180201T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Choplifter (World) (FX Enhanced).zip</path>
+		<name>Choplifter</name>
+		<desc>The classic Choplifter game for the Arduboy!</desc>
+		<releasedate>20180201T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Chri-Bocchi Cat (World) (v0.03) (Erwin's Collection).zip</path>
+		<name>Chri-Bocchi Cat</name>
+		<desc>Move the cat and bounce gift boxes for 2 minutes.</desc>
+		<releasedate>20171213T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Chrome Dino (World) (Erwin's Collection).zip</path>
+		<name>Chrome Dino</name>
+		<desc>I&amp;apos;ve recreated Chrome&amp;apos;s (in?)famous dino side-scroller running-man-style dino jumper. It&amp;apos;s just a quick hack, certainly unfinished and unoptimized but you might enjoy it.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>flaki</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Coder's Toolbox (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Coder&amp;apos;s Toolbox</name>
+		<desc>A toolbox of tools for developing ArduboyTones compatible music and Sprites compatible images</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>Filmote</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/Cooties Attack (World) (Alt).zip</path>
+		<name>Cooties Attack</name>
+		<releasedate>20211125T000000</releasedate>
+		<developer>Diego Tarragona</developer>
+		<publisher>Diego Tarragona</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/CowBro (World) (Erwin's Collection).zip</path>
+		<name>CowBro</name>
+		<desc>You are a cowboy and have to shoot randomly generated targets and grab time bonuses that drop from the top of the stage to continue.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>GERD (Trevor Ancona)</developer>
+		<publisher>GERD (Trevor Ancona)</publisher>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Crate Confusion (World) (Erwin's Collection).zip</path>
+		<name>Crate Confusion</name>
+		<desc>Collect fuel, don&amp;apos;t hit crates</desc>
+		<releasedate>20190315T000000</releasedate>
+		<developer>PhobosLab</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Crates 3D (World) (Erwin's Collection).zip</path>
+		<name>Crates 3D</name>
+		<desc>A port of the TI-83 calculator puzzle game.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Cribbage (World) (Erwin's Collection).zip</path>
+		<name>Cribbage</name>
+		<releasedate>20190820T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+	</game>
+	<game>
+		<path>./- Alternates -/Cripple Mr Onion (World) (Erwin's Collection).zip</path>
+		<name>Cripple Mr Onion!</name>
+		<desc>It&amp;apos;s a like a hilariously complicated combination of poker and blackjack, using an 8-suited deck. You can customize your character, accumulate money through betting, etc. As you gain money, your &amp;apos;rank&amp;apos; increases, with the ultimate goal of being rich enough to become the Patrician of Ankh-Morpork!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>fentonc</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Curse of Astarok, The (World) (v1.0) (Erwin's Collection).zip</path>
+		<name>Curse of Astarok, The</name>
+		<desc>A push your luck Dungeon Crawl game where you need to release your town from the curse of AztaroK</desc>
+		<releasedate>20200225T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Dark and Under (World) (Erwin's Collection).zip</path>
+		<name>Dark &amp;amp; Under</name>
+		<desc>Do you have what it takes to survive the depths of the Undermountain? Alone?  If so, then pack your gear, strap on your shield, explore labyrinthine corridors and battle unimaginable foes to steal the greedy Dragon&amp;apos;s treasure.</desc>
+		<releasedate>20171229T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<genre>Role Playing Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Defenduino (World) (v1.0).zip</path>
+		<name>Defenduino</name>
+		<desc>A clone of the arcade classic Defender for the Arduboy.</desc>
+		<releasedate>20221227T000000</releasedate>
+		<developer>Alex McChesney</developer>
+		<publisher>Alex McChesney</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Defenduino (World) (v1.1).zip</path>
+		<name>Defenduino</name>
+		<desc>A clone of the arcade classic Defender for the Arduboy.</desc>
+		<releasedate>20221227T000000</releasedate>
+		<developer>Alex McChesney</developer>
+		<publisher>Alex McChesney</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Defenduino (World) (v1.2) (Erwin's Collection).zip</path>
+		<name>Defenduino</name>
+		<desc>A clone of the arcade classic Defender for the Arduboy.</desc>
+		<releasedate>20221227T000000</releasedate>
+		<developer>Alex McChesney</developer>
+		<publisher>Alex McChesney</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Dice of Fate (World) (No QR Code) (Program).zip</path>
+		<name>Dice of Fate</name>
+	</game>
+	<game>
+		<path>./- Alternates -/Dice of Fate (World) (Program).zip</path>
+		<name>Dice of Fate</name>
+	</game>
+	<game>
+		<path>./- Alternates -/Dungeons 2 (World) (No QR Code).zip</path>
+		<name>Dungeons 2</name>
+	</game>
+	<game>
+		<path>./- Alternates -/Epic Crates of Mass Destruction (World) (No QR Code).zip</path>
+		<name>Epic Crates of Mass Destruction</name>
+	</game>
+	<game>
+		<path>./- Alternates -/Escaper Droid (World) (No QR Code).zip</path>
+		<name>Escaper Droid</name>
+	</game>
+	<game>
+		<path>./- Alternates -/Evasion (World) (v0.10) (Alt).zip</path>
+		<name>Evasion</name>
+	</game>
+	<game>
+		<path>./- Alternates -/Fire Panic (World) (Erwin's Collection).zip</path>
+		<name>Fire</name>
+		<desc>A version of the classic Game and Watch game, Fire! Save the residents of the burning tower by catching them in your safety net and bouncing them into the awaiting ambulance. Once the ambulance is full, rush them to hospital for treatment. </desc>
+		<releasedate>20190325T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Press Play on Tape</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Flood Fill (World) (Erwin's Collection).zip</path>
+		<name>Flood fill</name>
+		<desc>This is a simple flood fill game for the Arduboy. Starting from the top-left tile, the goal is to flood the entire board until there is only one pattern.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>garyfranz</developer>
+		<publisher>garyfranz</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Galaxion (World) (Erwin's Collection).zip</path>
+		<name>Galaxion</name>
+		<desc>Shooting game for Arduboy. Mission: Destroy aliens</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>tako2</developer>
+		<publisher>tako2</publisher>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Hollow Seeker (World) (v0.31) (Erwin's Collection).zip</path>
+		<name>Hollow Seeker</name>
+		<desc>Go forward in right direction. Seek a hollow as refuge not to be crushed.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>OBONO</developer>
+		<publisher>OBONO</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Hopper (World) (v0.21) (Erwin's Collection).zip</path>
+		<name>Hopper</name>
+		<desc>There are square panels around you. You must jump on them and go up (foreground side). If you miss the panel and fall toward bottom, the game is over.</desc>
+		<releasedate>20171106T000000</releasedate>
+		<developer>OBONO</developer>
+		<publisher>OBONO</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Juno First (World) (v1.00) (Erwin's Collection).zip</path>
+		<name>Juno First</name>
+		<desc>A version of the classic Atari game Juno First.  Kill each wave of attacking aliens before you fuel or health runs out. Rescue the captured astronaut to get extra points! Monitor your fuel, health and score using the scoreboard on the right of the playing field.</desc>
+		<releasedate>20180502T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+	</game>
+	<game>
+		<path>./- Alternates -/Karateka (World) (Erwin's Collection).zip</path>
+		<name>Karateka</name>
+		<desc>Karateka is a 1984 martial arts action game by Jordan Mechner, and was his first published game, created while attending Yale University. It was originally programmed for the Apple II, then widely ported to other platforms.</desc>
+		<releasedate>20180119T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<genre>Beat&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Karateka (World) (FX Enhanced).zip</path>
+		<name>Karateka</name>
+		<desc>Karateka is a 1984 martial arts action game by Jordan Mechner, and was his first published game, created while attending Yale University. It was originally programmed for the Apple II, then widely ported to other platforms.</desc>
+		<releasedate>20180119T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<genre>Beat&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Karateka (World) (v0.9) (Alt).zip</path>
+		<name>Karateka</name>
+		<desc>Karateka is a 1984 martial arts action game by Jordan Mechner, and was his first published game, created while attending Yale University. It was originally programmed for the Apple II, then widely ported to other platforms.</desc>
+		<releasedate>20180119T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<genre>Beat&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Knight Move (World) (v0.10).zip</path>
+		<name>Knight Move</name>
+		<desc>This is an action-puzzle game. You control a knight piece of the chess which can move in an L shape on the 8×4 board.</desc>
+		<releasedate>20200507T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Knight Move (World) (v0.11) (Alt).zip</path>
+		<name>Knight Move</name>
+		<desc>This is an action-puzzle game. You control a knight piece of the chess which can move in an L shape on the 8×4 board.</desc>
+		<releasedate>20200507T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Knight Move (World) (v0.11) (Erwin's Collection).zip</path>
+		<name>Knight Move</name>
+		<desc>This is an action-puzzle game. You control a knight piece of the chess which can move in an L shape on the 8×4 board.</desc>
+		<releasedate>20200507T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Kong (World) (Erwin's Collection).zip</path>
+		<name>Kong</name>
+		<desc>A remake of the classic Game and Watch game Donkey Kong</desc>
+		<releasedate>20191204T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<publisher>Press Play on Tape</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Kooky Kookies (World) (v1.1) (Erwin's Collection).zip</path>
+		<name>Kooky Kookies</name>
+		<desc>Santa has delivered the presents and filled the stockings. Help Santa eat the cookies before the kids wake up and discover him in this match 2 puzzle game. Build bigger sets to get extra time and lots of points</desc>
+		<releasedate>20171210T000000</releasedate>
+		<developer>shdwwzrd</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Lasers (World) (v0.11) (Alt).zip</path>
+		<name>Lasers</name>
+		<desc>A simple Ikaruga-like game</desc>
+		<releasedate>20191222T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Lasers (World) (v0.11) (Erwin's Collection).zip</path>
+		<name>Lasers</name>
+		<desc>A simple Ikaruga-like game</desc>
+		<releasedate>20191222T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Lasers (World) (v0.11).zip</path>
+		<name>Lasers</name>
+		<desc>A simple Ikaruga-like game</desc>
+		<releasedate>20191222T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Leanna the Lion (World) (v1.1) (Erwin's Collection).zip</path>
+		<name>Leanna the Lion</name>
+		<desc>I may be a lion, but I know what I like: I want fresh meat from my favorite restaurant. The zoo had to close</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>shdwwzrd</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/LoveRush (World) (v1.1.1) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):LoveRush</name>
+		<desc>A simple infinite shoot em up where you need to gather hearts to build-up your shields and shoot those angry faces rushing on you. You get an extra shield for every 15 hearts you gather. Speed goes up after a certain amount of points you make. What&amp;apos;s your high score?</desc>
+		<developer>Stephane Cote (Vampirics)</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Mitty the Kitty (World) (v0.1.0).zip</path>
+		<name>Mitty the Kitty</name>
+	</game>
+	<game>
+		<path>./- Alternates -/Morse Code Trainer (World) (v0.10) (Program) (Alt).zip</path>
+		<name>ZZZ(notgame):Morse Code Trainer</name>
+	</game>
+	<game>
+		<path>./- Alternates -/Morse Code Trainer (World) (v0.10) (Program).zip</path>
+		<name>ZZZ(notgame):Morse Code Trainer</name>
+	</game>
+	<game>
+		<path>./- Alternates -/Mystic Balloon (World) (No QR Code).zip</path>
+		<name>Mystic Balloon</name>
+	</game>
+	<game>
+		<path>./- Alternates -/Mystic Balloon (World).zip</path>
+		<name>Mystic Balloon</name>
+	</game>
+	<game>
+		<path>./- Alternates -/Omega Horizon (World) (Erwin's Collection).zip</path>
+		<name>Omega Horizon</name>
+		<desc>The planet of Turnax has extensive mineral deposits of high value to the Interplanetary Allied Confederation (IPAC). Recent unanticipated attacks by primative species have proven damaging to mining operations. Your mission is to eliminate the primitive hierarchy in minimal time.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>shdwwzrd</developer>
+		<publisher>shdwwzrd</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/PI 24k (World) (v0.03) (Program) (Alt).zip</path>
+		<name>ZZZ(notgame):PI 24k</name>
+		<desc>You can see 24,576 digits of circular constant</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>OBONO</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/PI 24k (World) (v0.03) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):PI 24k</name>
+		<desc>You can see 24,576 digits of circular constant</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>OBONO</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/Pico Racers (World) (No QR Code).zip</path>
+		<name>Pico Racers</name>
+	</game>
+	<game>
+		<path>./- Alternates -/PiCross (World) (Erwin's Collection).zip</path>
+		<name>PiCross</name>
+		<desc>Classic PiCross game with 300 puzzles ranging in size from 5x5 to 16x16.</desc>
+		<releasedate>20190917T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<publisher>Press Play on Tape</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Prince of Arabia (World) (v1.0) (FX Only).zip</path>
+		<name>Prince of Arabia</name>
+	</game>
+	<game>
+		<path>./- Alternates -/Prince of Arabia (World) (v1.1) (FX Only).zip</path>
+		<name>Prince of Arabia</name>
+	</game>
+	<game>
+		<path>./- Alternates -/Psi Colo (World) (v0.10) (Erwin's Collection).zip</path>
+		<name>Psicolo</name>
+		<desc>This is a puzzle game with dice on the 5x7 grid field. Creating a group of adjacent dice with identical pips - the size of which must be at least the number of pips - causes those dice to slowly sink into the field before disappearing. Chain reactions are possible by adding additional dice to a sinking set. Exceptionally, to get rid of &amp;apos;one pip&amp;apos; die, you have to move a &amp;apos;one pip&amp;apos; die next to some disappearing dice. Then all of the &amp;apos;one pip&amp;apos; dice will start to disappear.</desc>
+		<releasedate>20180804T000000</releasedate>
+		<developer>OBONO</developer>
+		<publisher>OBONO</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Quarto! (World) (v0.10) (Alt).zip</path>
+		<name>Quarto!</name>
+		<desc>Abstract strategy board game</desc>
+		<releasedate>20191222T000000</releasedate>
+		<developer>OBONO</developer>
+		<publisher>OBONO</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Quarto! (World) (v0.10) (Erwin's Collection).zip</path>
+		<name>Quarto!</name>
+		<desc>Abstract strategy board game</desc>
+		<releasedate>20191222T000000</releasedate>
+		<developer>OBONO</developer>
+		<publisher>OBONO</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Quest for Truth, The (World) (Erwin's Collection).zip</path>
+		<name>Quest for Truth, The</name>
+		<desc>It is a platformer game with elements of RPG and puzzle-solving challenges.</desc>
+		<releasedate>20191226T000000</releasedate>
+		<developer>Timmy O&amp;apos; Toole</developer>
+		<publisher>Timmy O&amp;apos; Toole</publisher>
+		<genre>Role Playing Game / Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Rayne the Rogue (World) (Erwin's Collection).zip</path>
+		<name>Rayne the Rogue</name>
+		<desc>As a child Rayne watched the rich from the streets of the village and burned with jealousy. After years and years of poverty an idea formed. Rayne has decided to sneak into the lairs of dragons and steel their treasures. Rayne need your help to navigate the dangerous caves and avoid the dragon&amp;apos;s breath to become the wealthiest person in the village, but take heed, the further Rayne gets the more treacherous it will be.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>shdwwzrd</developer>
+		<publisher>shdwwzrd</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Rayne the Rogue (World) (No QR Code).zip</path>
+		<name>Rayne the Rogue</name>
+		<desc>As a child Rayne watched the rich from the streets of the village and burned with jealousy. After years and years of poverty an idea formed. Rayne has decided to sneak into the lairs of dragons and steel their treasures. Rayne need your help to navigate the dangerous caves and avoid the dragon&amp;apos;s breath to become the wealthiest person in the village, but take heed, the further Rayne gets the more treacherous it will be.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>shdwwzrd</developer>
+		<publisher>shdwwzrd</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Reverse Mermaid Hockey (World) (No QR Code).zip</path>
+		<name>Reverse Mermaid Hockey</name>
+	</game>
+	<game>
+		<path>./- Alternates -/Reversi (World) (v0.10) (Erwin's Collection).zip</path>
+		<name>Reversi</name>
+		<desc>A simple board game</desc>
+		<releasedate>20191222T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Rhythum (World) (v1.0).zip</path>
+		<name>Rhythum</name>
+	</game>
+	<game>
+		<path>./- Alternates -/Rhythum (World) (v1.0.1).zip</path>
+		<name>Rhythum</name>
+	</game>
+	<game>
+		<path>./- Alternates -/RYSK (World) (v0.01).zip</path>
+		<name>Rysk</name>
+	</game>
+	<game>
+		<path>./- Alternates -/RYSK (World) (v0.04).zip</path>
+		<name>Rysk</name>
+	</game>
+	<game>
+		<path>./- Alternates -/SameGame (World) (v0.10) (Alt).zip</path>
+		<name>SameGame</name>
+		<desc>This game is played on a 10*20 rectangular field, initially filled with 5 kinds of blocks placed at random. By selecting a group of adjoining blocks of the same kind, a player may remove them from the field</desc>
+		<releasedate>20191220T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/SameGame (World) (v0.10) (Erwin's Collection).zip</path>
+		<name>SameGame</name>
+		<desc>This game is played on a 10*20 rectangular field, initially filled with 5 kinds of blocks placed at random. By selecting a group of adjoining blocks of the same kind, a player may remove them from the field</desc>
+		<releasedate>20191220T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Shadow Runner (World) (No QR Code).zip</path>
+		<name>Shadow Runner</name>
+		<desc>A shadow lost his kid, wandering too far away from the light. Now it must find his colored equal, to become one again.</desc>
+		<releasedate>20210906T000000</releasedate>
+		<developer>Team ARG</developer>
+		<publisher>Team ARG</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Shattered Lands - Towers of Perdition (World) (Erwin's Collection).zip</path>
+		<name>Shattered Lands - Towers of Perdition</name>
+		<desc>A multi-part RPG saga</desc>
+		<releasedate>20191214T000000</releasedate>
+		<developer>Justin Davis</developer>
+		<publisher>Justin Davis</publisher>
+		<genre>Role Playing Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Siege (World) (Erwin's Collection).zip</path>
+		<name>Siege</name>
+		<desc>The king needs your help to keep the Dark Lord&amp;apos;s army from destroying the kingdom. The Wizards will arrive after the 5th day and the rest of our army will be back in 20 days. The king is counting on you to hold the wall. Hold strong, noble archer, HOLD STRONG!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>shdwwzrd</developer>
+		<publisher>shdwwzrd</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Sirene (World) (No QR Code).zip</path>
+		<name>Sirene</name>
+		<desc>There&amp;apos;s trouble under the sea but Nina will fight her way to the heart of it. An aquatic shoot-em-up adventure!</desc>
+		<releasedate>20161002T000000</releasedate>
+		<publisher>Team ARG</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/SNAKE (World) (CDRXavier) (Erwin's Collection).zip</path>
+		<name>Snake</name>
+		<desc>A Snake game by Stu. Any other information on it seems to have bitrotted away completely. (This game was adapted using an adapted version of Marcus Comstedt&amp;apos;s SoftVMS emulator for Arduboy by FManga)</desc>
+		<releasedate>20171205T000000</releasedate>
+		<developer>Felipe Manga (FManga)</developer>
+		<publisher>Felipe Manga (FManga)</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Stairs Sweep (World) (v0.10) (Alt).zip</path>
+		<name>Stairs Sweep</name>
+		<desc>Falling block puzzle game, something like Pac-Attack</desc>
+		<releasedate>20191222T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Stairs Sweep (World) (v0.10) (Erwin's Collection).zip</path>
+		<name>Stairs Sweep</name>
+		<desc>Falling block puzzle game, something like Pac-Attack</desc>
+		<releasedate>20191222T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/Techno Monkey (World) (Erwin's Collection).zip</path>
+		<name>Techno Monkey</name>
+		<desc>A meteor crashes in a zoo during the night.
+An alien virus spreads to the residents in the zoo and causes them to mutate into
+robot hybrids called Technoids.
+Do to the outbreak, the zoo has been under quarantine.
+It is a fight for survival inside.
+Can you beat the opposing Technoids and survive?</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>RetrobitCoder</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/TNTANK (World) (v1.0).zip</path>
+		<name>TNTANK</name>
+	</game>
+	<game>
+		<path>./- Alternates -/Trolly Fish (World) (No QR Code).zip</path>
+		<name>Trolly Fish</name>
+		<desc>Trolly Fish is a game where you control a little fish and your goal is to collect as many starfish as possible while avoiding the various oncoming enemies. There are various temporary power-ups that you can collect to aid you including: the turnfish, which turns all enemies on screen into starfish; the shootfish, which allows you to shoot at enemies using bubbles; the lifefish, which gives you an extra life; and the magnetfish, which attracts all nearby starfish towards you. There are three types of enemies in the game, a fish, a jellyfish, and a eel. If you are touched by one of these enemies and you don&amp;apos;t have an extra life then you get a game over. You control your fish using the up and down buttons on the directional pad, and the right face button is also used for certain power-ups.</desc>
+		<developer>Gaveno</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/Trolly Fish (World).zip</path>
+		<name>Trolly Fish</name>
+		<desc>Trolly Fish is a game where you control a little fish and your goal is to collect as many starfish as possible while avoiding the various oncoming enemies. There are various temporary power-ups that you can collect to aid you including: the turnfish, which turns all enemies on screen into starfish; the shootfish, which allows you to shoot at enemies using bubbles; the lifefish, which gives you an extra life; and the magnetfish, which attracts all nearby starfish towards you. There are three types of enemies in the game, a fish, a jellyfish, and a eel. If you are touched by one of these enemies and you don&amp;apos;t have an extra life then you get a game over. You control your fish using the up and down buttons on the directional pad, and the right face button is also used for certain power-ups.</desc>
+		<developer>Gaveno</developer>
+	</game>
+	<game>
+		<path>./- Alternates -/Turtle Bridge (World) (v1.0) (Erwin's Collection).zip</path>
+		<name>Turtle Bridge</name>
+		<desc>A version of the classic Game and Watch game, Turtle Bridge!</desc>
+		<releasedate>20190525T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Virus LQP-79 (World) (2016-06-07).zip</path>
+		<name>Virus LQP-79</name>
+		<desc>Amy lived her happy life in a pretty normal town … until that fateful accident at the nearby research facility. Officials denied the incident at first, until the entire facility was abandoned. Neighbours started acting weird. Amy didn&amp;apos;t feel safe anymore. While trying to leave town, she found herself running from a hoard of zombies. What Amy didn&amp;apos;t expect, was to find other survivors. Help her escape and rescue the ones not infected by the LQP-79 virus. Hurry!</desc>
+		<releasedate>20160608T000000</releasedate>
+		<developer>Team ARG</developer>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Virus LQP-79 (World) (2020-06-08).zip</path>
+		<name>Virus LQP-79</name>
+		<desc>Amy lived her happy life in a pretty normal town … until that fateful accident at the nearby research facility. Officials denied the incident at first, until the entire facility was abandoned. Neighbours started acting weird. Amy didn&amp;apos;t feel safe anymore. While trying to leave town, she found herself running from a hoard of zombies. What Amy didn&amp;apos;t expect, was to find other survivors. Help her escape and rescue the ones not infected by the LQP-79 virus. Hurry!</desc>
+		<releasedate>20160608T000000</releasedate>
+		<developer>Team ARG</developer>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Alternates -/Yatzy (World) (Erwin's Collection).zip</path>
+		<name>Yatzy</name>
+		<desc>The classic dice game is now available for the ARDUBOY! Play Solo or play with up to two friends with pass and play.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>shdwwzrd</developer>
+		<publisher>shdwwzrd</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./- Alternates -/YUM YUM (World) (No QR Code).zip</path>
+		<name>YUM YUM</name>
+	</game>
+	<game>
+		<path>./101 Starships (World) (Erwin's Collection).zip</path>
+		<name>101 Starships</name>
+		<desc>Can you destroy this huge fleet and survive? A difficult shoot &amp;apos;em up with interesting scoring mechanics. (This game was adapted using the Gamebuino Library for Arduboy by akkera102)</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Zoglu</developer>
+		<publisher>Zoglu</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./1010 (World) (v0.96).zip</path>
+		<name>1010</name>
+		<desc>A 1010 block puzzle game</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Mike Meyer (mwm)</developer>
+		<publisher>Mike Meyer (mwm)</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./1943 (World) (v1.0.3).zip</path>
+		<name>1943</name>
+		<desc>A version of the classic WWII game 1943: The Battle of Midway. Destroy the enemy Zeroes and Bombers. Zeros with solid wings will die on one shot, others will take multiple hits before they die. Watch your fuel, your health and ammunition - replenish these by running over the power ups!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./1944 (World) (v1.0.3).zip</path>
+		<name>1944</name>
+		<desc>A version of the classic WWII game 1943: The Battle of Midway. Destroy the enemy Zeroes and Bombers. Zeros with solid wings will die on one shot, others will take multiple hits before they die. Watch your fuel, your health and ammunition - replenish these by running over the power ups!</desc>
+		<releasedate>20181031T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<publisher>Press Play on Tape</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./1nvader (World) (v1.1).zip</path>
+		<name>1nvader</name>
+		<desc>A one-button classic.</desc>
+		<releasedate>20210705T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<publisher>Press Play on Tape</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./2048 (World) (v0.5).zip</path>
+		<name>2048</name>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Yuki</developer>
+		<publisher>Yuki</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./2PlayersPack (World) (Erwin's Collection).zip</path>
+		<name>2PlayersPack</name>
+		<releasedate>20200306T000000</releasedate>
+		<developer>Cedric Martin</developer>
+		<publisher>Cedric Martin</publisher>
+		<genre>Action</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./3in1A (World) (v3.1) (Erwin's Collection).zip</path>
+		<name>3in1A</name>
+		<desc>3 games in 1 (tiny space invaders - tiny pinball - tiny pacman)</desc>
+		<releasedate>20180721T000000</releasedate>
+		<developer>Electro L.I.B</developer>
+		<publisher>Electro L.I.B</publisher>
+		<genre>Compilation</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./3in1B (World) (v2) (Erwin's Collection).zip</path>
+		<name>3in1B</name>
+		<desc>3 games in 1 ( tiny bomber - tiny arkanoid - tiny gilbert )</desc>
+		<releasedate>20180721T000000</releasedate>
+		<developer>Electro L.I.B</developer>
+		<publisher>Electro L.I.B</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./3in1C (World) (Erwin's Collection).zip</path>
+		<name>3in1C</name>
+		<desc>3 games in 1 (tiny Bert-tiny Bike-tiny Trick)</desc>
+		<releasedate>20200321T000000</releasedate>
+		<developer>Electro L.I.B</developer>
+		<publisher>Electro L.I.B</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./3in1D (World) (Erwin's Collection).zip</path>
+		<name>3in1D</name>
+		<desc>3 games in 1 (Tiny Ddug-Tiny Plaque-Tiny Tris v2)</desc>
+		<releasedate>20200321T000000</releasedate>
+		<developer>Electro L.I.B</developer>
+		<publisher>Electro L.I.B</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./3in1E (World) (Erwin's Collection).zip</path>
+		<name>3in1E</name>
+		<desc>(Tiny-Missile - Tiny-Morpion - Tiny-Pipe)</desc>
+		<releasedate>20210416T000000</releasedate>
+		<developer>Electro L.I.B</developer>
+		<publisher>Electro L.I.B</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./AbSynth FM (World) (v2.0) (Program).zip</path>
+		<name>ZZZ(notgame):abSynth FM</name>
+		<desc>FM Synthesizer with step sequencer</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>boochow</developer>
+		<genre>Various</genre>
+	</game>
+	<game>
+		<path>./APara (World) (Erwin's Collection).zip</path>
+		<name>APara</name>
+		<desc>Catch the poor paratroopers before they fall into the shark infested sea.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>leovt</developer>
+		<publisher>leovt</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Arcodia (World) (v1.0).zip</path>
+		<name>Arcodia</name>
+		<desc>A port of the classic ZX Spectrum game &amp;apos;Arcadia&amp;apos;.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Mike McRoberts (TheArduinoGuy)</developer>
+		<publisher>TheArduinoGuy</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Ard-Drivin (World) (Erwin's Collection).zip</path>
+		<name>Ard-Drivin</name>
+		<desc>a little racing game for the good old arduboy.</desc>
+		<releasedate>20170502T000000</releasedate>
+		<developer>Rem and LP</developer>
+		<publisher>Rem and LP</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Ardletics (World) (Erwin's Collection).zip</path>
+		<name>Ardletics</name>
+		<desc>Athletics game for Arduboy. At the moment I have a playable proof of concept of what would be the basis of the game (including smooth animations and digitized sound).</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>igvina</developer>
+		<publisher>igvina</publisher>
+		<genre>Sports</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Ardu Buggy (World) (v1.0) (Erwin's Collection).zip</path>
+		<name>Ardu Buggy</name>
+		<desc>Ardu Buggy, inspired by Moon Patrol.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>NonoNano</developer>
+		<publisher>NonoNano</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Ardu Turf Masters (World) (Erwin's Collection).zip</path>
+		<name>Ardu Turf Masters</name>
+		<desc>A golf game.</desc>
+		<releasedate>20171220T000000</releasedate>
+		<developer>FerJerez</developer>
+		<publisher>FerJerez</publisher>
+		<genre>Sports / Golf / Sports</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Ardu-EZ Button (World) (v1.0) (Program).zip</path>
+		<name>ZZZ(notgame):Ardu-EZ Button</name>
+		<desc>The Ardu-EZ button is the perfect way to relish your daily successes! Just one press and you&amp;apos;ll be greeted with a satisfying reminder of the ease with which you dispatch even the most pesky problems. A &amp;amp;quot;Most Useless&amp;amp;quot; entry to Game Jam 4.</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>shiyouganai</developer>
+	</game>
+	<game>
+		<path>./Ardu-man (World) (Erwin's Collection).zip</path>
+		<name>Ardu-man</name>
+		<desc>Re-live the nostalgic glory of games like Pac-Man and Lock &amp;apos;n&amp;apos; Chase (with a few less pixels...) right on your Arduboy!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Seth Robinson</developer>
+		<publisher>Seth Robinson</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Ardu-Nut Button (World) (v1.0) (Program).zip</path>
+		<name>ZZZ(notgame):Ardu-Nut Button</name>
+	</game>
+	<game>
+		<path>./Ardu-Racer (World) (v1.3).zip</path>
+		<name>Ardu-Racer</name>
+		<desc>A Time Racing Trial Game for Arduboy</desc>
+		<releasedate>20200516T000000</releasedate>
+		<developer>tonym128</developer>
+		<publisher>tonym128</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./Ardu-Whack (World) (v1.2).zip</path>
+		<name>Ardu-Whack</name>
+		<desc>Whack them all to make the highest score!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>zeduckmaster</developer>
+		<publisher>zeduckmaster</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./ArduBall (World) (v1.0).zip</path>
+		<name>ArduBall</name>
+		<desc>sort of 1 v 1 basketball game between you and the cpu that is fairly difficult.</desc>
+		<releasedate>20171126T000000</releasedate>
+		<developer>2BarrelShotgun</developer>
+		<publisher>2BarrelShotgun</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Arduboy Assistant (World) (v2.0) (Program).zip</path>
+		<name>ZZZ(notgame):Arduboy Assistant</name>
+		<desc>Arduboy Assistant allows you to view raw EEPROM data, back it up through the Arduino IDE&amp;apos;s serial monitor, restore EEPROM data the same way, and even clear the entirety of the EEPROM data. Additionally, you can also test buttons, LED&amp;apos;s, speaker, serial port, and screen.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>crait</developer>
+	</game>
+	<game>
+		<path>./Arduboy Calendar (World) (Program).zip</path>
+		<name>ZZZ(notgame):Arduboy Calendar</name>
+		<desc>You can go through all the dates but saving the notes to the eeprom is not implemented correctly</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>hartmann1301</developer>
+	</game>
+	<game>
+		<path>./Arduboy Gamepad (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Arduboy Gamepad</name>
+		<desc>Maps Arduboy buttons to keyboard keys</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>fuopy</developer>
+	</game>
+	<game>
+		<path>./Arduboy Says (World) (Update 2).zip</path>
+		<name>ZZZ(notgame):Arduboy Says</name>
+		<desc>The game is simple. Remember and repeat the sequences as they show on screen. There are twenty levels generated randomly, so the game should be replayable. The random generation isn&amp;apos;t quite working perfectly, sometimes sequences repeat through the same levels (ie, level 1 is almost always Left then Right).</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Slade1972</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Arduboy Sings (World) (Program).zip</path>
+		<name>ZZZ(notgame):Arduboy Sings</name>
+	</game>
+	<game>
+		<path>./Arduboy Sprite Editor (World) (v0.3) (Program).zip</path>
+		<name>ZZZ(notgame):Arduboy Sprite Editor</name>
+		<desc>ASE - a sprite editor for Arduboy games that runs on the Arduboy.</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>Paul Wasson</developer>
+	</game>
+	<game>
+		<path>./Arduboy Visual Novel Demo (World) (Proto).zip</path>
+		<name>ZZZ(notgame):Arduboy Visual Novel Demo</name>
+	</game>
+	<game>
+		<path>./ArduboyLife (World) (v2.0).zip</path>
+		<name>ZZZ(notgame):ArduboyLife</name>
+		<desc>Conway&amp;apos;s Life, a cellular automaton, for the Arduboy</desc>
+		<releasedate>20190510T000000</releasedate>
+		<developer>Scott Allen (MLXXXp)</developer>
+		<genre>Various</genre>
+	</game>
+	<game>
+		<path>./ArduBOYNG (World) (Erwin's Collection).zip</path>
+		<name>ArduBOYNG</name>
+		<desc>a simple PONG inspired game by an Arduboy noob</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Troubadixx</developer>
+		<publisher>Troubadixx</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./ArduBrain (World) (Program).zip</path>
+		<name>ZZZ(notgame):ArduBrain</name>
+		<desc>ArduBrain is an application that helps you keeping your brain sharp training your reflexes, memory, focus and much more!</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>renato-grottesi</developer>
+	</game>
+	<game>
+		<path>./ARDUBULLETs (World) (v0.11).zip</path>
+		<name>ARDUBULLETs</name>
+		<desc>Avoid voluminous bullets and defeat enemy squadron in one minute.</desc>
+		<releasedate>20200328T000000</releasedate>
+		<developer>OBONO</developer>
+		<publisher>OBONO</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./ArduCC (World) (v1.0) (Program).zip</path>
+		<name>ZZZ(notgame):ArduCC</name>
+		<desc>Change your credit card sized gaming system into a real credit card</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>Vincentius Madya</developer>
+	</game>
+	<game>
+		<path>./ArduChess (World).zip</path>
+		<name>ArduChess</name>
+		<desc>Simple chess game for 1 or 2 players.</desc>
+		<releasedate>20210320T000000</releasedate>
+		<developer>brow1067</developer>
+		<publisher>brow1067</publisher>
+		<genre>Board game</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Arducross (World) (Erwin's Collection).zip</path>
+		<name>Arducross</name>
+		<desc>Very simple, very early Picross clone. Currently has 16 boards, some of which are from Mario&amp;apos;s Picross for the Gameboy.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>David Woodhouse</developer>
+		<publisher>oldmouse123</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./ArduGods (World).zip</path>
+		<name>ZZZ(notgame):ArduGods</name>
+	</game>
+	<game>
+		<path>./ArduGolf (World).zip</path>
+		<name>ArduGolf - 18-Hole Mini Golf</name>
+		<desc>Simple mini golf game rendered in 3D.</desc>
+		<releasedate>20220531T000000</releasedate>
+		<developer>brow1067</developer>
+		<publisher>brow1067</publisher>
+		<genre>Sports / Golf / Sports</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./ArduIndy (World) (v2.50).zip</path>
+		<name>ArduIndy</name>
+		<desc>Inspired by ZX Spectrum game &amp;apos;Sabre Wulf&amp;apos;. An action game where you shall find 4 keys in the dungeons. After finding the 4 keys, the door to freedom opens. Beware of the skull monster, you can only kill it if you have found potion. From version 2.5 it is possible to save progress in the game and start again from where you were later on.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>JacosteCode</developer>
+		<publisher>JacosteCode</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Ardulem (World) (v1.0).zip</path>
+		<name>Ardulem</name>
+		<desc>Ardulem is an attempt to bring the legendary &amp;amp;quot;Lemmings&amp;amp;quot; game to the Arduboy platform</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>banban</developer>
+		<publisher>banban</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./ArduLO (World) (v1.0).zip</path>
+		<name>ArduLO</name>
+		<desc>ArduLO is a clone of the puzzle game Lights Out for the Arduboy.</desc>
+		<releasedate>20210601T000000</releasedate>
+		<developer>Jon Thysell</developer>
+		<publisher>Jon Thysell</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Arduloop (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Arduloop</name>
+		<desc>A little chiptune step sequencer</desc>
+		<releasedate>20170502T000000</releasedate>
+		<developer>possan</developer>
+		<genre>Various</genre>
+	</game>
+	<game>
+		<path>./ArduMetronome (World) (v1.1.0) (Program).zip</path>
+		<name>ZZZ(notgame):ArduMetronome</name>
+		<desc>A simple metronome</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>raspberrybrain</developer>
+	</game>
+	<game>
+		<path>./Arduminer (World) (v1.1).zip</path>
+		<name>Arduminer</name>
+		<desc>Mining, crafting and combat on your arduboy. Explore 64 procedurally generated levels, conquer dungeons and upgrade your kit to survive progressively stronger enemies.</desc>
+		<releasedate>20170507T000000</releasedate>
+		<developer>Bergasms</developer>
+		<publisher>Bergasms</publisher>
+		<genre>Role Playing Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./ArduRemote (World) (v0.1) (Program).zip</path>
+		<name>ZZZ(notgame):ArduRemote</name>
+		<desc>Virtual mouse and keyboard for Arduboy</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>eried</developer>
+	</game>
+	<game>
+		<path>./ArduRogue (World).zip</path>
+		<name>ArduRogue</name>
+		<desc>Retrieve the amulet of Yendor from the dungeon&amp;apos;s lowest level and return with it to the surface.</desc>
+		<releasedate>20220502T000000</releasedate>
+		<developer>brow1067</developer>
+		<publisher>brow1067</publisher>
+		<genre>Action RPG / Role Playing Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./ArduSaver (World) (Program).zip</path>
+		<name>ZZZ(notgame):ArduSaver</name>
+		<desc>Do you feel your OLED is suffering from critical levels of burn-in? Is nostalgia spoiling your working day? ArduSaver to the rescue!</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>Bert Veer</developer>
+	</game>
+	<game>
+		<path>./Arduslide (World) (Erwin's Collection).zip</path>
+		<name>Arduslide</name>
+		<desc>simple tile slide game</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>gooberdlx</developer>
+		<publisher>gooberdlx</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Ardusweeper (World) (Erwin's Collection).zip</path>
+		<name>Ardusweeper</name>
+		<desc>A simple minesweeper for arduboy</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Julien Bellue</developer>
+		<publisher>Julien Bellue</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./ArduTosh (World) (v1.0.2) (Program).zip</path>
+		<name>ZZZ(notgame):Ardutosh</name>
+		<desc>Ardutosh is an OS/desktop environment for the Arduboy made for the Arduboy game jam 4 (theme: not a game)</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>James Howard</developer>
+	</game>
+	<game>
+		<path>./Arduventure - Trial of the Blade (World) (v1.01).zip</path>
+		<name>Arduventure - Trial of the Blade</name>
+		<desc>Arduventure is a classic top-down 8-Bit RPG with original monochrome graphics and musical score made exclusively for the Arduboy.
+Collect items, weapons, armor, amulets and magic to fight enemies in turn-based battle system.</desc>
+		<releasedate>20180501T000000</releasedate>
+		<developer>Team A.R.G.</developer>
+		<publisher>Team A.R.G.</publisher>
+		<genre>Action RPG / Role Playing Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Ardynia (World).zip</path>
+		<name>Ardynia</name>
+		<desc>An adventure game in the style of Zelda</desc>
+		<releasedate>20181003T000000</releasedate>
+		<developer>city41</developer>
+		<publisher>city41</publisher>
+		<genre>Role Playing Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Armageddon (World) (Erwin's Collection).zip</path>
+		<name>Armageddon</name>
+		<desc>You have been tasked with the defense of six cities from the incoming nuclear apocalypse. You have only two launchers to shoot down incoming missiles. Survive as long as you can to delay the inevitable end of the world. (This game was adapted using the Gamebuino Library for Arduboy by akkera102)</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>wuuff</developer>
+		<publisher>wuuff</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./ARtillery (World) (v1).zip</path>
+		<name>ARtillery</name>
+		<desc>An Arduboy game inspired by Amiga Tanx by Gary Roberts.</desc>
+		<releasedate>20170507T000000</releasedate>
+		<developer>Bergasms</developer>
+		<publisher>Bergasms</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./ASTEROIDS (World) (ST).zip</path>
+		<name>ASTEROIDS </name>
+		<desc>The unique 2D space shooter. Ammo in the bottomless box.</desc>
+		<releasedate>20180628T000000</releasedate>
+		<developer>CDR_Xavier</developer>
+		<publisher>CDR_Xavier</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Atomic Puzzle Pack (World) (Erwin's Collection).zip</path>
+		<name>Atomic Puzzle Pack</name>
+		<desc>Atomic Puzzle Pack 3-in-1 game for Arduboy</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>atomic-salamander</developer>
+		<publisher>atomic-salamander</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Back to the Jungle (World) (Erwin's Collection).zip</path>
+		<name>Back to the Jungle</name>
+		<desc>The Zoo had to close, what can the animals do? Entry game for the first Arduboy Game Jam.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>eried</developer>
+		<publisher>eried</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Bang! Bang! (World) (Erwin's Collection).zip</path>
+		<name>Bang! Bang!</name>
+		<desc>GameBuino implementation of the Bang! Bang! game. (This game was adapted using the Gamebuino Library for Arduboy by akkera102)</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>RackhamLeNoir</developer>
+		<publisher>RackhamLeNoir</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Bangi (World) (Erwin's Collection).zip</path>
+		<name>Bangi</name>
+		<desc>Destroy all the balloons - 45 challenging levels</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>igvina</developer>
+		<publisher>igvina</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Battle for Zuthsrah (World) (Erwin's Collection).zip</path>
+		<name>Battle For Zuthsrah</name>
+		<desc>8 bit space shooter designed for Arduboy gaming system</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Mre64</developer>
+		<publisher>Mre64</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Beam 'Em Up (World) (Erwin's Collection).zip</path>
+		<name>Beam &amp;apos;Em Up</name>
+		<desc>Pilot your squid ship over a pastoral landscape, trying to bring all the cows together while dodging meteors. It&amp;apos;s like herding cats, but with cows.</desc>
+		<releasedate>20200901T000000</releasedate>
+		<developer>unwiredben</developer>
+		<publisher>unwiredben</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./BEGEMMED (World).zip</path>
+		<name>Begemmed</name>
+		<desc>Get three or more matching gems in a row by swapping adjacent gems.</desc>
+		<releasedate>20210906T000000</releasedate>
+		<developer>JO3RI</developer>
+		<publisher>Team ARG</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Biddy Watering (World) (Demo) (Erwin's Collection).zip</path>
+		<name>Biddy Watering</name>
+		<desc>A simple game of a biddy who waters flowers and dodges a piggy</desc>
+		<releasedate>20221019T000000</releasedate>
+		<developer>MyNamesQi</developer>
+		<publisher>MyNamesQi</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./BigBlackBox (World) (Erwin's Collection).zip</path>
+		<name>BigBlackBox</name>
+		<desc>A awesome platformer for an awesome console! With the gameplay style of SuperMeatBoy, BigBlackBox is a fun platformer full a challenging level desing with a beautiful and handsome look! (This game was adapted using the Gamebuino Library for Arduboy by akkera102)</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>STUDIOCRAFTapps</developer>
+		<publisher>STUDIOCRAFTapps</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./BiriBiriBeat (World) (Erwin's Collection).zip</path>
+		<name>BiriBiriBeat</name>
+		<desc>BiriBiriBeat is a miniature rhythm game experience in a microscopic 28KB package. Join your robotic guide Navi and groove together to square wave sounds as you tap your way to the top of the scoreboard!</desc>
+		<releasedate>20200209T000000</releasedate>
+		<developer>shiyouganai</developer>
+		<publisher>shiyouganai</publisher>
+		<genre>Rhythm / Action / Music and Dancing</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./BitWars (World) (v1.1).zip</path>
+		<name>BitWars</name>
+		<desc>You play a space ship that must shoot down bits to solve the bitwise operations problem or face a game over. You only have one shot at each problem, or it will be a game over. Good luck on your adventure of learning some bitwise operations while defending the galaxy from the evil Binpire.</desc>
+		<releasedate>20180508T000000</releasedate>
+		<developer>RetrobitCoder</developer>
+		<publisher>RetrobitCoder</publisher>
+		<genre>Educational</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Blackjack (World) (v1.0).zip</path>
+		<name>Blackjack</name>
+		<desc>This is a &amp;apos;unified&amp;apos; version of the various BlackJack games from different casinos around the world. It allows splits, double up and insurance on a dealer blackjack and so forth.</desc>
+		<releasedate>20181029T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<publisher>Press Play on Tape</publisher>
+		<genre>Casino / Cards / Casino</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Blade Runner (World).zip</path>
+		<name>Blade Runner</name>
+		<desc>Your task is to move from one platform to another through the constructed blade-bridge. If you get to the exact center of the bridge, you earn one coin. Perfect hit 5 times in a row gives +5 coins.</desc>
+		<releasedate>20210404T000000</releasedate>
+		<developer>NoobGeek</developer>
+		<publisher>NoobGeek</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Blob Attack (World).zip</path>
+		<name>Blob Attack</name>
+		<releasedate>20210906T000000</releasedate>
+		<developer>Team ARG</developer>
+		<publisher>Team ARG</publisher>
+		<genre>Puzzle / Fall / Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Blocks (World) (Erwin's Collection).zip</path>
+		<name>Blocks</name>
+		<desc>Move boxes around until they&amp;apos;re where they belong.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>w3woody</developer>
+		<publisher>w3woody</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Boids (World) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Boids</name>
+		<desc>Flocking behavior simulator, depicting flocking birds, shoaling fish or swarming bees</desc>
+		<releasedate>20170502T000000</releasedate>
+		<developer>elpassion</developer>
+	</game>
+	<game>
+		<path>./Bomberboy (World).zip</path>
+		<name>Bomberboy</name>
+		<desc>A Bomberman demake.</desc>
+		<releasedate>20210309T000000</releasedate>
+		<developer>evgenykzz2</developer>
+		<publisher>evgenykzz2</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Bombzzle (World) (Erwin's Collection).zip</path>
+		<name>Bombzzle</name>
+		<desc>Bombzzle is a puzzle game where you must blow up chains of similar blocks to get points! Every 10 seconds, a bomb appears along with a tile marked as BONUS (+) and another as PENALTY (-). Bonus tiles worth 1 point while penalty tiles make you lose 1 point per level! Every 50 points, you level up.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>HokuHakase</developer>
+		<publisher>HokuHakase</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Book Reader - The Pig and the Box (World) (Program).zip</path>
+		<name>ZZZ(notgame):Book Reader - The Pig and the Box</name>
+		<desc>portable book reader</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>drummyfish</developer>
+	</game>
+	<game>
+		<path>./Boris Goes Skiing (World) (v1.0).zip</path>
+		<name>Boris goes skiing</name>
+		<desc>A clone of the ZX Spectrum game Horace goes skiing for the Arduboy</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Tom Sparrow (sones857)</developer>
+		<publisher>sones857</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Bounce (World) (v1.1).zip</path>
+		<name>Bounce</name>
+		<desc>2 Player Game. A paddle and ball game in the vein on Atari&amp;apos;s Pong. Two dogs are trying to hit the ball back and forth without the ball going past them. If the ball does go past them, that is a point for the other dog. The dog with the highest score when the player(s) stop, wins.</desc>
+		<releasedate>20170507T000000</releasedate>
+		<developer>RetrobitCoder</developer>
+		<publisher>RetrobitCoder</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Bounce, The (World) (Erwin's Collection).zip</path>
+		<name>Bounce, The</name>
+		<desc>The Bounce is a bouncy ball physics platformer game. Simple to understand yet incredibly hard to master, what seems easy at first glance is actually pretty rage inducing when you get to the later levels. I&amp;apos;m not much of an artist so I focused on simple design, which allows for easily customisable levels (maybe a level editor someday) and awesome gameplay.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Joshimuz</developer>
+		<publisher>Joshimuz</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Box Stacker (World) (Erwin's Collection).zip</path>
+		<name>Box Stacker</name>
+		<desc>Stacker clone like the game at the arcade that gives you a chance to win a prize, however in this one the only thing you win is satisfaction!.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>dragula96</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Brainfuck Interpreter (World) (v0.1) (Program).zip</path>
+		<name>ZZZ(notgame):Brainfuck interpreter</name>
+		<desc>Arduboy Brainfuck interpreter. Current version has 512 characters of program memory, 256 characters of data memory, 40 characters of input and 40 characters of output with NO overflow check. Standard version is shipped with Hello World demo program</desc>
+		<releasedate>20190329T000000</releasedate>
+		<developer>red-hara</developer>
+	</game>
+	<game>
+		<path>./Breakout-V (World).zip</path>
+		<name>Breakout-V</name>
+		<desc>Simple vertical screen version of Breakout for Arduboy.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>boochow</developer>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Bubble Pop (World).zip</path>
+		<name>Bubble Pop</name>
+	</game>
+	<game>
+		<path>./BurgardTime (World).zip</path>
+		<name>BurgardTime</name>
+		<desc>Just a little homage to the classic BurgerTime.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>pixelplatforms</developer>
+		<publisher>pixelplatforms</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./CandyWar (World).zip</path>
+		<name>CandyWar</name>
+		<desc>Buy and sell candy to earn as much money as possible in 30 days, but watch out for your Mom!</desc>
+		<releasedate>20220619T000000</releasedate>
+		<developer>Rudis Muiznieks</developer>
+		<publisher>Rudis Muiznieks</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Captain Mason's UFO Defence (World).zip</path>
+		<name>Captain Mason&amp;apos;s UFO Defence</name>
+		<desc>Simple shoot &amp;apos;em up for a 6 year old.</desc>
+		<developer>Sazazel</developer>
+		<publisher>Sazazel</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./CastleBoy (World) (Erwin's Collection).zip</path>
+		<name>CastleBoy</name>
+		<desc>Castlevania-like game for the Arduboy.</desc>
+		<releasedate>20170502T000000</releasedate>
+		<developer>jlauener</developer>
+		<publisher>jlauener</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Cat Mines (World).zip</path>
+		<name>Cat Mines</name>
+		<desc>The game is called Catmines, and as you could probably tell, it&amp;apos;s a Minesweeper clone. The objective is to successfully mark all the mines (or cats) on the grid in the shortest amount of time possible. If you accidentally reveal a mine, the game ends. The game has three different difficulty levels, each with a different number of mines on the grid. Once you have won or lost, your time will be shown.</desc>
+		<releasedate>20210830T000000</releasedate>
+		<developer>Visual_mov</developer>
+		<publisher>Visual_mov</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Catacombs of the Damned (World) (v1.0).zip</path>
+		<name>Catacombs of the damned!</name>
+		<desc>Escape from the catacomb</desc>
+		<releasedate>20190817T000000</releasedate>
+		<developer>James Howard</developer>
+		<publisher>James Howard</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Cattle Quest (World).zip</path>
+		<name>Cattle Quest</name>
+		<releasedate>20200223T000000</releasedate>
+		<developer>GarBenjamin</developer>
+		<publisher>GarBenjamin</publisher>
+	</game>
+	<game>
+		<path>./Chicken Launcher (World) (v1.1).zip</path>
+		<name>Chicken Launcher</name>
+		<desc>Chicken Launcher is a fun lil&amp;apos; game I made based off of Kitten Cannon. Shoot a chicken as far as you can, trying to hit springboards to give you a boost, but watch out for spikes! Your high score is recorded and saved. If you think you get a big high score, tweet me a pic!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>crait</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Chie Magari Ita (World) (v0.11).zip</path>
+		<name>Chiemagari</name>
+		<desc>There are 10 different pieces. You must place all of them into the frame without overlapping.</desc>
+		<releasedate>20180301T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Chirp (World) (Program).zip</path>
+		<name>ZZZ(notgame):Chirp</name>
+		<desc>Make someone go crazy with your Arduboy. Just hide it, he will briefly chirp every 1 to 15 minutes.</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>eried</developer>
+	</game>
+	<game>
+		<path>./Chrome Dino (World).zip</path>
+		<name>Chrome Dino</name>
+		<desc>I&amp;apos;ve recreated Chrome&amp;apos;s (in?)famous dino side-scroller running-man-style dino jumper. It&amp;apos;s just a quick hack, certainly unfinished and unoptimized but you might enjoy it.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>flaki</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Chrome Dino - Halloween (World) (Erwin's Collection).zip</path>
+		<name>Chrome Dino - Halloween</name>
+		<desc>Enjoy this special spooked-up edition of Chrome Dino</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>flaki</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Circuit Dude (World) (v3.2).zip</path>
+		<name>Circuit Dude</name>
+		<desc>Help Circuit Dude build an awesome invention by leading him through 75 unique levels, completing circuits and plugging in microchips. After all chips are inserted into their sockets, the exit will activate and you can advance to the next puzzle! What kind of secret invention is Circuit Dude building? Complete all of the levels to find out!
+</desc>
+		<releasedate>20161117T000000</releasedate>
+		<developer>Jonathan Holmes</developer>
+		<publisher>Jonathan Holmes</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Cistercia (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Cistercia</name>
+		<desc>Cistercian number counter - displays arabic numerals on the left and their cistercian counterparts on the right.</desc>
+		<releasedate>20210525T000000</releasedate>
+		<developer>poevoid</developer>
+	</game>
+	<game>
+		<path>./Coder's Toolbox (World) (FX Enhanced) (Program).zip</path>
+		<name>ZZZ(notgame):Coder&amp;apos;s Toolbox</name>
+		<desc>A toolbox of tools for developing ArduboyTones compatible music and Sprites compatible images</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>Filmote</developer>
+	</game>
+	<game>
+		<path>./Coin Rush! (World).zip</path>
+		<name>Coin Rush!</name>
+		<desc>The objective is simple, move the car around and collect coins, while avoiding the white squares.</desc>
+		<releasedate>20220731T000000</releasedate>
+		<developer>Ard_Flamingo</developer>
+		<publisher>Ard_Flamingo</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Cooties Attack (World).zip</path>
+		<name>Cooties Attack</name>
+		<releasedate>20211125T000000</releasedate>
+		<developer>Diego Tarragona</developer>
+		<publisher>Diego Tarragona</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./CosmicPods (World) (Erwin's Collection).zip</path>
+		<name>CosmicPods</name>
+		<desc>CosmicPods is a tiny shoot-&amp;apos;em-up game for Arduboy. As cosmic squid, shoot octopuses up!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>cubic9com</developer>
+		<publisher>cubic9com</publisher>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./CowBro (World).zip</path>
+		<name>CowBro</name>
+		<desc>You are a cowboy and have to shoot randomly generated targets and grab time bonuses that drop from the top of the stage to continue.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>GERD (Trevor Ancona)</developer>
+		<publisher>GERD (Trevor Ancona)</publisher>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./Crabator (World) (Erwin's Collection).zip</path>
+		<name>Crabator</name>
+		<desc>Crabator is an intense action game where you kill crabs to make money to buy weapons to kill crabs to make money, etc. but watch out, the more crabs you kill the more they are. (This game was adapted using the Gamebuino Library for Arduboy by akkera102)</desc>
+		<releasedate>20170915T000000</releasedate>
+		<developer>Aurelien Rodot</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Crate Confusion (World).zip</path>
+		<name>Crate Confusion</name>
+		<desc>Collect fuel, don&amp;apos;t hit crates</desc>
+		<releasedate>20190315T000000</releasedate>
+		<developer>PhobosLab</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Crates 3D (World) (v1.0).zip</path>
+		<name>Crates 3D</name>
+		<desc>A port of the TI-83 calculator puzzle game.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Crawl, The (World) (v1.01).zip</path>
+		<name>Crawl,The</name>
+		<desc>The Crawl is a dungeon crawling platformer in which you have to find a path that allows you to discover enough keys to make it to the exit.</desc>
+		<releasedate>20190312T000000</releasedate>
+		<developer>andylatham82</developer>
+		<publisher>andylatham82</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./CrazyKart (World) (Erwin's Collection).zip</path>
+		<name>CrazyKart</name>
+		<desc>Basic game to test capabilities and frameworks</desc>
+		<releasedate>20170502T000000</releasedate>
+		<developer>Alberto S. Naranjo Galet (Veilkrand)</developer>
+		<publisher>Veilkrand</publisher>
+		<genre>Racing, Driving</genre>
+	</game>
+	<game>
+		<path>./Creapawn (World) (v1.2).zip</path>
+		<name>Creapawn</name>
+		<desc>Long ago, four wicked lords took over the land with an iron fist, and with their negative influence, had corrupted the entire land and most of the pawns that inhabited it, leaving them as nothing more than mindless drones that&amp;apos;d attack and slay those who did not abide by the rules established by the lords. They had allowed no one but the evilest of individuals to command these corrupted pawns. All hope seemed to be lost for a long time
+One day, while looking through the local trash bins for food scraps, you find a Micrunt at the bottom of one of bins. Being sick of your predicament and having nothing to lose, you take the Micrunt with you on a journey to overthrow the four wicked lords that have corrupted the land once and for all.</desc>
+		<releasedate>20230423T000000</releasedate>
+		<developer>Revlis</developer>
+		<publisher>Revlis</publisher>
+		<genre>Role Playing Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Cribbage (World) (v1.02).zip</path>
+		<name>Cribbage</name>
+		<releasedate>20190820T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+	</game>
+	<game>
+		<path>./Cripple Mr Onion (World) (v1.0).zip</path>
+		<name>Cripple Mr Onion!</name>
+		<desc>It&amp;apos;s a like a hilariously complicated combination of poker and blackjack, using an 8-suited deck. You can customize your character, accumulate money through betting, etc. As you gain money, your &amp;apos;rank&amp;apos; increases, with the ultimate goal of being rich enough to become the Patrician of Ankh-Morpork!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>fentonc</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Curse of Astarok, The (World) (v1.1).zip</path>
+		<name>Curse of Astarok, The</name>
+		<desc>A push your luck Dungeon Crawl game where you need to release your town from the curse of AztaroK</desc>
+		<releasedate>20200225T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Curve Ball 3D (World) (Demo).zip</path>
+		<name>ZZZ(notgame):Curve Ball 3D</name>
+	</game>
+	<game>
+		<path>./CyberHack (World) (Erwin's Collection).zip</path>
+		<name>CyberHack</name>
+		<desc>Inspired by the brilliant but flawed CyberPunk.</desc>
+		<releasedate>20210705T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./DanceRow (World) (Erwin's Collection).zip</path>
+		<name>DanceRow</name>
+		<desc>An Audition Ayodance clone for Arduboy. With your arrow keypad, match the arrow on the screen. Then, on the correct beat, press (A) / (B) to get a score. Once you beat that beat, you&amp;apos;ll get one of these four results based on how close with the correct beat:</desc>
+		<releasedate>20171205T000000</releasedate>
+		<developer>madya121</developer>
+		<publisher>madya121</publisher>
+		<genre>Rhythm / Action / Music and Dancing</genre>
+	</game>
+	<game>
+		<path>./Dark and Under (World) (v2.0.3).zip</path>
+		<name>Dark &amp;amp; Under</name>
+		<desc>Do you have what it takes to survive the depths of the Undermountain? Alone?  If so, then pack your gear, strap on your shield, explore labyrinthine corridors and battle unimaginable foes to steal the greedy Dragon&amp;apos;s treasure.</desc>
+		<releasedate>20171229T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<genre>Role Playing Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Dark Star (World).zip</path>
+		<name>Dark Star</name>
+		<releasedate>20200215T000000</releasedate>
+		<developer>Mr.Blinky</developer>
+		<publisher>Mr.Blinky</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Deep Dish Nine (World) (Erwin's Collection).zip</path>
+		<name>Deep Dish Nine</name>
+		<desc>The goal of this game is to fly pizza delivery missions throughout the TRAPPIST-1 system in the alloted time (or the pizza is free!). This game utilizes the n-body simulation I developed for HANS, and actually requires you to use your knowledge of orbital mechanics to match orbits with your destination planet.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>fentonc</developer>
+		<publisher>fentonc</publisher>
+		<genre>Various</genre>
+	</game>
+	<game>
+		<path>./Defenduino (World) (v1.2).zip</path>
+		<name>Defenduino</name>
+		<desc>A clone of the arcade classic Defender for the Arduboy.</desc>
+		<releasedate>20221227T000000</releasedate>
+		<developer>Alex McChesney</developer>
+		<publisher>Alex McChesney</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Diamonds (World) (Erwin's Collection).zip</path>
+		<name>Diamonds</name>
+		<desc>Diamonds is a mix between a breakout game and a puzzle game. Original game was released on HP48 more than 20 years ago (yes.. Already 20 years...).</desc>
+		<releasedate>20170504T000000</releasedate>
+		<developer>RedBug</developer>
+		<publisher>RedBug</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Dice of Fate (World) (v1.7.2) (Program).zip</path>
+		<name>Dice of Fate</name>
+	</game>
+	<game>
+		<path>./Digger (World) (Erwin's Collection).zip</path>
+		<name>Digger</name>
+		<desc>Collect diamonds and avoid/kill monsters (This game was adapted using the Gamebuino Library for Arduboy by akkera102)</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Sutchig</developer>
+		<publisher>Sutchig</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Dinosaur (World).zip</path>
+		<name>Dinosaur</name>
+	</game>
+	<game>
+		<path>./Do You Remember Love (World) (Erwin's Collection).zip</path>
+		<name>Do You Remember Love</name>
+		<desc>Do You Remember Love? - a horizontally scrolling shooter</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>cobinee</developer>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./Dominoes 'All Fives' (World) (Erwin's Collection).zip</path>
+		<name>Dominoes &amp;apos;All Fives&amp;apos;</name>
+		<desc>All Fives is a popular variant of Dominoes where players the goal of the game is not just to go out, but to make the open ends of the layout add up to 5 (or a multiple of five).</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Filmote</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Donkey Kong Jr. (World) (v0.99a) (Demake).zip</path>
+		<name>Donkey Kong Jr.</name>
+	</game>
+	<game>
+		<path>./Dungeons (World).zip</path>
+		<name>Dungeons</name>
+	</game>
+	<game>
+		<path>./Dungeons 2 (World).zip</path>
+		<name>Dungeons 2</name>
+	</game>
+	<game>
+		<path>./Egg Master Pro 2020 (World) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Egg Master Pro 2020</name>
+		<desc>The Ultimate Egg Timer for Arduboy</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>Bert Veer</developer>
+	</game>
+	<game>
+		<path>./Electronic Quarterback (World) (Erwin's Collection).zip</path>
+		<name>Electronic Quarterback</name>
+		<desc>Game that emulates the behaviour of the old Electronic Quarterback pocket console by Coleco</desc>
+		<releasedate>20200429T000000</releasedate>
+		<developer>DWidel</developer>
+		<genre>Sports</genre>
+	</game>
+	<game>
+		<path>./ElsieBoy4 (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):ElsieBoy4</name>
+		<desc>Turn your Arduboy into an air-gapped LC4 appliance</desc>
+		<releasedate>20201209T000000</releasedate>
+		<developer>Joe Lyman</developer>
+	</game>
+	<game>
+		<path>./Elventure (World).zip</path>
+		<name>Elventure</name>
+	</game>
+	<game>
+		<path>./Epic Crates of Mass Destruction (World).zip</path>
+		<name>Epic Crates of Mass Destruction</name>
+	</game>
+	<game>
+		<path>./Epic Mini Games (World) (Erwin's Collection).zip</path>
+		<name>Epic Mini Games!</name>
+		<desc>This is a compilation of FUN mini games that I hope you will like. (This game was adapted using the Gamebuino Library for Arduboy by akkera102)</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>MicroGames</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Escaper Droid (World).zip</path>
+		<name>Escaper Droid</name>
+	</game>
+	<game>
+		<path>./Evade (World) (Erwin's Collection).zip</path>
+		<name>Evade</name>
+		<desc>A Space Shooter Game for Arduboy by Modus Create</desc>
+		<releasedate>20170502T000000</releasedate>
+		<developer>Modus Create</developer>
+		<publisher>Modus Create</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Evade 2 (World) (Erwin's Collection).zip</path>
+		<name>Evade 2</name>
+		<desc>First first-person Flight simulator for the Arduboy.</desc>
+		<releasedate>20180105T000000</releasedate>
+		<developer>Modus Create</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Evasion (World) (v0.10).zip</path>
+		<name>Evasion</name>
+	</game>
+	<game>
+		<path>./Fanboat (World) (Erwin's Collection).zip</path>
+		<name>Fanboat</name>
+		<desc>The greatest Swamp-Skimmer-Simulator ever conceived, unless you count Half-Life 2. That one&amp;apos;s better.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>fanboat (Ritchie)</developer>
+		<publisher>Ritchie</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Farkle (World) (Erwin's Collection).zip</path>
+		<name>Farkle</name>
+		<desc>A version of the classic dice game Farkle - a game of tactics and luck.</desc>
+		<releasedate>20181006T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./FateHack (World).zip</path>
+		<name>FateHack</name>
+	</game>
+	<game>
+		<path>./Fatsche (World) (Erwin's Collection).zip</path>
+		<name>Fatsche</name>
+		<desc>defend the door!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Michael Gollnick (veritazz)</developer>
+		<publisher>Michael Gollnick (veritazz)</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Fidget Spinner (World) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Fidget Spinner</name>
+		<desc>A very simple fidget spinner simulator for Arduboy, as if there aren&amp;apos;t enough fidget spinners already. You can spin the spinner clockwise or counter-clockwise, as well as change the design of the spinner.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Tiago Bento (trigonated)</developer>
+	</game>
+	<game>
+		<path>./Fill the Cup (World).zip</path>
+		<name>Fill the Cup</name>
+		<desc>The objective of the game is simple: Fill the cupnnnnThere are 10 unique levels. Some challenging and some just pure fun all mixed in.nnnnAfter you complete level 10 the game will enter a new mode, the time trial mode where you have a set amount of time to complete the level and progress to the next level.nnnnBeyond level 20 the game will repeat over and over but giving you less and less time to complete the levels.</desc>
+		<releasedate>20200819T000000</releasedate>
+		<developer>Spartanfox</developer>
+		<publisher>Spartanfox</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Fire Panic (World) (Alt).zip</path>
+		<name>Fire</name>
+		<desc>A version of the classic Game and Watch game, Fire! Save the residents of the burning tower by catching them in your safety net and bouncing them into the awaiting ambulance. Once the ambulance is full, rush them to hospital for treatment. </desc>
+		<releasedate>20190325T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Press Play on Tape</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Flappy Ball (World) (Erwin's Collection).zip</path>
+		<name>Flappy Ball</name>
+		<desc>Try to overcome the force of gravity and navigate a levitating ball through small openings.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Chris Martinez</developer>
+		<publisher>Chris Martinez</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Flappy Birdie (World) (Erwin's Collection).zip</path>
+		<name>Flappy Birdie</name>
+		<desc>Press A to make the little birdie fly! Avoid hitting pipes or crashing into the ground. The game gets a little bit harder after reaching 10, 20 and 50 points.</desc>
+		<releasedate>20180226T000000</releasedate>
+		<developer>Games Express</developer>
+		<publisher>Games Express</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Floor Fall (World) (v0.1.0).zip</path>
+		<name>Floor Fall</name>
+		<releasedate>20210812T000000</releasedate>
+		<developer>Pharap</developer>
+		<publisher>Pharap</publisher>
+	</game>
+	<game>
+		<path>./Fluffle's Rainy Day (World).zip</path>
+		<name>Fluffle&amp;apos;s Rainy Day</name>
+		<desc>Can you help fluffles get through the rain? This pup doesent like getting their paws wet unfortunately they&amp;apos;ve gotten themselves stuck out in a storm. Try and avoid as many puddles as you can so that Fluffles doesent get wet!</desc>
+		<releasedate>20200826T000000</releasedate>
+		<developer>Dreamer2345</developer>
+		<publisher>Dreamer2345</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Galactea (World).zip</path>
+		<name>Galactea</name>
+	</game>
+	<game>
+		<path>./Game of Life (World) (Erwin's Collection).zip</path>
+		<name>Game of Life</name>
+		<desc>This is a 25x25 Game of Life program for Arduboy.
+KEYS
+A: Game start
+B: Put live cell
+Direction Keys: Move cell
+UP and DOWN: Reset</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>kmasato (Masato Kobayashi)</developer>
+		<publisher>kmasato (Masato Kobayashi)</publisher>
+	</game>
+	<game>
+		<path>./Games'N Goblins - The Game (World) (Erwin's Collection).zip</path>
+		<name>Games&amp;apos;n Goblins: The Game!</name>
+		<desc>This is a clone of a puzzle game named Assembloids. The goal is to assemble pieces of monster faces trying to mix them as little as possible. But you have to hurry, time passes fast!</desc>
+		<releasedate>20220625T000000</releasedate>
+		<developer>Claudio Belato</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Garboyle's Quest (World).zip</path>
+		<name>Garboyle&amp;apos;s Quest</name>
+	</game>
+	<game>
+		<path>./German Whist (World) (Erwin's Collection).zip</path>
+		<name>German Whist</name>
+		<desc>A version of the card game German Whist.</desc>
+		<releasedate>20190821T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Glove (World) (Erwin's Collection).zip</path>
+		<name>Glove</name>
+		<desc>Glove is an action-adventure game created in the style of the classic Gauntlet series. Navigate from room to room, blasting bad guys and collecting treasure along the way.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>fuopy</developer>
+		<publisher>fuopy</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Graph (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Graph</name>
+		<desc>A small graphing calculator for Arduboy! Very simple, though. More of a novelty than an actual calculator.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>TheV360</developer>
+	</game>
+	<game>
+		<path>./Graph 2 (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Graph 2</name>
+		<desc>Fully-functional graphing calculator</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>V360</developer>
+	</game>
+	<game>
+		<path>./Guy Who Never Complains, The (World) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):guy who never complains, The</name>
+		<desc>A funny ebook on Arduboy.
+The guy who never complains by Juice Lizard, 2016-2017. 32 chapters, 15 minutes of pure positive attitude.
+A: next page B: previous page</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>JuiceLizard</developer>
+		<genre>Various</genre>
+	</game>
+	<game>
+		<path>./Hangman! (World) (Erwin's Collection).zip</path>
+		<name>Hangman!</name>
+		<desc>Hangman!  Try to guess a word by suggesting letters that may be in the word.  You win if you can guess the word with less than 6 failed letter guesses, otherwise you&amp;apos;re dead.</desc>
+		<releasedate>20180821T000000</releasedate>
+		<developer>serisman</developer>
+		<publisher>serisman</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Harambe's Revenge (World) (Erwin's Collection).zip</path>
+		<name>Harambe&amp;apos;s Revenge</name>
+		<desc>In Harambe&amp;apos;s Revenge, you play as a phantasmal Harambe that has returned from the afterlife to convert oblivious tourists into mutant zombie gorilla minions which will then protect him. The zoo had to close down in quarantine, trapping many tourists inside. Harambe&amp;apos;s path is a peaceful one so he has no actual attack. His specialty is the HARAMBE DASH - the ability to run faster that a speeding bullet. Press a button and Harambe&amp;apos;s speed will temporarily increase. The RGB LED will shine YELLOW while Harambe is using his power. RED means his stamina is regenerating, and GREEN means he is ready to use another HARAMBE DASH.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>MorganLapis &amp;amp; SerendipityDoDa</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Hashi (World).zip</path>
+		<name>Hashi</name>
+		<desc>Hashiwokakero is a Japanese number puzzle which can be played on paper. Given a set of islands on a 2D grid, each island having a number between 1 and 8, the goal is to build bridges connecting all islands. 
+There are a number of restrictions on how these bridges can be build:
+- Bridges can only be drawn horizontally or vertically;
+- Bridges are not allowed to cross each other;
+- One can draw one or two bridges along each direction (single or double bridge);
+- The total number of bridges leaving an island need to match the number assigned to that island.</desc>
+		<releasedate>20220718T000000</releasedate>
+		<developer>snboot9000</developer>
+		<publisher>snboot9000</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Helii (World) (Erwin's Collection).zip</path>
+		<name>Helii</name>
+		<desc>A side-scrolling tunnel game</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>BHSPitMonkey</developer>
+		<publisher>BHSPitMonkey</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Hello, Commander (World) (Erwin's Collection).zip</path>
+		<name>Hello, Commander</name>
+		<desc>Turn-Based Strategy game for the Arduboy.</desc>
+		<releasedate>20171218T000000</releasedate>
+		<developer>Felipe Manga (FManga)</developer>
+		<publisher>FManga</publisher>
+		<genre>Role Playing Game</genre>
+	</game>
+	<game>
+		<path>./Holidate (World).zip</path>
+		<name>Holidate</name>
+		<desc>Holidate is a Christmas-themed visual novel where you go on a date with Frosty the Snowman.nnnnPress RIGHT on the dpad to advance the text.</desc>
+		<releasedate>20171212T000000</releasedate>
+		<developer>MorganLapis</developer>
+		<publisher>MorganLapis</publisher>
+	</game>
+	<game>
+		<path>./Hollow Seeker (World) (v0.32).zip</path>
+		<name>Hollow Seeker</name>
+		<desc>Go forward in right direction. Seek a hollow as refuge not to be crushed.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>OBONO</developer>
+		<publisher>OBONO</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Hopper (World) (v0.22).zip</path>
+		<name>Hopper</name>
+		<desc>There are square panels around you. You must jump on them and go up (foreground side). If you miss the panel and fall toward bottom, the game is over.</desc>
+		<releasedate>20171106T000000</releasedate>
+		<developer>OBONO</developer>
+		<publisher>OBONO</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Horde, The (World) (v0.3).zip</path>
+		<name>Horde, The</name>
+		<desc>A Top-down zombie survival game for Arduboy.</desc>
+		<releasedate>20201229T000000</releasedate>
+		<developer>justcallmekoko</developer>
+		<publisher>justcallmekoko</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./HP35boy (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):HP35boy</name>
+		<desc>HP35 calculator emulator</desc>
+		<releasedate>20190727T000000</releasedate>
+		<developer>eried</developer>
+	</game>
+	<game>
+		<path>./Humanity Revenge DC (World) (Erwin's Collection).zip</path>
+		<name>Humanity Revenge DC</name>
+		<desc>It&amp;apos;s a shoot &amp;apos;em up quite hard, with 3 ship to choose from (different speed and weapons), 5 enemies with different characteristics, three big bosses, bomb and power-up, highscore and so on.</desc>
+		<releasedate>20171106T000000</releasedate>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./HUNT! (World).zip</path>
+		<name>HUNT!</name>
+		<desc>HUNT! - is a simple 1-bit prototype shooter game for Arduboy.</desc>
+		<developer>ladroid</developer>
+		<publisher>itch.io</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./IDOUDO (World) (Erwin's Collection).zip</path>
+		<name>IDOUDO</name>
+		<desc>A Simon-like game by Rednuht. The game is opensource, in pure potato-chip assembly, available here: jumpstation.co.uk/dreamcast/idoudo.html (This game was adapted using an adapted version of Marcus Comstedt&amp;apos;s SoftVMS emulator for Arduboy by FManga)</desc>
+		<releasedate>20171205T000000</releasedate>
+		<developer>Felipe Manga (FManga)</developer>
+		<publisher>Rednuht</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Invaders (World) (Erwin's Collection).zip</path>
+		<name>Invaders</name>
+		<desc>Destroy all attacking invaders from space! Now with sound. (This game was adapted using the Gamebuino Library for Arduboy by akkera102)</desc>
+		<releasedate>20170915T000000</releasedate>
+		<developer>yoda</developer>
+		<publisher>yoda</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Is This Loss - The Game (World) (Erwin's Collection).zip</path>
+		<name>Is this Loss? - The Game</name>
+		<desc>A memey game made in 2018 to represent a certain comic as a game</desc>
+		<releasedate>20190113T000000</releasedate>
+		<developer>turtleletortue</developer>
+		<publisher>turtleletortue</publisher>
+		<genre>Various</genre>
+	</game>
+	<game>
+		<path>./Jet Pac (World) (Erwin's Collection).zip</path>
+		<name>Jet Pac</name>
+		<desc>Arduboy clone of the classic ZX Spectrum game &amp;apos;Jet Pac&amp;apos;.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Mike McRoberts</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Jezzball (World) (Erwin's Collection).zip</path>
+		<name>Jezzball</name>
+		<desc>Isolate the bouncing balls (This game was adapted using the Gamebuino Library for Arduboy by akkera102)</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>RackhamLeNoir</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Joustish (World) (Erwin's Collection).zip</path>
+		<name>Joustish</name>
+		<desc>Joustish is a game that is very similar to the arcade classic Joust, but with some minor differences.  Flap around on your bird like crazy as you attempt to unseat the enemy bird riders! Hit an enemy when you are higher than them and they will be separated from their bird as a harmless egg. Don’t leave eggs lying around, though, or a new enemy will eventually spring from it!</desc>
+		<releasedate>20180410T000000</releasedate>
+		<developer>wuuff</developer>
+		<publisher>wuuff</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./JumpBoy (World) (Erwin's Collection).zip</path>
+		<name>JumpBoy</name>
+		<desc>Please twenty taken the coin. Floorboards will continue to decrease one by one each time you jump.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Iwasaki Electronics</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Juno First (World) (v1.01).zip</path>
+		<name>Juno First</name>
+		<desc>A version of the classic Atari game Juno First.  Kill each wave of attacking aliens before you fuel or health runs out. Rescue the captured astronaut to get extra points! Monitor your fuel, health and score using the scoreboard on the right of the playing field.</desc>
+		<releasedate>20180502T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+	</game>
+	<game>
+		<path>./Karateka (World) (v0.9).zip</path>
+		<name>Karateka</name>
+		<desc>Karateka is a 1984 martial arts action game by Jordan Mechner, and was his first published game, created while attending Yale University. It was originally programmed for the Apple II, then widely ported to other platforms.</desc>
+		<releasedate>20180119T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<genre>Beat&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Kemono Patrol (World) (Erwin's Collection).zip</path>
+		<name>Kemono Patrol</name>
+		<desc>You guide a battle bus over ditches, shoot away debris and enemies while your Japanese speaking assistant gives you tips.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>metalidol (misaki)</developer>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./KeyKat - I.T. (World) (Erwin's Collection).zip</path>
+		<name>KeyKat - I.T.</name>
+		<desc>KeyKat-I.T. Is a game where you are an I.T. worker named KeyKat. She has to run around and turn computers off and back on again when they fail. It?s a fairly simple whack-a-mole type game which I wrote over a period of two weeks.</desc>
+		<releasedate>20171217T000000</releasedate>
+		<developer>pngwen</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Knight Move (World) (v0.11).zip</path>
+		<name>Knight Move</name>
+		<desc>This is an action-puzzle game. You control a knight piece of the chess which can move in an L shape on the 8×4 board.</desc>
+		<releasedate>20200507T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Kong (World) (v1.0.4).zip</path>
+		<name>Kong</name>
+		<desc>A remake of the classic Game and Watch game Donkey Kong</desc>
+		<releasedate>20191204T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<publisher>Press Play on Tape</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Kong II (World) (v1.0.0) (Erwin's Collection).zip</path>
+		<name>Kong II</name>
+		<desc>A remake of the classic Game and Watch game Donkey Kong II</desc>
+		<releasedate>20200225T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<publisher>Press Play on Tape</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Kooky Kookies (World) (v1.2).zip</path>
+		<name>Kooky Kookies</name>
+		<desc>Santa has delivered the presents and filled the stockings. Help Santa eat the cookies before the kids wake up and discover him in this match 2 puzzle game. Build bigger sets to get extra time and lots of points</desc>
+		<releasedate>20171210T000000</releasedate>
+		<developer>shdwwzrd</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./KPA Quest (World) (v1.0).zip</path>
+		<name>KPA Quest</name>
+		<desc>Navigate through 10 levels that range from easy to incredibly difficult in this fun retro puzzler. Push the letters &amp;apos;K&amp;apos;, &amp;apos;P&amp;apos;, and &amp;apos;A&amp;apos; to their destinations to advance to the next level, but avoid pushing them into corners or against the walls. If you are getting stuck, you can even push multiple blocks at the smame time!</desc>
+		<releasedate>20230405T000000</releasedate>
+		<developer>Jonathan Holmes</developer>
+		<publisher>Jonathan Holmes</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Kung Fu Escape (World) (Erwin's Collection).zip</path>
+		<name>Kung Fu Escape</name>
+		<desc>Just a small little game trying to channel the old Kung Fu Master arcade game</desc>
+		<releasedate>20191215T000000</releasedate>
+		<developer>Anthony Clarke</developer>
+		<publisher>Anthony Clarke</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Lagunita (World).zip</path>
+		<name>Lagunita</name>
+		<desc>A 1D wild west town builder game.</desc>
+		<releasedate>20190825T000000</releasedate>
+		<developer>Renato Grottesi</developer>
+		<genre>Build And Management / Simulation</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Lasers (World) (v0.12).zip</path>
+		<name>Lasers</name>
+		<desc>A simple Ikaruga-like game</desc>
+		<releasedate>20191222T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./LATE (World) (Erwin's Collection).zip</path>
+		<name>LATE</name>
+		<desc>Little Arduboy Timekiller Endeavour - a puzzle game for fun and killing time. Features 3 modes - a tetris clone, a 1010! clone and a Stick Hero clone.</desc>
+		<releasedate>20180807T000000</releasedate>
+		<developer>Vladimir Borisov</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Leanna the Lion (World) (v1.2).zip</path>
+		<name>Leanna the Lion</name>
+		<desc>I may be a lion, but I know what I like: I want fresh meat from my favorite restaurant. The zoo had to close</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>shdwwzrd</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Light Meter (World) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Light Meter</name>
+		<desc>This sketch turns an Arduboy miniature game system into a crude light meter by using the red LED of the RGB LED as a sensor</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>MLXXXp</developer>
+	</game>
+	<game>
+		<path>./Lion Tamer (World) (Erwin's Collection).zip</path>
+		<name>Lion Tamer</name>
+	</game>
+	<game>
+		<path>./Lite Out (World) (Erwin's Collection).zip</path>
+		<name>Lite Out</name>
+		<desc>Lite/Out is a game where you have to turn off all of the lights, but every time you change a light, the surrounding lights change. The game consists of a 5-by-5 grid where some of the blocks are lit up. You&amp;apos;ll complete the level when all of the blocks are not lit.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>K. M. Kroski</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Little Rook Chess (World) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Little Rook Chess</name>
+		<desc>Little Rook Chess is a chess program with a graphics front end. It was Originally developed as a demo application for my graphics library, U8glib13. Little Rook Chess is now part of U8g229, the latest version of my graphics lib.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>olikraus</developer>
+	</game>
+	<game>
+		<path>./Lode Runner (World) (v1.04) (Levels 1 to 40) (Erwin's Collection).zip</path>
+		<name>Lode Runner</name>
+		<desc>A version of the classic Apple ][ game Lode Runner. Your mission is to collect all of the gold pieces without being touched by a guard. Once all pieces are collected, make your way to the top of the screen and to the next level. To stop the guards, you can burn a hole in normal bricks to your left or right (with the A or B button) and they will fall in, revealing any gold they might have picked up along the way.</desc>
+		<releasedate>20180427T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<genre>Platform / Run &amp;amp; Jump / Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Lode Runner (World) (v1.04) (Levels 121 to 154) (Erwin's Collection).zip</path>
+		<name>Lode Runner</name>
+		<desc>A version of the classic Apple ][ game Lode Runner. Your mission is to collect all of the gold pieces without being touched by a guard. Once all pieces are collected, make your way to the top of the screen and to the next level. To stop the guards, you can burn a hole in normal bricks to your left or right (with the A or B button) and they will fall in, revealing any gold they might have picked up along the way.</desc>
+		<releasedate>20180427T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<genre>Platform / Run &amp;amp; Jump / Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Lode Runner (World) (v1.04) (Levels 41 to 80) (Erwin's Collection).zip</path>
+		<name>Lode Runner</name>
+		<desc>A version of the classic Apple ][ game Lode Runner. Your mission is to collect all of the gold pieces without being touched by a guard. Once all pieces are collected, make your way to the top of the screen and to the next level. To stop the guards, you can burn a hole in normal bricks to your left or right (with the A or B button) and they will fall in, revealing any gold they might have picked up along the way.</desc>
+		<releasedate>20180427T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<genre>Platform / Run &amp;amp; Jump / Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Lode Runner (World) (v1.04) (Levels 81 to 120) (Erwin's Collection).zip</path>
+		<name>Lode Runner</name>
+		<desc>A version of the classic Apple ][ game Lode Runner. Your mission is to collect all of the gold pieces without being touched by a guard. Once all pieces are collected, make your way to the top of the screen and to the next level. To stop the guards, you can burn a hole in normal bricks to your left or right (with the A or B button) and they will fall in, revealing any gold they might have picked up along the way.</desc>
+		<releasedate>20180427T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<genre>Platform / Run &amp;amp; Jump / Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./LongCat (World).zip</path>
+		<name>LongCat</name>
+	</game>
+	<game>
+		<path>./Love Tester (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Love Tester</name>
+		<desc>A homage to Gunpei Yokoi, and a ridiculous entry to the Arduboy not a game Jam</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>Pharap</developer>
+	</game>
+	<game>
+		<path>./LoveRush (World) (v1.1.2).zip</path>
+		<name>ZZZ(notgame):LoveRush</name>
+		<desc>A simple infinite shoot em up where you need to gather hearts to build-up your shields and shoot those angry faces rushing on you. You get an extra shield for every 15 hearts you gather. Speed goes up after a certain amount of points you make. What&amp;apos;s your high score?</desc>
+		<developer>Stephane Cote (Vampirics)</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./MallARD Hunt (World).zip</path>
+		<name>MallARD Hunt</name>
+	</game>
+	<game>
+		<path>./Manhole (World).zip</path>
+		<name>Manhole</name>
+	</game>
+	<game>
+		<path>./Manic Miner (World) (FX Only).zip</path>
+		<name>Manic Miner</name>
+	</game>
+	<game>
+		<path>./Match the Shape (World) (v1.1).zip</path>
+		<name>Match the Shape</name>
+	</game>
+	<game>
+		<path>./MayQ (World) (Erwin's Collection).zip</path>
+		<name>MayQ</name>
+		<desc>Small RPG</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>cobinee</developer>
+		<publisher>cobinee</publisher>
+		<genre>Role Playing Game</genre>
+	</game>
+	<game>
+		<path>./MazezaM (World) (Erwin's Collection).zip</path>
+		<name>MazezaM</name>
+		<desc>MazezaM is a puzzle game that was created by Malcolm Tyrrell for the ZX Spectrum in 2002. The game was released under the GNU Public License (GPL) and has since been ported to approximately 30 different platforms including the Commodore 64, Super Nintendo, and Android under the (incorrect) name Rote. The game is similar to Sokoban since the player is able to push (and not pull) boxes. One difference is that the boxes can only be pushed horizontally, and any push causes all of the boxes in that particular row to be moved. Another difference is that the player is only trying to exit the level as opposed to putting the boxes in the correct locations.</desc>
+		<releasedate>20170803T000000</releasedate>
+		<developer>Aster Greenblatt</developer>
+		<publisher>Aster Greenblatt</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Mazogs (World) (Erwin's Collection).zip</path>
+		<name>Mazogs</name>
+		<desc>A port of the ZX-81 maze adventure game.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Brian</developer>
+		<publisher>Brian</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Mega Missiles (World).zip</path>
+		<name>Mega Missiles</name>
+	</game>
+	<game>
+		<path>./Metalog (World) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Metalog</name>
+		<desc>A Logic simulator for the gamebuino (This game was adapted using the Gamebuino Library for Arduboy by akkera102)</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Baptiste Pouget (ogbaba)</developer>
+	</game>
+	<game>
+		<path>./MicroCheckers (World) (Erwin's Collection).zip</path>
+		<name>MicroCheckers</name>
+		<desc>It&amp;apos;s the standard game of checkers, also known as draughts.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Jezzamon</developer>
+		<publisher>Jezzamon</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./MicroCity (World) (Erwin's Collection).zip</path>
+		<name>MicroCity</name>
+		<desc>MicroCity is a city simulation game inspired by SimCity</desc>
+		<releasedate>20180219T000000</releasedate>
+		<developer>James Howard</developer>
+		<publisher>James Howard</publisher>
+		<genre>Build And Management / Simulation</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./MicroTank (World) (Erwin's Collection).zip</path>
+		<name>MicroTank</name>
+		<desc>You start with a small tank and your goal is to get as deep as possilbe into enemy territory</desc>
+		<releasedate>20190107T000000</releasedate>
+		<developer>hartmann1301</developer>
+		<publisher>hartmann1301</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./MicroTD (World) (v1.01) (Erwin's Collection).zip</path>
+		<name>MicroTD</name>
+		<desc>Tower Defense for Arduboy</desc>
+		<releasedate>20180811T000000</releasedate>
+		<developer>drummyfish</developer>
+		<publisher>drummyfish</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Midnight Wild (World).zip</path>
+		<name>Midnight Wild</name>
+		<desc>Something&amp;apos;s gone awry out West! Help Dusty Argile adventure out and defeat the baddies who are causing a commotion and stopping him from getting a good night&amp;apos;s rest. Put them to sleep with your handy lasso and rack up as many points as you can, but watch out for falling barrels, cacti, whirling tumbleweeds, snakes, and coyotes! Most of all, watch out for the mad bull and crazy Texan twister!</desc>
+		<releasedate>20180427T000000</releasedate>
+		<developer>Jonathan Holmes</developer>
+		<publisher>Jonathan Holmes</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Millipe (World) (Erwin's Collection).zip</path>
+		<name>Millipe</name>
+		<desc>A small Centipede Clone</desc>
+		<releasedate>20171231T000000</releasedate>
+		<developer>Dreamer2345</developer>
+		<publisher>Dreamer2345</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Minesweeper (World) (Erwin's Collection).zip</path>
+		<name>Minesweeper
+</name>
+		<desc>Simple Minesweeper game, available in multiple languages.
+</desc>
+		<releasedate>20180821T000000</releasedate>
+		<developer>Pharap
+</developer>
+		<publisher>Pharap</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Mini Rogue (World) (Erwin's Collection).zip</path>
+		<name>Mini Rogue</name>
+	</game>
+	<game>
+		<path>./Miss Snake (World) (Erwin's Collection).zip</path>
+		<name>Miss Snake</name>
+		<desc>Yes! Another Snake Clone</desc>
+		<releasedate>20200831T000000</releasedate>
+		<developer>Daniele Olmisani</developer>
+		<publisher>Daniele Olmisani</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Mitty the Kitty (World) (v0.2.0).zip</path>
+		<name>Mitty the Kitty</name>
+	</game>
+	<game>
+		<path>./Monpals (World).zip</path>
+		<name>Monpals</name>
+		<desc>Monpals is a rpg that is much like Pokemon and Monster Rancher.
+There are 15 total monsters in the game that have one of three types: Nature, Mystic, Synth.</desc>
+		<releasedate>20190912T000000</releasedate>
+		<developer>Revlis</developer>
+		<publisher>Revlis</publisher>
+		<genre>Role Playing Game</genre>
+	</game>
+	<game>
+		<path>./Morse Code Trainer (World) (v0.11) (Program).zip</path>
+		<name>ZZZ(notgame):Morse Code Trainer</name>
+	</game>
+	<game>
+		<path>./Mouse Escape (World) (v1.0).zip</path>
+		<name>Mouse Escape</name>
+	</game>
+	<game>
+		<path>./Mystic Balloon (World) (v1.7).zip</path>
+		<name>Mystic Balloon</name>
+	</game>
+	<game>
+		<path>./Nanoseq (World) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Nanoseq</name>
+		<desc>nano size sequencer for arduboy</desc>
+		<releasedate>20170502T000000</releasedate>
+		<developer>inajob</developer>
+		<genre>Various</genre>
+	</game>
+	<game>
+		<path>./Night Raid (World) (Erwin's Collection).zip</path>
+		<name>Night Raid</name>
+		<desc>a Missile Command inspired game for Arduboy</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Evan Barger</developer>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./Nightmare Park (World).zip</path>
+		<name>Nightmare Park</name>
+	</game>
+	<game>
+		<path>./Ninja Fuzzgrawth (World) (Erwin's Collection).zip</path>
+		<name>Ninja Fuzzgrawth</name>
+		<desc>The Fuzzgrawth is the best ninja, he must ninja jump, slash, and fight his way to the top of the fabled three towers... there he will find the &amp;apos;things&amp;apos;... collect all three things to be the one who has done that!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Hundstrasse</developer>
+		<publisher>Hundstrasse</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Nomis (World) (Erwin's Collection).zip</path>
+		<name>Nomis</name>
+		<desc>A simple memory game similar to Simon(tm).</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>ccaroon</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Not Just a Hat Rack (World) (Erwin's Collection).zip</path>
+		<name>Not Just a Hat Rack</name>
+		<desc>Not Just a Hat Rack is a fast paced platformer for the Arduboy inspired by titles such as Super Meat Boy and Super House of Dead Ninjas. The aim is to complete the 40 rapidfire levels in the shortest time... There is no pause button</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Hundstrasse</developer>
+		<publisher>Hundstrasse</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./NumberMind (World) (Erwin's Collection).zip</path>
+		<name>NumberMind</name>
+		<desc>Master Mind type game with numbers for the Arduboy</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Yoshi</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Octet Night (World).zip</path>
+		<name>Octet Night</name>
+		<desc>Octet Night is a small farming adventure game with simplified mechanics and small assets (very small assets)… made for fun only!!</desc>
+		<releasedate>20210630T000000</releasedate>
+	</game>
+	<game>
+		<path>./Octopus (World) (Demake).zip</path>
+		<name>Octopus</name>
+	</game>
+	<game>
+		<path>./Oh Mummy (World) (Erwin's Collection).zip</path>
+		<name>Oh Mummy</name>
+		<desc>A demake of the Amsoft &amp;amp;quot;classic&amp;amp;quot; of the same name.</desc>
+		<releasedate>20200930T000000</releasedate>
+		<developer>Matthew Vicaradge</developer>
+		<publisher>Matthew Vicaradge</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Oh, You're Gunna Die (World) (Erwin's Collection).zip</path>
+		<name>Oh, You&amp;apos;re Gunna Die</name>
+		<desc>This is a Bomberman-type game, but with a few changes. You&amp;apos;ll have 10 seconds to reach the door safely, but try not touching anything or you&amp;apos;ll die!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>pixelplatforms</developer>
+		<publisher>pixelplatforms</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Oil Panic (World) (Erwin's Collection).zip</path>
+		<name>Oil Panic</name>
+		<desc>Inspired by the Game and Watch version.</desc>
+		<releasedate>20210705T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<publisher>Press Play on Tape</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./OktaArduToken (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):OktaArduToken</name>
+		<desc>This project turns an ArduBoy credit card size game machine into a TOTP token for use with the Okta Verify OTP service.</desc>
+		<releasedate>20180915T000000</releasedate>
+		<developer>Micah Silverman</developer>
+	</game>
+	<game>
+		<path>./Omega Horizon (World) (v1.3).zip</path>
+		<name>Omega Horizon</name>
+		<desc>The planet of Turnax has extensive mineral deposits of high value to the Interplanetary Allied Confederation (IPAC). Recent unanticipated attacks by primative species have proven damaging to mining operations. Your mission is to eliminate the primitive hierarchy in minimal time.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>shdwwzrd</developer>
+		<publisher>shdwwzrd</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Orbs (World) (Erwin's Collection).zip</path>
+		<name>Orbs</name>
+		<desc>Osmos inspired-Eat smaller Orbs to get larger before the larger ones eat you. Orbs bounce off walls. Missles break apart Orbs.</desc>
+		<releasedate>20220123T000000</releasedate>
+		<developer>Jay Moskowitz</developer>
+		<publisher>Jay Moskowitz</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./PAC-Tastic (World) (Erwin's Collection).zip</path>
+		<name>pactastic</name>
+		<desc>Secure the point while avoiding the enemy</desc>
+		<releasedate>20180502T000000</releasedate>
+		<developer>dragula96</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Paqman (World) (Erwin's Collection).zip</path>
+		<name>Paqman</name>
+		<desc>Gobble all the dots in the maze and eat powerpills to catch the ghosts. Now with sound. (This game was adapted using the Gamebuino Library for Arduboy by akkera102)</desc>
+		<releasedate>20170915T000000</releasedate>
+		<developer>yoda</developer>
+		<publisher>yoda</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Pawn Path (World).zip</path>
+		<name>Pawn Path</name>
+	</game>
+	<game>
+		<path>./Petit of the Dead (World) (Erwin's Collection).zip</path>
+		<name>Petit of the dead</name>
+		<desc>3d shooter using raycasting. Kill 100 enemies to survive</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>cobinee</developer>
+		<publisher>cobinee</publisher>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./Petitseq (World) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Petitseq</name>
+		<desc>petitseq is petit size sequencer for Arduboy</desc>
+		<releasedate>20170711T000000</releasedate>
+		<developer>inajob</developer>
+		<genre>Various</genre>
+	</game>
+	<game>
+		<path>./PI 24k (World) (v0.03) (Program).zip</path>
+		<name>ZZZ(notgame):PI 24k</name>
+		<desc>You can see 24,576 digits of circular constant</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>OBONO</developer>
+	</game>
+	<game>
+		<path>./Pico Racers (World).zip</path>
+		<name>Pico Racers</name>
+	</game>
+	<game>
+		<path>./Picovaders (World) (Erwin's Collection).zip</path>
+		<name>Picovaders</name>
+		<desc>picovaders is a space invaders-like shooting game for Arduboy.</desc>
+		<releasedate>20170502T000000</releasedate>
+		<developer>boochow</developer>
+		<publisher>boochow</publisher>
+		<genre>Shooter / Space Invaders Like / Action / Shooter</genre>
+	</game>
+	<game>
+		<path>./Picross a (World).zip</path>
+		<name>PiCross</name>
+		<desc>Classic PiCross game with 300 puzzles ranging in size from 5x5 to 16x16.</desc>
+		<releasedate>20190917T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<publisher>Press Play on Tape</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pipes (World) (Erwin's Collection).zip</path>
+		<name>Pipes</name>
+		<desc>A version of the classic pipes game where you must lay pip between each pair of nodes without the pipes crossing each other. This version has puzzles ranging from 5 x 5 to 9 x 9.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pocket Fighter (World) (Erwin's Collection).zip</path>
+		<name>Pocket Fighter</name>
+		<desc>Pocket Fighter is an FTG, you can compete with your Arduboy. The CPU will repeat your actions at previous level.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Wang Renxin (paladin-t)</developer>
+		<publisher>Wang Renxin (paladin-t)</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Pocket Othello (World) (Erwin's Collection).zip</path>
+		<name>Pocket Othello</name>
+		<desc>Pocket Othello is an Othello game for the Arduboy in your pocket.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Wang Renxin (paladin-t)</developer>
+		<publisher>Wang Renxin (paladin-t)</publisher>
+		<genre>Othello / Puzzle / Asiatic board game</genre>
+	</game>
+	<game>
+		<path>./Pocket PDA (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Pocket PDA</name>
+		<desc>Pocket PDA is an OS for the Arduboy with some useful utilities, which turns your Arduboy into a PDA.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Wang Renxin (paladin-t)</developer>
+	</game>
+	<game>
+		<path>./Pocketchi (World).zip</path>
+		<name>Pocketchi</name>
+	</game>
+	<game>
+		<path>./Poitto (World) (Erwin's Collection).zip</path>
+		<name>Poitto</name>
+		<desc>The rules are simple: You try to go to the door. Avoid enemies, use switch blocks, spring blocks, and so on</desc>
+		<releasedate>20170928T000000</releasedate>
+		<developer>inajob</developer>
+		<publisher>inajob</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Pong (World) (Erwin's Collection).zip</path>
+		<name>Pong</name>
+		<desc>A Pong clone for the Arduboy</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Taylor Hansen (CrazyGuy108)</developer>
+		<publisher>Taylor Hansen (CrazyGuy108)</publisher>
+	</game>
+	<game>
+		<path>./Poop Panic! (World) (Erwin's Collection).zip</path>
+		<name>Poop Panic!</name>
+		<desc>You keep the zoo clean!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>inajob</developer>
+		<publisher>inajob</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Prince of Arabia (World) (v1.2) (FX Only).zip</path>
+		<name>Prince of Arabia</name>
+	</game>
+	<game>
+		<path>./Prize Frenzy (World).zip</path>
+		<name>Prize Frenzy</name>
+	</game>
+	<game>
+		<path>./Psi Colo (World) (v0.11).zip</path>
+		<name>Psicolo</name>
+		<desc>This is a puzzle game with dice on the 5x7 grid field. Creating a group of adjacent dice with identical pips - the size of which must be at least the number of pips - causes those dice to slowly sink into the field before disappearing. Chain reactions are possible by adding additional dice to a sinking set. Exceptionally, to get rid of &amp;apos;one pip&amp;apos; die, you have to move a &amp;apos;one pip&amp;apos; die next to some disappearing dice. Then all of the &amp;apos;one pip&amp;apos; dice will start to disappear.</desc>
+		<releasedate>20180804T000000</releasedate>
+		<developer>OBONO</developer>
+		<publisher>OBONO</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Pyoro (World) (v1.1) (Erwin's Collection).zip</path>
+		<name>Pyoro</name>
+		<desc>Port of Pyoro (known as Bird and Beans in the US)</desc>
+		<releasedate>20180804T000000</releasedate>
+		<developer>Karim</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Quadrastic (World) (Erwin's Collection).zip</path>
+		<name>Quadrastic</name>
+		<desc>Quadrastic a simple addicting game based off a favorite psp homebrew game called Squarez.</desc>
+		<releasedate>20170210T000000</releasedate>
+		<developer>dragula96</developer>
+		<publisher>dragula96</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Quarto! (World) (v0.10).zip</path>
+		<name>Quarto!</name>
+		<desc>Abstract strategy board game</desc>
+		<releasedate>20191222T000000</releasedate>
+		<developer>OBONO</developer>
+		<publisher>OBONO</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Quest for Truth, The (World) (v1.0.0).zip</path>
+		<name>Quest for Truth, The</name>
+		<desc>It is a platformer game with elements of RPG and puzzle-solving challenges.</desc>
+		<releasedate>20191226T000000</releasedate>
+		<developer>Timmy O&amp;apos; Toole</developer>
+		<publisher>Timmy O&amp;apos; Toole</publisher>
+		<genre>Role Playing Game / Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Radical Racing - Rivalry (World).zip</path>
+		<name>Radical Racing - Rivalry</name>
+	</game>
+	<game>
+		<path>./Randocity (World) (Erwin's Collection).zip</path>
+		<name>Randocity</name>
+		<desc>Arduboy large open-world procedurally generated city motorcycle game with 3 play modes</desc>
+		<releasedate>20191206T000000</releasedate>
+		<developer>pmwasson</developer>
+		<publisher>pmwasson</publisher>
+		<genre>Racing, Driving</genre>
+	</game>
+	<game>
+		<path>./Ravine Despoiler (World) (Erwin's Collection).zip</path>
+		<name>Ravine Despoiler</name>
+		<desc>A loose interpretation of Atari&amp;apos;s arcade classic Canyon Bomber</desc>
+		<releasedate>20210725T000000</releasedate>
+		<developer>Ben Combee (@unwiredben)</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Rayne the Rogue (World) (v2.9).zip</path>
+		<name>Rayne the Rogue</name>
+		<desc>As a child Rayne watched the rich from the streets of the village and burned with jealousy. After years and years of poverty an idea formed. Rayne has decided to sneak into the lairs of dragons and steel their treasures. Rayne need your help to navigate the dangerous caves and avoid the dragon&amp;apos;s breath to become the wealthiest person in the village, but take heed, the further Rayne gets the more treacherous it will be.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>shdwwzrd</developer>
+		<publisher>shdwwzrd</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Rayne the Rogue Deluxe (World).zip</path>
+		<name>Rayne the Rogue Deluxe</name>
+	</game>
+	<game>
+		<path>./Rayne the Rogue Part II (World) (v1.0).zip</path>
+		<name>Rayne the Rogue Part II</name>
+	</game>
+	<game>
+		<path>./Reverse Mermaid Hockey (World).zip</path>
+		<name>Reverse Mermaid Hockey</name>
+	</game>
+	<game>
+		<path>./Reversi (World) (v0.11).zip</path>
+		<name>Reversi</name>
+		<desc>A simple board game</desc>
+		<releasedate>20191222T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Rhythum (World) (v1.0.2).zip</path>
+		<name>Rhythum</name>
+	</game>
+	<game>
+		<path>./Rick and Morty Game (World) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Rick and Morty Game</name>
+		<desc>The most epic unofficial Rick and Morty game</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Celine Binder (celinebins)</developer>
+		<genre>Role Playing Game</genre>
+	</game>
+	<game>
+		<path>./Ring Puzzle (World) (Erwin's Collection).zip</path>
+		<name>Ring Puzzle</name>
+		<desc>Puzzle game using toroidal topology.</desc>
+		<releasedate>20171205T000000</releasedate>
+		<developer>Skuratovich Sergey</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Road Trip (World) (Erwin's Collection).zip</path>
+		<name>Road Trip</name>
+		<desc>Inspired by Enduro.</desc>
+		<releasedate>20210705T000000</releasedate>
+		<developer>Press Play on Tape</developer>
+		<publisher>Press Play on Tape</publisher>
+		<genre>Racing, Driving</genre>
+	</game>
+	<game>
+		<path>./RoboDodge (World) (Erwin's Collection).zip</path>
+		<name>RoboDodge</name>
+		<desc>Here is RoboDodge! The game where you control your very own small robot as you dodge the barrage of incoming rockets!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Gaveno (Gavin Atkin)</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Rogue (World) (v1.21) (Erwin's Collection).zip</path>
+		<name>Rogue</name>
+		<desc>Ascii character based Rogue-like game. Get the amulet of Yender on the 26th floor underground to survive on the ground.</desc>
+		<releasedate>20190126T000000</releasedate>
+		<developer>BlueMax</developer>
+		<publisher>BlueMax</publisher>
+		<genre>Role Playing Game</genre>
+	</game>
+	<game>
+		<path>./Roo Run (World) (Erwin's Collection).zip</path>
+		<name>Roo Run</name>
+		<desc>The zoo had to close and now all the animals are trying to escape! Help the kangaroo run away from the animal control who&amp;apos;s trying to catch him. Push A and B back and forth as fast as you can to run faster. This game was created for the first Arduboy Game Jam. ! Your high score will be recorded and saved.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>crait</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Rooftop Rescue (World) (Erwin's Collection).zip</path>
+		<name>Rooftop Rescue</name>
+		<desc>Rescue the civilians who are trapped on the roof of imploding buildings.</desc>
+		<releasedate>20191204T000000</releasedate>
+		<developer>Bert van&amp;apos;t Veer</developer>
+		<publisher>Bert van&amp;apos;t Veer</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Roshambo (World) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Roshambo</name>
+		<desc>The first executable. Arduboy or PC alike.</desc>
+		<releasedate>20180715T000000</releasedate>
+		<developer>CDR_Xavier</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./RYSK (World) (v0.10).zip</path>
+		<name>Rysk</name>
+	</game>
+	<game>
+		<path>./SameGame (World) (v0.10).zip</path>
+		<name>SameGame</name>
+		<desc>This game is played on a 10*20 rectangular field, initially filled with 5 kinds of blocks placed at random. By selecting a group of adjoining blocks of the same kind, a player may remove them from the field</desc>
+		<releasedate>20191220T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./SanSan (World) (Erwin's Collection).zip</path>
+		<name>SanSan</name>
+		<desc>This is Son Son, Rygar inspired action game, but add some original ideas.</desc>
+		<releasedate>20171219T000000</releasedate>
+		<developer>Chamekan (chame)</developer>
+		<publisher>chame</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Santa's Factory (World).zip</path>
+		<name>Santa&amp;apos;s Factory</name>
+	</game>
+	<game>
+		<path>./Santa's Happy Little Packer (World) (Erwin's Collection).zip</path>
+		<name>Santa&amp;apos;s Happy Little Packer</name>
+		<desc>Santa needs help, he has a lot of gifts in weird layout and you need to fit them in his sleigh filling all the spaces.</desc>
+		<releasedate>20171220T000000</releasedate>
+		<developer>eried</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Self Destruct Message (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Self destruct message</name>
+		<desc>This program will erase itself after viewing the secret message for 5 seconds.</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>Mr. Blinky</developer>
+	</game>
+	<game>
+		<path>./Sensitive (World) (Erwin's Collection).zip</path>
+		<name>Sensitive</name>
+		<desc>Arduboy remake (demake?) of the C64 game Sensitive by Oliver Kirwa.</desc>
+		<releasedate>20170502T000000</releasedate>
+		<developer>spinal</developer>
+		<publisher>spinal</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./SetSystemEEPROM (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):SetSystemEEPROM</name>
+		<desc>Manage an Arduboy&amp;apos;s system EEPROM area: unit name, unit ID, boot logo options. Also can reset the entire system or user EEPROM areas.</desc>
+		<releasedate>20190517T000000</releasedate>
+		<developer>Scott Allen (MLXXXp)</developer>
+	</game>
+	<game>
+		<path>./SFCave (World) (Erwin's Collection).zip</path>
+		<name>SFCave</name>
+		<desc>A port of Stephanie Mak&amp;apos;s SFCave: This is a game I used to enjoy back in the Palm Pilot days. It&amp;apos;s a really simple game, uses only a single pushbutton to control the action. You&amp;apos;re &amp;apos;flying&amp;apos; through a cave and you can only control your altitude - press the button to go up, release the button to go down. The object is not to crash into the ceiling or floor.</desc>
+		<releasedate>20170511T000000</releasedate>
+		<developer>Slade1972</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./SFZ (World) (Erwin's Collection).zip</path>
+		<name>SFZ</name>
+		<desc>Tiny third person perspective shooter</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>cobinee</developer>
+		<publisher>cobinee</publisher>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./Shadow Runner (World).zip</path>
+		<name>Shadow Runner</name>
+		<desc>A shadow lost his kid, wandering too far away from the light. Now it must find his colored equal, to become one again.</desc>
+		<releasedate>20210906T000000</releasedate>
+		<developer>Team ARG</developer>
+		<publisher>Team ARG</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Shadows and Eternity (World) (v1.25) (FX Only).zip</path>
+		<name>Shadows and Eternity</name>
+	</game>
+	<game>
+		<path>./Shattered Lands - Towers of Perdition (World) (v1.4).zip</path>
+		<name>Shattered Lands - Towers of Perdition</name>
+		<desc>A multi-part RPG saga</desc>
+		<releasedate>20191214T000000</releasedate>
+		<developer>Justin Davis</developer>
+		<publisher>Justin Davis</publisher>
+		<genre>Role Playing Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./SIEGE (World) (v1.1).zip</path>
+		<name>Siege</name>
+		<desc>The king needs your help to keep the Dark Lord&amp;apos;s army from destroying the kingdom. The Wizards will arrive after the 5th day and the rest of our army will be back in 20 days. The king is counting on you to hold the wall. Hold strong, noble archer, HOLD STRONG!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>shdwwzrd</developer>
+		<publisher>shdwwzrd</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Single Ennead (World).zip</path>
+		<name>Single Ennead</name>
+	</game>
+	<game>
+		<path>./Sirene (World).zip</path>
+		<name>Sirene</name>
+		<desc>There&amp;apos;s trouble under the sea but Nina will fight her way to the heart of it. An aquatic shoot-em-up adventure!</desc>
+		<releasedate>20161002T000000</releasedate>
+		<publisher>Team ARG</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Sk8 Ard Die (World) (Erwin's Collection).zip</path>
+		<name>Sk8 Ard Die</name>
+	</game>
+	<game>
+		<path>./Sketch-A-Sketch (World) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Sketch-A-Sketch</name>
+		<desc>Sketch-A-Sketch is a simple drawing program ala Etch-A-Sketch.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>ccaroon</developer>
+	</game>
+	<game>
+		<path>./SNAKE (World) (CDRXavier).zip</path>
+		<name>Snake</name>
+		<desc>A Snake game by Stu. Any other information on it seems to have bitrotted away completely. (This game was adapted using an adapted version of Marcus Comstedt&amp;apos;s SoftVMS emulator for Arduboy by FManga)</desc>
+		<releasedate>20171205T000000</releasedate>
+		<developer>Felipe Manga (FManga)</developer>
+		<publisher>Felipe Manga (FManga)</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Snake (World) (Stu) (Erwin's Collection).zip</path>
+		<name>Snake</name>
+		<desc>A Snake game by Stu. Any other information on it seems to have bitrotted away completely. (This game was adapted using an adapted version of Marcus Comstedt&amp;apos;s SoftVMS emulator for Arduboy by FManga)</desc>
+		<releasedate>20171205T000000</releasedate>
+		<developer>Felipe Manga (FManga)</developer>
+		<publisher>Felipe Manga (FManga)</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./SnELk (World) (Erwin's Collection).zip</path>
+		<name>snELk</name>
+		<desc>SnELk is clone of Snake from Nokia 3210 written in C++ on Arduboy</desc>
+		<releasedate>20170502T000000</releasedate>
+		<developer>WojciechKo (Wojciech Korzeniowski)</developer>
+		<publisher>WojciechKo (Wojciech Korzeniowski)</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Social Distance Game, The (World) (v1.1.0) (Erwin's Collection).zip</path>
+		<name>Social Distance Game, The</name>
+		<desc>Keep out of people&amp;apos;s way as long as you can!</desc>
+		<releasedate>20200412T000000</releasedate>
+		<developer>msanatan</developer>
+		<publisher>msanatan</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Solitaire (World) (Erwin's Collection).zip</path>
+		<name>Solitaire</name>
+		<desc>Klondike solitaire (This game was adapted using the Gamebuino Library for Arduboy by akkera102)</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Andy O&amp;apos;Neill (aoneill)</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Space Battle - Trench Run (World) (v1.1) (Erwin's Collection).zip</path>
+		<name>Space Battle - Trench Run</name>
+		<desc>Trench Run is an Arcade game where you play as a rebel pilot on the Doom Sphere assault. You have to fight against Imperial fighters to reach the Exhaustion Port and deliver the shot that will ultimately destroy the battle station.</desc>
+		<releasedate>20190806T000000</releasedate>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Space Cab (World) (v1.0) (Erwin's Collection).zip</path>
+		<name>Space Cab</name>
+		<desc>An arcade game inspired a lot by Space Taxi that was released on the Commodore 64. </desc>
+		<releasedate>20180721T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+	</game>
+	<game>
+		<path>./Space Fighter (World) (Erwin's Collection).zip</path>
+		<name>Space Fighter</name>
+		<desc>A game similar to Stellar Impact but not as finished and nice as Stellar Impact.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Maicon Hieronymus (PolygonAndPixel)</developer>
+		<publisher>Maicon Hieronymus (PolygonAndPixel)</publisher>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./Space Flappy (World).zip</path>
+		<name>Space Flappy</name>
+	</game>
+	<game>
+		<path>./Space Invaders (World) (Erwin's Collection).zip</path>
+		<name>Space Invaders</name>
+		<desc>Another game by Rednuht. Assembly source, lore, VMS files, etc: http://jumpstation.co.uk/si/si.html</desc>
+		<releasedate>20171207T000000</releasedate>
+		<developer>Rednuht</developer>
+		<genre>Shooter / Space Invaders Like / Action / Shooter</genre>
+	</game>
+	<game>
+		<path>./Space Knife (World) (Erwin's Collection).zip</path>
+		<name>Space Knife</name>
+		<desc>Work In Progress of a Gradius-Like Shooter for the Arduboy gaming device.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>streetalchemist</developer>
+		<publisher>streetalchemist</publisher>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./Space Quarth (World) (Erwin's Collection).zip</path>
+		<name>Space Quarth</name>
+		<desc>Space Quarth is a combination of a puzzle and a recreational game. Your task is to create a rectangle from different figures by adding cubes.</desc>
+		<releasedate>20171227T000000</releasedate>
+		<developer>Schuemi</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Square Nose (World) (Erwin's Collection).zip</path>
+		<name>Square Nose</name>
+		<desc>A Sonic demake</desc>
+		<releasedate>20180812T000000</releasedate>
+		<developer>JuiceLizard</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Squario (World) (Erwin's Collection).zip</path>
+		<name>Squario</name>
+		<desc>Here is is the jumping square man adventure you&amp;apos;ve all been looking for!</desc>
+		<releasedate>20170502T000000</releasedate>
+		<developer>arduboychris</developer>
+		<publisher>arduboychris</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Stairs Sweep (World) (v0.10).zip</path>
+		<name>Stairs Sweep</name>
+		<desc>Falling block puzzle game, something like Pac-Attack</desc>
+		<releasedate>20191222T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Star Honor (World) (Erwin's Collection).zip</path>
+		<name>Star Honor</name>
+		<desc>Star Honor is a Roguelike space adventure where you are field promoted into the Captain&amp;apos;s chair of the USS Arduino. Your home world has become the victim of the a biological weapon deployed by enemies. You posses the only hope for your world, a cure for the phage. With a skeleton crew, a limping vessel and time running out, you must travel world to world, seeing supplies, upgrades and doing battle to make it home and save your planet.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Wenceslao Villanueva Jr</developer>
+		<publisher>Wenceslao Villanueva Jr</publisher>
+		<genre>Role Playing Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Starduino Turbo (World) (Erwin's Collection).zip</path>
+		<name>Starduino Turbo</name>
+		<desc>Defend your home planet in this endless rail shooter featuring true 3D graphics. Look out for the ever-increasing dangers as your score gets higher and higher. (50% higher FPS version)</desc>
+		<releasedate>20201124T000000</releasedate>
+		<developer>Stephane Hockenhull</developer>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./Stellar Impact (World) (Erwin's Collection).zip</path>
+		<name>Stellar Impact</name>
+		<desc>It&amp;apos;s a simple shmup, but it has lots of stuff I think is pretty neat, like procgen starfields, a bomb that freezes time, a nice title screen, eeprom saving and more.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Kit Allen</developer>
+		<publisher>Kit Allen</publisher>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./Street Racer (World).zip</path>
+		<name>Street Racer</name>
+	</game>
+	<game>
+		<path>./Sudoku-NBP (World) (Erwin's Collection).zip</path>
+		<name>Sudoku-NBP</name>
+		<desc>Play Sudoku on your Arduboy. Includes 45 puzzles (easy, medium, hard) and allows custom puzzles to be entered manually or via serial input. Four players or puzzles can be save and restored from non-volatile memory (EEPROM).</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>neilsunw</developer>
+		<publisher>neilsunw</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Super Crate Buino (World) (Erwin's Collection).zip</path>
+		<name>Super Crate Buino</name>
+		<desc>A platform-action-shooting game from the Gamebuino</desc>
+		<releasedate>20200209T000000</releasedate>
+		<developer>Aurelien Rodot</developer>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Tackle Box (World) (v1.2.0) (Erwin's Collection).zip</path>
+		<name>Tackle Box</name>
+		<desc>A fishing adventure</desc>
+		<releasedate>20191204T000000</releasedate>
+		<developer>city41</developer>
+		<publisher>city41</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Tamaguino-AB (World) (Erwin's Collection).zip</path>
+		<name>Dyno Virtual Pet</name>
+		<desc>A port of Alojz Jakob’s Tamaguino for the Arduboy Games System</desc>
+		<releasedate>20180113T000000</releasedate>
+		<developer>Alojz Jakob (Port by KeyboardCamper)</developer>
+		<genre>Various</genre>
+	</game>
+	<game>
+		<path>./Techno Monkey (World) (v1.0).zip</path>
+		<name>Techno Monkey</name>
+		<desc>A meteor crashes in a zoo during the night.
+An alien virus spreads to the residents in the zoo and causes them to mutate into
+robot hybrids called Technoids.
+Do to the outbreak, the zoo has been under quarantine.
+It is a fight for survival inside.
+Can you beat the opposing Technoids and survive?</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>RetrobitCoder</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Term Twirl (World).zip</path>
+		<name>Term Twirl</name>
+	</game>
+	<game>
+		<path>./Tetris (World) (Erwin's Collection).zip</path>
+		<name>Tetris</name>
+		<desc>By Marcus Comstedt. After he wrote the assembler and reverse-engineered the hardware, he released this as a tutorial on making games for the VMU (This game was adapted using an adapted version of Marcus Comstedt&amp;apos;s SoftVMS emulator for Arduboy by FManga)</desc>
+		<releasedate>20171205T000000</releasedate>
+		<developer>Felipe Manga (FManga)</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./TicTacCurly (World) (Erwin's Collection).zip</path>
+		<name>TicTacCurly</name>
+		<desc>tic tac toe game for arduboy 1-2 player</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>curly</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Tiny Asteroids (World) (Erwin's Collection).zip</path>
+		<name>Tiny Asteroids</name>
+		<desc>Asteroids(1979) clone.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>akkera102</developer>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./Tiny Depth (World) (Erwin's Collection).zip</path>
+		<name>Tiny Depth</name>
+		<desc>tiny depth is SuperDepth(1991) stage1 clone.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>akkera102</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Tiny Digital Invader (World) (Erwin's Collection).zip</path>
+		<name>Tiny Digital Invader</name>
+		<desc>Tiny Digital Invader is Casio MG-880 Calculator(1980) game clone. This game use only 8 * 7-segment display.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>akkera102</developer>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./Tiny Lander (World) (v1.0) (Erwin's Collection).zip</path>
+		<name>Tiny-Lander</name>
+	</game>
+	<game>
+		<path>./Tiny NS-Tower (World) (Erwin's Collection).zip</path>
+		<name>Tiny NS-Tower</name>
+		<desc>player climb tower. goal is 30 floor.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>akkera102</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Tiny Sokoban (World) (Erwin's Collection).zip</path>
+		<name>Tiny Sokoban</name>
+		<desc>Tiny Sokoban is Sokoban(1982) clone. It use Yoshio Murase Levels. These levels are very small (no more than 8x8). But difficult and interesting.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>akkera102</developer>
+		<publisher>akkera102</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Tiny-Bert (World) (Erwin's Collection).zip</path>
+		<name>Tiny-Bert</name>
+		<desc>Tiny_Bert (like Q-Bert)</desc>
+		<releasedate>20190101T000000</releasedate>
+		<developer>Electro L.I.B</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Tiny-Bike (World) (Erwin's Collection).zip</path>
+		<name>Tiny-Bike</name>
+		<developer>Electro L.I.B</developer>
+		<publisher>Electro L.I.B</publisher>
+	</game>
+	<game>
+		<path>./Tiny-DDug (World) (Erwin's Collection).zip</path>
+		<name>Tiny-DDug</name>
+		<desc>Tiny-DDug (like Dig Dug on atari 2600)</desc>
+		<releasedate>20200307T000000</releasedate>
+		<developer>Electro L.I.B</developer>
+		<publisher>Electro L.I.B</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Tiny-Missile (World) (Erwin's Collection).zip</path>
+		<name>Tiny-Missile</name>
+		<desc>Tiny-Missile (like Missile Command on atari 2600)</desc>
+		<releasedate>20200411T000000</releasedate>
+		<developer>Electro L.I.B</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Tiny-Morpion (World) (Erwin's Collection).zip</path>
+		<name>Tiny-Morpion</name>
+		<desc>Tiny-Morpion (tic-tac-toe)</desc>
+		<releasedate>20200521T000000</releasedate>
+		<developer>Electro L.I.B</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Tiny-Pipe (World) (Erwin's Collection).zip</path>
+		<name>Tiny-Pipe</name>
+		<desc>Tiny-Pipe (like Pipeline atari 2600)</desc>
+		<releasedate>20210510T000000</releasedate>
+		<developer>Electro L.I.B</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Tiny-Plaque (World) (Erwin's Collection).zip</path>
+		<name>Tiny-Plaque</name>
+		<desc>Tiny-Plaque (like Plaque attack atari 2600)</desc>
+		<releasedate>20200204T000000</releasedate>
+		<developer>Electro L.I.B</developer>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./Tiny-Trick (World) (Erwin's Collection).zip</path>
+		<name>Tiny-Trick</name>
+		<desc>Tiny-Trick (like Hat Trick c64)</desc>
+		<releasedate>20190730T000000</releasedate>
+		<developer>Electro L.I.B</developer>
+		<genre>Sports</genre>
+	</game>
+	<game>
+		<path>./Tiny-Tris (World) (Erwin's Collection).zip</path>
+		<name>Tiny-Tris</name>
+		<desc>Tiny-Tris (like tetris classic)</desc>
+		<releasedate>20200101T000000</releasedate>
+		<developer>Electro L.I.B</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./TNTANK (World) (v2.0).zip</path>
+		<name>TNTANK</name>
+	</game>
+	<game>
+		<path>./To (World) (Erwin's Collection).zip</path>
+		<name>Door, The</name>
+		<desc>You are the developer of the door with the teleport function. But just before completion, someone is trying to destroy the door. There seems to be no choice but to distort the space with the power of the door and to prevent destruction.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>waday</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Tower of Pain (World) (v1.2.2).zip</path>
+		<name>Tower of Pain</name>
+		<desc>Tower Of Pain is a simple roguelike game for the Arduboy, inspired by the classics like Hack (1982), but extremely simplified to fit in Arduboy miniature game system.</desc>
+		<releasedate>20210531T000000</releasedate>
+		<developer>Fran J. Alvarez</developer>
+		<publisher>Fran J. Alvarez</publisher>
+		<genre>Action / Adventure / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Toyoshiki Tiny Basic (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Toyoshiki Tiny Basic</name>
+		<desc>Toyoshiki Tiny Basic is a Tiny BASIC interpreter that receives input from a serial device connected via USB. Note that a serial monitor program, such as Tera Term, is required to use this application.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>akkera102</developer>
+	</game>
+	<game>
+		<path>./Train Dodge (World) (Erwin's Collection).zip</path>
+		<name>Train Dodge</name>
+		<desc>Who&amp;apos;s brave enough to play chicken with a train? Stand on the track as multiple trains come at you full-speed... The closer they get to you before jumping off the tracks, the more points you&amp;apos;ll rack up. (You&amp;apos;ll also lose points for jumping off of the track too early.) Dodge as many as you can, but beware! If you don&amp;apos;t jump off in time, you&amp;apos;ll be hit!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>crait</developer>
+		<publisher>crait</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Tres (World) (Erwin's Collection).zip</path>
+		<name>Tres</name>
+		<desc>Clone/Port/Rip-off of the game Threes! for mobile phones</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Casey Gold (cajogold)</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Tris (World) (Erwin's Collection).zip</path>
+		<name>Tris</name>
+		<desc>Like Tetris, but not copyrighted</desc>
+		<releasedate>20170516T000000</releasedate>
+		<developer>Yuki</developer>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Trolly Fish (World) (v1.1).zip</path>
+		<name>Trolly Fish</name>
+		<desc>Trolly Fish is a game where you control a little fish and your goal is to collect as many starfish as possible while avoiding the various oncoming enemies. There are various temporary power-ups that you can collect to aid you including: the turnfish, which turns all enemies on screen into starfish; the shootfish, which allows you to shoot at enemies using bubbles; the lifefish, which gives you an extra life; and the magnetfish, which attracts all nearby starfish towards you. There are three types of enemies in the game, a fish, a jellyfish, and a eel. If you are touched by one of these enemies and you don&amp;apos;t have an extra life then you get a game over. You control your fish using the up and down buttons on the directional pad, and the right face button is also used for certain power-ups.</desc>
+		<developer>Gaveno</developer>
+	</game>
+	<game>
+		<path>./Tronduboy (World).zip</path>
+		<name>Tronduboy</name>
+	</game>
+	<game>
+		<path>./Turtle Bridge (World) (v1.3).zip</path>
+		<name>Turtle Bridge</name>
+		<desc>A version of the classic Game and Watch game, Turtle Bridge!</desc>
+		<releasedate>20190525T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./TV Tuner (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):TV Tuner</name>
+		<desc>Software defined NTSC TV tuner</desc>
+		<releasedate>20191116T000000</releasedate>
+		<developer>Paul Wasson</developer>
+	</game>
+	<game>
+		<path>./Twotris (World) (Erwin's Collection).zip</path>
+		<name>Twotris</name>
+		<desc>A version of the classic Tetris, but for two players. Two buttons each for the controls: move, or turn</desc>
+		<releasedate>20200415T000000</releasedate>
+		<developer>Cedric Martin</developer>
+		<genre>Puzzle / Fall / Action / Puzzle</genre>
+	</game>
+	<game>
+		<path>./Ufo-Race (World) (Erwin's Collection).zip</path>
+		<name>Ufo-Race</name>
+		<desc>A fast paced racing game where you have to finish a lap as fast as possible while avoiding obstacles. (This game was adapted using the Gamebuino Library for Arduboy by akkera102)</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>rodot</developer>
+		<genre>Racing, Driving</genre>
+	</game>
+	<game>
+		<path>./Umeroose (World) (Erwin's Collection).zip</path>
+		<name>Umeroose</name>
+		<desc>Super simple game. Fill the holes and do not fall</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>cobinee</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Under the Tower (World) (Erwin's Collection).zip</path>
+		<name>Under the Tower</name>
+		<desc>In a dying city, cut off from the world due to plague, the Tower stands above its center. While the rich and powerful gather in the tower, safe from the devastation below, those below are not so lucky. Among the trash on mud flats by the river, scavengers seek to find anything valuable. They are known as Mudlarks. This is the tale of one of the many unfortunate souls that lives Under the Tower.</desc>
+		<releasedate>20180426T000000</releasedate>
+		<developer>wuuff</developer>
+		<genre>Role Playing Game</genre>
+	</game>
+	<game>
+		<path>./Unicorn Dash (World) (Erwin's Collection).zip</path>
+		<name>Unicorn Dash</name>
+		<desc>A simple unicorn themed endless runner</desc>
+		<releasedate>20180226T000000</releasedate>
+		<developer>Kirill Korolkov</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Virtual Gamepad (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Virtual Gamepad</name>
+		<desc>Simple USB HID Gamepad. Emulates a normal gamepad with 4 buttons and directional pad.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>eried</developer>
+	</game>
+	<game>
+		<path>./Virus LQP-79 (World) (2021-06-21) (No QR Code).zip</path>
+		<name>Virus LQP-79</name>
+		<desc>Amy lived her happy life in a pretty normal town … until that fateful accident at the nearby research facility. Officials denied the incident at first, until the entire facility was abandoned. Neighbours started acting weird. Amy didn&amp;apos;t feel safe anymore. While trying to leave town, she found herself running from a hoard of zombies. What Amy didn&amp;apos;t expect, was to find other survivors. Help her escape and rescue the ones not infected by the LQP-79 virus. Hurry!</desc>
+		<releasedate>20160608T000000</releasedate>
+		<developer>Team ARG</developer>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Waternet (World) (Erwin's Collection).zip</path>
+		<name>Waternet</name>
+		<desc>A puzzle game based on the Net and Netslide games from Simon Tatham&amp;apos;s puzzle collection.</desc>
+		<releasedate>20220612T000000</releasedate>
+		<developer>Willems Davy aka Joyrider3774</developer>
+		<publisher>Willems Davy aka Joyrider3774</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./WHG (World) (Erwin's Collection).zip</path>
+		<name>WHG</name>
+		<desc>This is a Gamebuino port of the browsergame Worlds Hardest Game. Featuring 22 levels this game will surely seem to be next to impossible! I am not responsible for any damage to your Gamebuino that you do due to the frustration when trying to beat this game. (This game was adapted using the Gamebuino Library for Arduboy by akkera102)</desc>
+		<releasedate>20170915T000000</releasedate>
+		<developer>sorunome</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Wire Screensaver (World) (Program) (Erwin's Collection).zip</path>
+		<name>ZZZ(notgame):Wire Screensaver</name>
+		<desc>Simple demo showing a Morie type pattern thing.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>blockbird</developer>
+	</game>
+	<game>
+		<path>./Yatzy (World) (v1.3).zip</path>
+		<name>Yatzy</name>
+		<desc>The classic dice game is now available for the ARDUBOY! Play Solo or play with up to two friends with pass and play.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>shdwwzrd</developer>
+		<publisher>shdwwzrd</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./You Won't Survive (World) (Erwin's Collection).zip</path>
+		<name>YouWontSurvive</name>
+		<desc>Avoid incoming enemies on two different modes and test your reflexes. Move your character by pressing UP and DOWN. Sounds easy right? But remember ...surviving is hard in this one. Get at least 30 points! Good luck and happy gaming!</desc>
+		<releasedate>20170502T000000</releasedate>
+		<developer>Andre Hellwig (AstroAndre)</developer>
+		<publisher>Andre Hellwig (AstroAndre)</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./YUM YUM (World).zip</path>
+		<name>YUM YUM</name>
+	</game>
+	<game>
+		<path>./Zoo (World) (Erwin's Collection).zip</path>
+		<name>Zoo</name>
+		<desc>ZooKeeper Clone</desc>
+		<releasedate>20170520T000000</releasedate>
+		<developer>Yuki</developer>
+		<publisher>Yuki</publisher>
+		<genre>Puzzle</genre>
+	</game>
+	<game>
+		<path>./Zoo at Midnight (World) (Erwin's Collection).zip</path>
+		<name>Zoo at Midnight</name>
+		<desc>The zoo had to close, but the keepers had forgotten to feed the animals, now it&amp;apos;s up to Scrawf to find them food and feed them without being caught in the zoo warden&amp;apos;s flashlights! Guide Scrawf through, what can only be described as, the world&amp;apos;s most warden heavy zoo and hedge-maze. Slip past the wardens and avoid their flashlights to find the three different types of food to feed the Lion, Zebra, and Elephant. Finally, once all the animals are fed and sleepy, escape from the zoo!</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>Hundstrasse</developer>
+		<publisher>Hundstrasse</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./ZooEscape (World) (Erwin's Collection).zip</path>
+		<name>ZooEscape</name>
+		<desc>Entry for the Arduboy Jam May 2017. Instructions: Escape from animals as long as you can. Jump over Crocodile. Run when Rhino charges. Jump the small animals on the ground.</desc>
+		<releasedate>20171031T000000</releasedate>
+		<developer>FerJerez</developer>
+		<genre>Action</genre>
+	</game>
+</gameList>

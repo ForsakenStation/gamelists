@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./bel.zip</path>
+		<name>Behind... Enemy Lines</name>
+		<desc>Behind Enemy Lines is a first-person view shoot&amp;apos;em up.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Real3D</developer>
+		<publisher>SEGA</publisher>
+		<genre>Shooter / Lightgun Shooter / Shooter / FPV</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./daytona.zip</path>
+		<name>Daytona USA</name>
+		<desc>Daytona USA is an excellent checkpoint-style racing game.</desc>
+		<releasedate>19930101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Racing, Driving / Racing TPV</genre>
+		<players>1</players>
+		<rating>0.85</rating>
+	</game>
+	<game>
+		<path>./desert.zip</path>
+		<name>Desert Tank</name>
+		<desc>Desert Tank is a 3-D tank simulator.</desc>
+		<releasedate>19940101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Shoot&amp;apos;em Up / Shooter / Shooter / Vehicle, TPV</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./doa.zip</path>
+		<name>Dead or Alive</name>
+		<desc>Dead or Alive is a fighting game and the first entry in the long-running Dead or Alive series. The gameplay of Dead or Alive was unique at the time of its debut because it featured different choices in gameplay than other 3D fighting games (at least at the time).</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Tecmo</developer>
+		<publisher>Tecmo</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./dynabb97.zip</path>
+		<name>Dynamite Baseball 97</name>
+		<desc>Dynamite Baseball &amp;apos;97 is a 3-D baseball game, sequel to the original &amp;amp;quot;Dynamite Baseball&amp;amp;quot;, which was released in 1996. 
+The music is very identical to the songs from the Sega Model 3 game, &amp;amp;quot;Harley-Davidson &amp;amp; L.A. Riders&amp;amp;quot;, and an earlier Sega Model 2 game, &amp;amp;quot;Sega Ski Super-G&amp;amp;quot;.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Sports / Baseball</genre>
+		<players>1-2</players>
+		<rating>0.85</rating>
+	</game>
+	<game>
+		<path>./dynamcop.zip</path>
+		<name>Dynamite Cop</name>
+		<desc>Dynamite Cop is a 3D beat &amp;apos;em up for up to two players in which players play as either Bruno Delinger, Jean Ivy, or Eddie Brown and fight through levels on board a cruise ship and on a deserted island to save the President&amp;apos;s daughter from a band of modern-day pirates led by Wolf &amp;amp;quot;White Fang&amp;amp;quot; Hongo, the main antagonist from the first game. The classic Sega arcade game Tranquilizer Gun (1980) is included as a bonus game on the Dreamcast version. Clearing all missions will enable you to play Tranquilizer Gun an unlimited number of times.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>AM1</developer>
+		<publisher>SEGA</publisher>
+		<genre>Beat&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./fvipers.zip</path>
+		<name>Fighting Vipers</name>
+		<desc>City of Armstone, year unknown. The mayor has decided to organise a fighting tournament, with the grand finale to be held on top of the city tower. The Vipers, young urban warriors, decide to fight each other, each with their own goal in mind. The eight Vipers come from different backgrounds, such as hard rocker Raxel, the orphan who longs to meet his father Bahn, former gang leader Tokyo, catwalk queen Grace, the giant with an unknown past Sanman, construction worker and former marine apprentice Jane, aspiring fashion designer Candy and skateboarder Picky, not to mention Mahler, who has a score to settle with the mayor.
+Fighting Vipers featured a wall surrounding the battle area and equipping each fighter with two-piece armour that can only be broken by powerful blows. Once the armour is destroyed, the unlucky fighter is more vulnerable to the opponent&amp;apos;s blows, and damage can also be collected after hitting the wall or the ground after a throw.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Fighting / Versus / Fighting / Fighting / 3D</genre>
+		<players>2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./gunblade.zip</path>
+		<name>Gunblade Ny</name>
+		<desc>Gunblade NY is an eye-popping, chase-oriented, futuristic-style military gun shooting game that pits you as a sniper of sorts against a horde of crazy Android Terrorists who are causing nothing but trouble in a futuristic large city in the United States of America.
+Gunblade NY was pretty popular at the arcades mainly because you can shoot down the enemy missiles and as you destroy the crazy androids, you are &amp;apos;locked&amp;apos; through the android so that you can destroy them one at a time.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Shooter / Lightgun Shooter</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./hotd.zip</path>
+		<name>House Of The Dead, the</name>
+		<desc>Make your way through a haunted mansion filled with crazed zombies, chainsaw-wielding &amp;apos;undeads&amp;apos; and other nasty creatures! Your mission is to investigate the status of the mysteriously missing personnel at a genetic engineering center, and the first team of operatives sent to rescue them. You must destroy the Undead&amp;apos;s evil creator, Dr. Curien, while saving the scientists and your girl. During the game, you discover that good doctor is the one resurrecting the Undead, and you must stop him and his evil undead minions.
+The game is divided into 4 chapters; Armored Giant, Man-Bat, Giant Spider, and &amp;apos;Magician&amp;apos;. The game allows you to aim and destroy specific body parts. (i.e. you can blow off the arms of a chainsaw-wielding undead enemy), although blowing off their heads is the fastest way of killing them. Awesome and one of the best selling modern video games!</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Shooter / Lightgun Shooter</genre>
+		<players>1-2</players>
+		<rating>0.85</rating>
+	</game>
+	<game>
+		<path>./indy500.zip</path>
+		<name>Indy 500</name>
+		<desc>Ladies and Gentlemen, Start Your Engines!!</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Racing, Driving / Racing, Driving</genre>
+		<players>1-2</players>
+		<rating>0.85</rating>
+	</game>
+	<game>
+		<path>./lastbrnx.zip</path>
+		<name>Last Bronx</name>
+		<desc>Nine gang leaders battle it out for control over Tokyo city in this AM3 developed arcade fighting game. It was the first motion captured fighting game released back in May 1996 to Arcades in Japan.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Fighting / Versus / Fighting</genre>
+		<players>2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./manxtt.zip</path>
+		<name>Manx TT Super Bike</name>
+		<desc>This game is a motorcycle race with the standard schema &amp;amp;quot;gone last, finish first&amp;amp;quot;. It was based on the real-life Isle of Man Trophy race. Only 2 tracks are available, a short and a long version of the course.
+The arcade cabinet provided a life-size bike on which to sit, which was really fun. However, it aged more badly than other similar games.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Motorcycle race FPV / Motorcycle race TPV / Racing, Driving</genre>
+		<players>1</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./manxttc.zip</path>
+		<name>Manx TT Super Bike</name>
+		<desc>This game is a motorcycle race with the standard schema &amp;amp;quot;gone last, finish first&amp;amp;quot;. It was based on the real-life Isle of Man Trophy race. Only 2 tracks are available, a short and a long version of the course.
+The arcade cabinet provided a life-size bike on which to sit, which was really fun. However, it aged more badly than other similar games.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Motorcycle race FPV / Motorcycle race TPV / Racing, Driving</genre>
+		<players>1</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./motoraid.zip</path>
+		<name>Motor Raid</name>
+		<desc>Motor Raid (c) 1997 Sega.  - TECHNICAL -  Sega Model 2A hardware.  Main CPU : i960KB, 68000 Sound Chips : SCSP  Players : 2 Buttons : 4  This was a rom swap upgrade for &amp;amp;quot;Manx TT Superbike&amp;amp;quot;.  - TRIVIA -  Released in October 1997.  Marvelous Entertainment r</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Motorcycle race TPV / Racing, Driving / Motorcycle race FPV</genre>
+		<players>1</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./overrev.zip</path>
+		<name>Over Rev</name>
+		<desc>Over REV is a 1997 racing game developed by Jaleco for Sega&amp;apos;s Model 2 arcade board. It features four nicely rendered tracks across the Greater Tokyo Area. Although it has some serious issues with driving and collision physics, if you stick with the game long enough to overcome its intricacies, it can be pretty rewarding. Like Jaleco&amp;apos;s other Model 2 racer, Super GT 24h, you&amp;apos;ll want to use an automatic transmission.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Jaleco</developer>
+		<publisher>Jaleco</publisher>
+		<genre>Racing, Driving / Racing TPV</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./pltkids.zip</path>
+		<name>Pilot Kids</name>
+		<desc>A cutesy horizontal shooter where you play a kid in an airplane shooting at awesome bosses like an attack dog.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Psikyo</developer>
+		<publisher>Psikyo</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+		<rating>0.85</rating>
+	</game>
+	<game>
+		<path>./rchase2.zip</path>
+		<name>Rail Chase 2</name>
+		<desc>A shooting game in which you and a second player board a runaway mine cart and blast away at any oncoming enemies.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Shooter / Lightgun Shooter</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./schamp.zip</path>
+		<name>Sonic Championship</name>
+		<desc>Sonic Championship is a 3D fighting game, featuring characters from the Sonic the Hedgehog franchise. The background story is that Doctor Eggman built the Death Egg II, a new version of his facility that appeared in previous games. Stopping him requires Chaos Emeralds, and various individuals including heroes like Sonic the Hedgehog and Miles &amp;amp;quot;Tails&amp;amp;quot; Prower participate in a fighting tournament to gather them. In total there are eight playable characters (nine in later console releases) and two bosses (Metal Sonic and Doctor Eggman).
+Gameplay is mostly typical for a versus fighter, it is a one-on-one fight on a best two out of three basis. Players use jumps, punches, kicks and special weapons. Bean the Dynamite for example, a duck-like character who makes his debut in the Sonic universe, uses bombs. Blocking is done by making use of a limited supply of barriers. The whole action is illustrated in a comical fashion though, like one would expect from a Sonic game.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.85</rating>
+	</game>
+	<game>
+		<path>./segawski.zip</path>
+		<name>Sega Water Ski</name>
+		<desc>The objective of this game is similar to the last game, &amp;amp;quot;Top Skater&amp;amp;quot;. Except you&amp;apos;re water-skiing, instead of skateboaring.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Sports / Skiing</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./sgt24h.zip</path>
+		<name>Super GT 24h</name>
+		<desc>1996 arcade racing game. Work your way to the top spot within 5 laps</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Jaleco</developer>
+		<publisher>Jaleco</publisher>
+		<genre>Racing, Driving / Racing TPV</genre>
+		<players>1</players>
+		<rating>0.85</rating>
+	</game>
+	<game>
+		<path>./skisuprg.zip</path>
+		<name>Sega Ski Super G</name>
+		<desc>In Sega Ski Super G, the objective is to race against other opponents under a time limit. The game has two modes: World Series and Time Attack.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Sports / Skiing</genre>
+		<players>1</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./skytargt.zip</path>
+		<name>Sky Target</name>
+		<desc>Sky Target is a 1995 arcade game by Sega. A rail shooter featuring a number of planes including the default F-14D Super Tomcat, it is best remembered for its semi-official connection to Sega&amp;apos;s earlier hit After Burner. Although never billed as a sequel, its overt similarities to the 1987 classic were nonetheless referenced in official promotional materials and recognized by the media.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Shooter / Shooter / Plane, TPV</genre>
+		<players>1</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./srallyc.zip</path>
+		<name>Sega Rally Championship</name>
+		<desc>Sega Rally Championship gameplay is both accessible and technical. The game provides 4 tracks of increasing difficulty, and 3 rally cars. The tracks are very detailed, and provide numerous challenges, as well as various track surfaces, side animations, and environments.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1</players>
+		<rating>0.85</rating>
+	</game>
+	<game>
+		<path>./stcc.zip</path>
+		<name>Sega Touring Car Championship</name>
+		<desc>Sega Touring Car Championship is a Sega Model 2C CRX arcade racing game developed by Sega AM5 in 1996. It is similar to Sega Rally Championship in design, but uses touring cars instead of rally cars. Unlike Sega Rally Championship, Sega Touring Car Championship has never seen a sequel, and it considered a far less successful game for a variety of reasons, most notably the steep difficulty curve and often awkward car handing.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Racing, Driving / Racing TPV</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./topskatr.zip</path>
+		<name>Top Skater</name>
+		<desc>The first high tech skateboard simulator hits the streets with full body racing action! Perform difficult moves like the pros, without breaking your appendages. Players can use their entire body to maneuver through ultra-challenging skateboarding courses... this is not a video game its a spectator sport! Choose from six unique characters with individual style and personality. Includes all the hard-core skateboard moves: kick flips, 180-degree turns, 360 flips, indy nose bones, Oilies and more!</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Sports / Skateboard</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./vcop.zip</path>
+		<name>Virtua Cop</name>
+		<desc>Players assume the role of police officers in a first-person perspective and use a light gun to shoot criminals and advance through the game, with penalties for shooting civilians. The players could also shoot powerups that grants him a weapon or a life. The weapon is lost if the player is hit, but not if he shoots a civilian. Virtua Cop was notable for its use of polygonal graphics, which were subsequently used in both House of the Dead and Time Crisis, instead of the two dimensional sprites that were popular for previous games in the same genre. It is also notable for being one of the first games to allow the player to shoot through glass. Its name derived from this graphical style, which was previously used in Virtua Fighter, Virtua Striker and Virtua Racing.</desc>
+		<releasedate>19940101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./vcop2.zip</path>
+		<name>Virtua Cop 2</name>
+		<desc>The game features three levels through which the player&amp;apos;s movement is automated on a predetermined path. It is the player&amp;apos;s job to shoot the criminals that appear before time runs out and they shoot back. Along the way there will be various objects in the background that can be broken if shot, some of which will reveal power ups afterwards. At the end of each level there is a boss battle, as well as one extra final boss battle after all three levels have been finished.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Shooter / Lightgun Shooter</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./vf2.zip</path>
+		<name>Virtua Fighter 2</name>
+		<desc>Virtua Fighter 2 is a fighting game developed by Sega. It is the sequel to Virtua Fighter and the second game in the Virtua Fighter series. It was created by the Sega&amp;apos;s Yu Suzuki-headed AM2 and was released in the arcade in 1994. VF2 was known for breakthrough graphics at the time. It used Sega&amp;apos;s Model 2 arcade hardware to run the game at 60 frames per second at a high resolution with no slowdown.
+The arena size could be adjusted up to a very small platform or all the way to 82 meters, which in the genre is considered very large; this is the only game in the seriesâ€”other than Virtua Fighter Remixâ€”that could have such size adjustments. The physical energy meter could also be adjusted to infinity as well, giving you the advantage when beating opponents in the game or practicing moves against the computer player. Incidentally, players discovered that adjusting the arena to a smaller size and giving the characters infinite health could lead to mock sumo matches, wherein victory is achieved by knocking the other player out of the ring.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Fighting / 3D / Fighting</genre>
+		<players>1-2</players>
+		<rating>0.9</rating>
+	</game>
+	<game>
+		<path>./von.zip</path>
+		<name>Cyber Troopers Virtual-on</name>
+		<desc>Virtual-On is set up similar to a Versus fighting game. Two Virtuaroids (Mecha) face each other on a stage. The player(s) use a variety of firearms, explosives, melee weapons, and other techniques to destroy the enemy for a set number of rounds, usually a single battle, or best two out of three rounds, like fighting games.
+The game is made to be played with a two-joystick setup, known as the twin-sticks. Each stick is equipped with a trigger and a button on top of the stick.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Fighting / Fighting / Versus / Shooter</genre>
+		<players>2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./vstriker.zip</path>
+		<name>Virtua Striker</name>
+		<desc>Virtua Striker is the first three-dimensional computer graphic soccer gameby Sega, bringing extreme competition to the arcades.
+State of the art texture mapping provides sophisticated reproduction of the World Cup atmosphere, with incredibly immersive game action and realistic backgrounds. It uses the same architecture as Virtua Fighter 2.</desc>
+		<releasedate>19940101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./waverunr.zip</path>
+		<name>Wave Runner</name>
+		<desc>WaveRunner is a jet-ski racing game. This game features three courses, and up to four cabinets can be linked for multiplayer racing.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Racing, Driving / Racing, Driving / Boat</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./zerogun.zip</path>
+		<name>Zero Gunner</name>
+		<desc>In the future date of 2016, worldwide martial law is initiated when a widespread terrorist organization overthrew and took control of the world&amp;apos;s military authorities. A group of ace helicopter pilots are secretly amassed in a special forces squadron called ZERO to travel around the world and destroy the occupied terrorist forces.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Psikyo</developer>
+		<publisher>Psikyo</publisher>
+		<genre>Shoot&amp;apos;em Up / Shooter / Shooter / Plane</genre>
+		<players>1-2</players>
+		<rating>0.9</rating>
+	</game>
+</gameList>

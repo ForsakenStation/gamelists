@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./2048 (World) (Harty123).zip</path>
+		<name>2048</name>
+		<desc>2048 is played on a simple gray 4×4 grid, with numbered tiles that slide smoothly when a player moves them using the four arrow keys. Every turn, a new tile will randomly appear in an empty spot on the board with a value of either 2 or 4. Tiles slide as far as possible in the chosen direction until they are stopped by either another tile or the edge of the grid. If two tiles of the same number collide while moving, they will merge into a tile with the total value of the two tiles that collided. The resulting tile cannot merge with another tile again in the same move. (source Wikipedia).</desc>
+		<releasedate>20140816T000000</releasedate>
+		<developer>Hartmut Wendt</developer>
+		<publisher>Uzebox</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Alter Ego (World) (D3thAdd3r).zip</path>
+		<name>Alter Ego</name>
+		<desc>Alter Ego is a unique platform puzzle game. Players will use their alter ego to swap position, collect pixels, and solve levels. The gameplay explains itself starting from very easy to some difficult parts later on. At the time of original release, all 25 levels from the original Alter Ego are included. The following episode includes all the levels from Alter Ego 2 with all the new gameplay elements supported.</desc>
+		<releasedate>20141120T000000</releasedate>
+		<developer>D3thAdd3r</developer>
+		<publisher>D3thAdd3r</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Atomix (World) (Martin Sustek).zip</path>
+		<name>Atomix</name>
+		<desc>Logical puzzle, goal is to build molecule of atoms.
+50 levels (by Andreas Wuest)
+Status of each level (if is done) is saved in EEPROM.
+Counting moves, distance and time in level</desc>
+		<releasedate>20110914T000000</releasedate>
+		<developer>Martin Šustek</developer>
+		<publisher>Uzebox</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./B.C. Dash (World) (Paul McPhee).zip</path>
+		<name>B.C. Dash</name>
+		<desc>B.C. Dash is a platformer game that pits you against the environment as you race against the clock for the fastest time. On your hazardous journey you will negotiate all manner of awkward terrain and encounter a host of strange artifacts that may aid or ail. You must combine your swift feline reactions with the cunning of a ...snail? Yes, a snail, in order to achieve the fastest dash since Thor and Grog!
+Bob B.C. Dash was originally named B.C. Bob and was to star Bob. But Bob lost his stone wheel... maybe he&amp;apos;ll find it again at a later date.
+B.C. Dash was made with the help of the Platz toolset.</desc>
+		<releasedate>20091025T000000</releasedate>
+		<developer>Paul McPhee</developer>
+		<publisher>Paul McPhee</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Bomber (World) (v1.05) (Kerby).zip</path>
+		<name>Bomber</name>
+		<desc>A little game in which you control a bomb defuser. Bombs are activated in sequence, you need to have time to run to all bombs before the timer has counted down to zero (the timer counts your steps). The main feature of the game - a man leaves behind traces of which can not be stepped on. Therefore, you must calculate the correct path to the active bomb and not trap yourself!</desc>
+		<releasedate>20150608T000000</releasedate>
+		<developer>Kerby</developer>
+		<publisher>Kerby</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Bugz (World) (Artcfox).zip</path>
+		<name>Bugz</name>
+		<desc>Bugz is an all-original 2D platformer, written specifically for the Uzebox. It has 21 levels, and the object is to collect all the cookies in each level without dying. If you can finish the level before the time bonus reaches zero, you&amp;apos;ll get a higher score. Killing the bugs will also increase your score. Includes single player, and multiplayer modes.</desc>
+		<releasedate>20151003T000000</releasedate>
+		<developer>Artcfox</developer>
+		<publisher>Artcfox</publisher>
+		<genre>Platform</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Chickens In Choppers (World) (CunningFellow).zip</path>
+		<name>Chickens In Choppers</name>
+		<desc>The whole game references a folkish song called &amp;amp;quot;Cows with guns&amp;amp;quot; by an artist called Dana Lyons. In the song the said cows (with guns) were evading capture so they would not be sent to Macdonalds to be turned into burgers. The final verse of the song goes
+The order was given to turn cows to whoppers Enforced by the might of ten thousand coppers But on the horizon surrounding the shoppers Came the deafening roar of chickens in choppers</desc>
+		<releasedate>20161218T000000</releasedate>
+		<developer>CunningFellow</developer>
+		<publisher>CunningFellow</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Circuit Puzzle (World) (Artcfox).zip</path>
+		<name>Circuit Puzzle</name>
+		<desc>Circuit Puzzle is a Uzebox implementation of an electricity-based puzzle game.
+For each circuit, arrange the tokens to form a continuous pathway from VCC to GND that lights up the designated LEDs. All tokens must be used, and there can be no loose ends, except on the SWITCH and GND tokens. There is a built-in rule checker to help. The normal rules of electrical current and LEDs apply. Avoid creating short circuits.</desc>
+		<releasedate>20200801T000000</releasedate>
+		<developer>Artcfox</developer>
+		<publisher>Artcfox</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Das Boot (World) (KILO).zip</path>
+		<name>Boot, Das</name>
+		<desc>Das Boot is a submarine simulation which takes place in a fictional war. The eponymous german film &amp;apos;Das Boot&amp;apos; lent the game soundtrack, title and name. In the simulation, you command a submarine in the pacific with which you must sink enemy destroyers and submarines. One of the first simulations on the Uzebox, this game uses all the memory, and input functions on gamepad.</desc>
+		<releasedate>20130122T000000</releasedate>
+		<developer>KILO</developer>
+		<publisher>KILO</publisher>
+		<genre>Simulation / Vehicle / Simulation</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Donkey Kong (World) (Paul McPhee).zip</path>
+		<name>Donkey Kong</name>
+		<desc>Donkey Kong is a re-make of the 1981 classic arcade game. Every attempt was made to keep the Uzebox version faithful to the original.</desc>
+		<releasedate>20100323T000000</releasedate>
+		<developer>Paul McPhee</developer>
+		<publisher>Paul McPhee</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Flight of a Dragon (World) (Final) (Jubatian).zip</path>
+		<name>Flight Of A Dragon</name>
+		<desc>Flight of a Dragon is a runner-platformer game featuring a flightless dragon as protagonist who must escape from his prison in an empire which wanted to break and train him to use him as a war machine in their conquests.
+As such he is a powerful fire-breather who can easily storm through opposition, however the empire has a large and well equipped military all around who can grind him down if he wasn&amp;apos;t careful. It is also important to be fast, to flee before forces could be mustered to thwart his attempt.
+He doesn&amp;apos;t want bloodshed, to be remembered as a monster, so he should be cautious to not cause more losses than necessary, and he may also help people (prisoners) on his way, supporting a probable uprising against the power.</desc>
+		<releasedate>20171125T000000</releasedate>
+		<developer>Sandor Zsuga (Jubatian)</developer>
+		<publisher>Jubatian</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Frog Feast (World) (D3thAdd3r).zip</path>
+		<name>Frog Feast</name>
+		<desc>Frog Feast is a simple game where you control frogs intent on eating flies. The frog with the highest score at the end of the round wins, and perhaps even passes on his legacy to the high score table!</desc>
+		<releasedate>20150215T000000</releasedate>
+		<developer>D3thAdd3r</developer>
+		<publisher>D3thAdd3r</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Frogger (World) (v1.0) (Paul McPhee).zip</path>
+		<name>Frogger</name>
+		<desc>The objective of the game is to guide a frog to each of the empty &amp;amp;quot;frog homes&amp;amp;quot; at the top of the screen. Losing them all ends the game. Frogger is a relatively close re-make of the C64 version of the classic arcade game. Beat your best score or play vs your friends.</desc>
+		<releasedate>20100714T000000</releasedate>
+		<developer>Paul McPhee</developer>
+		<publisher>Paul McPhee</publisher>
+		<genre>Platform</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Gorillas (World) (Harty123).zip</path>
+		<name>Gorillas</name>
+		<desc>Gorillas is a re-make of the famous QBASIC game Gorillas developed by IBM and published by Microsoft 1991 with MS-DOS 5. 
+1 player mode vs CPU
+2 player mode
+original grafic and game play
+original sound tracks
+enhanced PCM sound effects
+wind speed simulation</desc>
+		<releasedate>20110804T000000</releasedate>
+		<developer>Harty123</developer>
+		<publisher>Harty123</publisher>
+		<genre>Strategy</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Hattrick (World) (KILO).zip</path>
+		<name>Hattrick</name>
+	</game>
+	<game>
+		<path>./Holey Moley (World) (Ellipsis).zip</path>
+		<name>Holey Moley</name>
+		<desc>You are a mole with a jetpack! Dig as deep as you can and grab all the cash you can then use your jetpack to go back to the surface to recharge and power up before your power runs out!</desc>
+		<releasedate>20141108T000000</releasedate>
+		<developer>Ellipsis</developer>
+		<publisher>Ellipsis</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Iros (World) (v3.0) (Lawrence Brooks).zip</path>
+		<name>Iros</name>
+		<desc>Iros is a platform and shooting game inspired by Solar-Warrior from Technos. It&amp;apos;s played on and around 5 diverse planets featuring alternating stages of action platforming and space shooting.
+The 5 knights of Iros have stolen your power ups and fled to their home worlds. Destroy them and take back your swag!</desc>
+		<releasedate>20180329T000000</releasedate>
+		<developer>Lawrence Brooks</developer>
+		<publisher>Lawrence Brooks</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shoot&amp;apos;em Up / Shooter / Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Joyrider (World) (jhhoward).zip</path>
+		<name>Joyrider</name>
+		<desc>Joyrider is an action / driving game for the Uzebox, in the style of the original Grand Theft Auto and Driver games, created by James Howard for the Uzebox Coding Competition 2014.</desc>
+		<releasedate>20140906T000000</releasedate>
+		<developer>jhhoward</developer>
+		<publisher>jhhoward</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Laser Puzzle (World) (Artcfox).zip</path>
+		<name>Laser Puzzle I</name>
+		<desc>Laser Puzzle is a Uzebox implementation of a laser-based puzzle game. It has 40 levels, and the object is to place pieces on the board in such a way that the laser beam is deflected into one or two targets from the proper direction. Pieces that aren&amp;apos;t fixed in place (indicated by a lock icon) may be dragged and dropped onto any blank square, or rotated to face any direction. In order to properly solve each puzzle, the laser beam must pass through all of the pieces that aren&amp;apos;t blockers.</desc>
+		<releasedate>20170126T000000</releasedate>
+		<developer>Artcfox</developer>
+		<publisher>Artcfox</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Megatris (Arcade Edition) (World) (v1.03) (clymax) (Hack) (Subset - Bonus).zip</path>
+		<name>Megatris</name>
+		<desc>Megatris is a Tetris clone. It was the featured Uzebox game when the console came out in August 2008. The gameplay mechanics closely resemble those of Tetris DS for the Nintendo DS.</desc>
+		<releasedate>20080824T000000</releasedate>
+		<developer>Alec Bourque</developer>
+		<publisher>Alec Bourque</publisher>
+		<genre>Puzzle / Fall / Puzzle</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Megatris (Arcade Edition) (World) (v1.03) (clymax) (Hack).zip</path>
+		<name>Megatris</name>
+		<desc>Megatris is a Tetris clone. It was the featured Uzebox game when the console came out in August 2008. The gameplay mechanics closely resemble those of Tetris DS for the Nintendo DS.</desc>
+		<releasedate>20080824T000000</releasedate>
+		<developer>Alec Bourque</developer>
+		<publisher>Alec Bourque</publisher>
+		<genre>Puzzle / Fall / Puzzle</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Melli's Retro Land (World) (Grobian99).zip</path>
+		<name>Melli&amp;apos;s Retro Land</name>
+		<desc>Melli&amp;apos;s Retro Land is a platformer featuring 8 levels.</desc>
+		<releasedate>20141108T000000</releasedate>
+		<developer>Grobian99</developer>
+		<publisher>Grobian99</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pengo (World) (Pitfall Jones).zip</path>
+		<name>Pengo</name>
+		<desc>Pengo is an arcade game port originally developed by Coreland and published by Sega in 1982. The player controls Pengo, a red penguin that resides in the Antarctic. The game takes place in an overhead maze made of ice blocks, where Pengo fights the patrolling, blob-like Sno-Bees. The objective of the game is for Pengo to survive a series of rounds by bringing together the three diamonds dispersed in the maze or eliminating all opposing Sno-Bees.</desc>
+		<releasedate>20110601T000000</releasedate>
+		<developer>Pitfall Jones</developer>
+		<publisher>Pitfall Jones</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Reels of Fortune (World) (KILO).zip</path>
+		<name>Reels Of Fortune</name>
+		<desc>Reels of fortune is a slot machine game which is known from the most casinos. Win as much money as you can with your 100 credits and finally climb the high score ladder.</desc>
+		<releasedate>20190101T000000</releasedate>
+		<developer>KILO</developer>
+		<publisher>KILO</publisher>
+		<genre>Casino / Slot machine / Casino</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Ruby Crush (World) (Adrastos).zip</path>
+		<name>Ruby Crush</name>
+		<desc>Ruby Crush is an open source clone of Bejeweled (or any other match-3 game). It is currently single player, with two modes: Classic and Timed.
+Gameplay is more or less identical to Bejeweled, or any other match-3 games floating about. The goal is to get at least 3 gems of the same type in a horizontal or vertical row. You do this by swapping two adjacent gems. The only way you can swap a gem is if doing so would line up at least 3 gems of the same type in a row. Getting at least 3 gems in a row clears those gems, and new ones drop down from the top of the board. In both modes, you can get a hint about which gem can be moved to score some points. Note that this is not necessarily the best move possible, it&amp;apos;s just *a* move, in case you get stuck.</desc>
+		<releasedate>20100320T000000</releasedate>
+		<developer>Adrastos</developer>
+		<publisher>Adrastos</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Sokoban World (World) (Final) (D3thAdd3r).zip</path>
+		<name>Sokoban World</name>
+		<desc>Sokoban World is a logic game where the player must push blocks onto targets, whilst avoiding &amp;amp;quot;trapping&amp;amp;quot; a block. Players progress through sets of levels making up 5 worlds, ranging from America to the South Pole, each with it&amp;apos;s own music and graphics.</desc>
+		<releasedate>20100401T000000</releasedate>
+		<developer>D3thAdd3r</developer>
+		<publisher>D3thAdd3r</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Solitaire (World) (Final) (D3thAdd3r).zip</path>
+		<name>Solitaire</name>
+		<desc>Solitaire is a classic card game where the goal is to get all cards onto the 4 home piles based on their suit. Strategy and luck are at play in this &amp;amp;quot;patience game&amp;amp;quot; that has been ported to a huge number of operating systems and game consoles in various forms. Also known as Klondike, it has proved to be a popular past time for those looking to burn 15 minutes or so.</desc>
+		<releasedate>20150814T000000</releasedate>
+		<developer>D3thAdd3r</developer>
+		<publisher>D3thAdd3r</publisher>
+		<genre>Playing cards</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Space Age (World) (Pitfall Jones) - Director's Cut (v1.01) (clymax) (Hack).zip</path>
+		<name>Spaceage</name>
+		<desc>Space Age is an arcade style puzzle game. The goal of the game is to move diamond shaped block onto red platforms while avoiding the monsters and refilling on oxygen on time.</desc>
+		<releasedate>20130607T000000</releasedate>
+		<developer>Pitfall Jones</developer>
+		<publisher>Pitfall Jones</publisher>
+		<genre>Puzzle</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Space Age (World) (Pitfall Jones).zip</path>
+		<name>Spaceage</name>
+		<desc>Space Age is an arcade style puzzle game. The goal of the game is to move diamond shaped block onto red platforms while avoiding the monsters and refilling on oxygen on time.</desc>
+		<releasedate>20130607T000000</releasedate>
+		<developer>Pitfall Jones</developer>
+		<publisher>Pitfall Jones</publisher>
+		<genre>Puzzle</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Space Invaders (World) (Paul McPhee).zip</path>
+		<name>Space Invaders</name>
+		<desc>Space Invaders is a re-make of the 1978 classic arcade game.</desc>
+		<releasedate>20100225T000000</releasedate>
+		<developer>Paul McPhee</developer>
+		<publisher>Paul McPhee</publisher>
+		<genre>Shooter / Space Invaders Like / Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up / Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Stormforce (World) (Grobian99).zip</path>
+		<name>Storm Force</name>
+		<desc>Stormforce is a vertical shooter. Use your star fighter to fight your way through 4 levels. There are no shields, so use your 3 smartbombs and 3 lives carefully.</desc>
+		<releasedate>20161218T000000</releasedate>
+		<developer>Grobian99</developer>
+		<publisher>Grobian99</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./SubMarine (World) (KILO).zip</path>
+		<name>Submarine</name>
+		<desc>Submarine is an action game that appeared on many older game consoles.</desc>
+		<releasedate>20130122T000000</releasedate>
+		<developer>KILO</developer>
+		<publisher>KILO</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Tetris (World) (Alec Bourque, KILO).zip</path>
+		<name>Tetris</name>
+		<desc>Tetris is a Tetris clone and a modification of the game Megatris. While Megatris is designed for 2 players, Tetris has removed any multiplayer feature and replaced it with other display options such as Lines, Score, and Level. The gameplay mechanics closely resemble those of Tetris DS for the Nintendo DS.</desc>
+		<releasedate>20080824T000000</releasedate>
+		<developer>Alec Bourque</developer>
+		<publisher>Alec Bourque</publisher>
+		<genre>Puzzle / Fall / Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Toorum's Quest (World) (Final) (D3thAdd3r).zip</path>
+		<name>Toorum&amp;apos;s Quest</name>
+		<desc>The main character Toorum must save his beloved princess Adela from the evil Maharadja(&amp;amp;quot;Great King&amp;amp;quot;) Kovalsky!! Toorum must act fast before the timer expires and the Maharadja seduces her, go!! Collect gold along your way to increase your score and keys to open doors in your path. When you are hurt, find a heart to regain health and that&amp;apos;s all you need to know! If you do well enough, you can enter the high score leader board. Afterwards try out the level editor and make your own adventures!
+Toorum&amp;apos;s Quest is directly based on Petri Hakkinen&amp;apos;s source code for &amp;amp;quot;Toorum&amp;apos;s Quest II&amp;amp;quot; which is a port of a mod for his Steam game Legend of Grimrock. Originally this ran on his custom Arduino like console simply called &amp;amp;quot;The Box&amp;amp;quot;, which is about half an Uzebox specification wise. Graphics were ripped, converted to Uzebox color space, upscaled to Uzebox resolution, etc. and music and sound effects created as the mod sound system is not similar enough to Uzebox. Several fine tunings happened to convert the larger tile size for player interactions and collision and run at 60hz logic instead of 25hz(was originally a PAL 50hz video signal, waiting 2 vsyncs). Additional features were added for the Uzebox version since we have twice the specs after all, need to justify them! Overall the code was very clean and easy to port and add on to, so development was a real pleasure. If you like Uzebox you will probably find some things on Petri&amp;apos;s blog[1] interesting as well; check it out!</desc>
+		<releasedate>20160320T000000</releasedate>
+		<developer>D3thAdd3r</developer>
+		<publisher>D3thAdd3r</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Uze Snakes (World) (v1.03) (Nebososo).zip</path>
+		<name>Uze Snakes</name>
+		<desc>Uze Snakes is a classic &amp;amp;quot;snakes&amp;amp;quot; game using mode 9.</desc>
+		<releasedate>20100604T000000</releasedate>
+		<developer>Flavio Zavan (Nebososo)</developer>
+		<publisher>Nebososo</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./UzeMaze (World) (JimmyDansbo).zip</path>
+		<name>UzeMaze</name>
+	</game>
+	<game>
+		<path>./Uzesweeper (World) (Final) (D3thAdd3r).zip</path>
+		<name>Uzesweeper</name>
+		<desc>Uzesweeper is close remake of the classic game Minesweeper. I tried to stay true to the original while adding my own little bit of design to the feel. It has been optimized for easy menu navigation and gameplay on the Uzebox.</desc>
+		<releasedate>20110116T000000</releasedate>
+		<developer>D3thAdd3r</developer>
+		<publisher>D3thAdd3r</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./XOR (World) (Pitfall Jones).zip</path>
+		<name>XOR</name>
+		<desc>XOR is a remake of an 8-bit game made by Astral Software back in 1987 for the BBC Micro, Amstrad CPC, ZX Spectrum etc. The object of the game is to pick up all the masks in the maze. That sounds easy but it can get devilishly difficult on later levels where you have things that can explode and turn the lights on and off. As you complete each level you are given a secret letter - once you have all 15 letters you can discover the hidden word - and become a member of the Order of XOR!</desc>
+		<releasedate>20130817T000000</releasedate>
+		<developer>Pitfall Jones</developer>
+		<publisher>Pitfall Jones</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Zombienator (World) (v1.1b) (Phog).zip</path>
+		<name>Zombienator</name>
+		<desc>Zombinator is a shoot-em-up game taking place in a cemetery where you must shoot onslaughts of zombies.</desc>
+		<releasedate>20090620T000000</releasedate>
+		<developer>Phog</developer>
+		<publisher>Phog</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Zooming Secretary (World) (Final) (D3thAdd3r).zip</path>
+		<name>Zoomingsecretary</name>
+		<desc>Zooming Secretary is an action platform game reminiscent of earlier classic arcade games, with new original concepts. This game is based on the NES port(an original title) by Shiru(programming) and Pinwizz(media). You take the role of an overworked secretary who must answer phone calls before they hang up. Each phone call requires information related to 4 different topics: Earth, History, Literature, and Space. By going to a file cabinet with the specific icon, she will acquire the information related to the topic and can answer any phone call requiring this type information.
+The player will need to use quick thinking and cunning to minimize travel time between points and avoid unnecessary trips which may mean answering calls out of order or damage control sacrifices; too many failures and the secretary will be fired(though they have no replacement)! Avoid the boss who slows the secretary down with babble, the unmovable gossiper, the confusing assistant, the wreckless moving man, the creepy secret admirer....all while using healthy dosages of caffeine to speed through the level, and catch her dreamy but elusive &amp;amp;quot;bad boy love interest&amp;amp;quot;. After all this, she is really going to need a vacation!</desc>
+		<releasedate>20170829T000000</releasedate>
+		<developer>D3thAdd3r</developer>
+		<publisher>D3thAdd3r</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+</gameList>

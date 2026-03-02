@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./Amidar (Japan).zip</path>
+		<name>Amidar</name>
+		<desc>As a paintbush, run over the borders of each rectangle to color them in in order to complete the level, while avoiding enemies. You can force them to jump to help you if they get in your way.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Konami</developer>
+		<publisher>Parker Brothers</publisher>
+		<genre>Puzzle / Action</genre>
+		<players>1-2</players>
+		<rating>0.45</rating>
+	</game>
+	<game>
+		<path>./Dig Dug (Japan).zip</path>
+		<name>Dig Dug</name>
+		<desc>Dig Dug is a 1-2 player arcade game in which you have to use your shovel to dig your way through the earth. Stopping you from doing this are two monsters, called Pooka and Fygar, who will continually chase you around. The only weapon that you carry is an air pump, which you can use to inflate the monsters to the point where they explode. (if you start to inflate them but stop doing so, the monsters will get turned back to their normal selves). Furthermore, rocks are scattered throughout the earth, and you can use these rocks to squash them. If the monsters do not find you for several seconds, they will eventually get turned into ghosts, which are able to walk through the earth. They are invincible and cannot be killed. From time to time, vegetables will appear in the center, and you can get these for points.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Namco</developer>
+		<publisher>Casio</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./Dirty Chameleon (Japan).zip</path>
+		<name>Dirty Chameleon</name>
+		<desc>A single-screen arcade platformer where you play a sneaky chameleon that wants to eat all hen&amp;apos;s eggs, placed in nests on platforms and girders. As a chameleon, you can use your tongue both to pull yourself up to the next platform, to eat eggs and to attack enemies. All the while, the hens attack you by swooping at you and sometimes rolling flashing hard eggs at you, while a big vulture at the top of the screen throws baseballs at you. Once all eggs are eaten and all birds at killed, it&amp;apos;s on the to the next screen, but if you leave an egg for too long, it will hatch and a new hen is born.</desc>
+		<releasedate>19840101T000000</releasedate>
+		<developer>Jaleco</developer>
+		<publisher>Casio</publisher>
+		<genre>Action / Climbing / Action</genre>
+		<players>1-2</players>
+		<rating>0.35</rating>
+	</game>
+	<game>
+		<path>./Excite Mahjong (Japan).zip</path>
+		<name>Excite Mahjong</name>
+		<desc>Excite Mahjong is a Strategy game where you will play ... mahjong. Have fun !</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Casio</developer>
+		<publisher>Casio</publisher>
+		<genre>Board game</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./Fighting Bug (Japan).zip</path>
+		<name>Fighting Bug</name>
+		<desc>In Fighting Bug, you&amp;apos;re a red bug who wants to eat all the bug-gums (like in Pac-Man but with bugs). Take care to the blue bugs, but you can escape them with turning doors.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Universal </developer>
+		<publisher>Casio</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1-2</players>
+		<rating>0.65</rating>
+	</game>
+	<game>
+		<path>./images/Dig Dug (Japan)-fanart.zip</path>
+		<name>Dig Dug</name>
+		<desc>Dig Dug is a 1-2 player arcade game in which you have to use your shovel to dig your way through the earth. Stopping you from doing this are two monsters, called Pooka and Fygar, who will continually chase you around. The only weapon that you carry is an air pump, which you can use to inflate the monsters to the point where they explode. (if you start to inflate them but stop doing so, the monsters will get turned back to their normal selves). Furthermore, rocks are scattered throughout the earth, and you can use these rocks to squash them. If the monsters do not find you for several seconds, they will eventually get turned into ghosts, which are able to walk through the earth. They are invincible and cannot be killed. From time to time, vegetables will appear in the center, and you can get these for points.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Namco</developer>
+		<publisher>Casio</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./Naughty Boy (Japan).zip</path>
+		<name>Naughty Boy</name>
+		<desc>Naughty Boy is a Shoot &amp;apos;Em Up game from Jaleco based on the arcade game of the same name. You stand in the forest but it is not Idyllic, there are several monsters around you and a safety zone behind the red door, which the monsters cannot enter. The same type of doors appear on fences along the side of the screen. Naughty Boy can appear on the other side of the screen by passing through these doors. Naughty Boy must maneuver his way safely through the forest, past the fences and ponds and destroy the flags that are flying on the goblin-guarded fortress with thrown rocks.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Jaleco</developer>
+		<publisher>Casio</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+		<rating>0.4</rating>
+	</game>
+	<game>
+		<path>./Pachinko-UFO (Japan).zip</path>
+		<name>Pachinko-Ufo</name>
+		<desc>Pachinko UFO is a simulator of the popular Japanese gambling pastime of pachinko with added computerised action elements. The main screen resembles a typical pachinko unit with pins for balls to bounce on, spinners for balls to put in motion, and baskets for them to land in. The baskets open and close, and so does the big feature in the middle of the screen, an airplane or spaceship with an integrated fruit-machine like counter. When a score specified by the counters is reached, the game changes to a shooter sequence, where the pachinko balls must be used to shoot down aliens. After that, the game continues to the next table.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Casio</developer>
+		<publisher>Casio</publisher>
+		<genre>Casino</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./Pooyan (Japan).zip</path>
+		<name>Pooyan</name>
+		<desc>In Pooyan, you play the role of a pig, protecting its piglets from wolves. The first screen takes place near the pigs&amp;apos; home. Mrs. Pig rides up and down in a cable car, shooting at wolves, who are riding balloons downward, towards the ground. If the wolves land safely on the ground, then they can climb a ladder, near the cable-car, and catch Mrs. Pig. But if she shoots their balloons, they splat on the ground instead. The wolves shoot acorns at the pig. But Mrs. Pig has a food based weapon too. If she gets to the top, she can get meat, to toss at the wolves and make them jump off their balloons in pursuit. Each wolf taken out this way is worth bonus points (on a doubling scheme: 400, 800 1600...) The second scene takes place at the wolves lair. Here the wolves have reinforced balloons--it takes multiple hits to make them fall. Here they float upwards toward a big rock, which they push on top of Mrs. Pig, when seven wolves are present. Additionally, an alpha wolf (wolf leader) appears and summons wolves in packs.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Konami</developer>
+		<publisher>Casio</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./Space Panic (Japan).zip</path>
+		<name>Space Panic</name>
+		<desc>A game remarkably similar to Lode Runner, you play an astronaut with limited oxygen (time) chased around by various space aliens. Your only method of dealing with these multicolored threats from space is to dig a hole, lure it into a hole and then manually fill up the hole with the alien in it. Dropping aliens on top of other aliens earns you extra points and eliminates both. Levels get progressively harder and enemies grow faster.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Universal </developer>
+		<publisher>Casio</publisher>
+		<genre>Platform</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./Super Cobra (Japan).zip</path>
+		<name>Super Cobra</name>
+		<desc>Super Cobra is a side-scrolling shooter based on the arcade game. You&amp;apos;re a chopper pilot on a surveillance mission in enemy territory; your goal is to make it through the various obstacle courses alive and score as many points as possible. Tall buildings, mountains, narrow tunnels, and various enemies (such as tanks, rockets, mines, and more) can all get in the way and destroy your chopper if you aren&amp;apos;t careful. To help defend yourself, the chopper is armed with a machine gun and bombs which can be used to destroy the enemy tanks and rockets. To make the task more difficult, your chopper has a limited amount of fuel. Throughout the landscapes are fuel tanks; if one of these is shot or bombed, you will be awarded extra fuel. As the levels progress, the enemies become more aggressive, fuel becomes more scarce, and the landscape becomes trickier to navigate.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Konami</developer>
+		<publisher>Casio</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./Turpin (Japan).zip</path>
+		<name>Turpin</name>
+		<desc>Turtles, also known as Turpin, puts you into the role of the maternalistic turtle who tries to save the kidturtles from a bunch of bad bugs (or, in some versions, bad cars). It takes place in a Pacman-esque labyrinth, with turtle boxes in the centre and corners of the screen. Run into a box to release the turtle kid inside. Opening a box makes a little house show up, and you must go with the kidturtle to the house before you can release the next one. All the while, you must avoid the bugs/cars running around the maze. If they get too close, you can release a mine which will stun them temporarily. When you run out of mines, you must resupply by passing over a star in the centre of the screen.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Konami</developer>
+		<publisher>Casio</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1</players>
+		<rating>0.65</rating>
+	</game>
+	<game>
+		<path>./Tutankham (Japan).zip</path>
+		<name>Tutankham</name>
+		<desc>Tutankham is an arcade action game played from a top down point of view. You are an explorer in King Tut&amp;apos;s tomb on a mission to retrieve as many of the valuable treasures as you can find. In addition to the treasures, you will also find a key in each of the chambers. This is needed in order to unlock the entrance to the next, more difficult chamber. Be careful, for the tomb is guarded by many dangerous creatures! Cobras, bats, scorpions, and more all appear in the maze and will cause you to lose a life if you&amp;apos;re caught! To defend yourself you are armed with a laser gun which you can fire left or right, but not up or down. In each of the mazes you are also give one &amp;amp;quot;flash&amp;amp;quot; which can be used to destroy all creatures currently on the screen.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Konami</developer>
+		<publisher>Casio</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1-2</players>
+		<rating>0.65</rating>
+	</game>
+	<game>
+		<path>./Warp &amp; Warp (Japan).zip</path>
+		<name>Warp And Warp</name>
+		<desc>In this game you &amp;apos;re in control of a monster fighter. A warp zone is set in the middle of the screen. Warp to the next level when it flashes. You should attack the monsters before they catch or shoot you. A frog turns up occasionally, shoot it for bonuses. The monsters become more vicious when they change color (they turn from yellow to red to purple). The red and the purple monsters are severe chasers.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Namco</developer>
+		<publisher>Casio</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+</gameList>

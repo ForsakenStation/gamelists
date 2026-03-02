@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./Air-Sea Battle (Europe) (Unknown).zip</path>
+		<name>Air-Sea Battle</name>
+		<desc>Air/Sea Battle features 20 different game variants. Eight variants feature air battles, the other twelve are sea battles. Games generally involve controlling a submarine, destroyer, or airplane each trying to drop bombs or fire torpedoes in an attempt to destroy each other. Different variants allow for one or two players.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Air-Sea Battle (Europe).zip</path>
+		<name>Air-Sea Battle</name>
+		<desc>Air/Sea Battle features 20 different game variants. Eight variants feature air battles, the other twelve are sea battles. Games generally involve controlling a submarine, destroyer, or airplane each trying to drop bombs or fire torpedoes in an attempt to destroy each other. Different variants allow for one or two players.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Backgammon (Europe).zip</path>
+		<name>Backgammon</name>
+		<desc>Players roll dice to move men over the game board with the aim of being the first to move all fifteen off of the board. The typical rules of Backgammon apply. Players roll two dice (if a pair is rolled it becomes four for that turn with the extra two being a copy of the original pair) to move their pieces to an empty slot, a slot occupied by their own pieces, or a slot that contains only one of their opponent&amp;apos;s pieces. Doing that will send their opponent&amp;apos;s piece back to their own home base. The game can be played against the computer or against another player.</desc>
+		<developer>Radofin Electronics</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Board game</genre>
+	</game>
+	<game>
+		<path>./Blackjack (Europe).zip</path>
+		<name>Blackjack</name>
+		<desc>With this Cassette you can play Blackjack according the Las Vegas rules. Your Opponent is the Computer: it keeps the bank and hand out the cards. You can win or loose against the Computer - if you have luck or not.</desc>
+		<releasedate>19781201T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Casino / Cards / Casino</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Bowling - Ninepins (Europe).zip</path>
+		<name>Bowling - Ninepins</name>
+		<desc>This cassette gives your home its very own skittle (ninepin) and bowling alley. The programme has 16 different variations like Toppling, Foxhunting, Headpin and Bowling (tenpins), for you to play in two&amp;apos;s or on your own.</desc>
+		<releasedate>19811201T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Sports / Bowling / Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Boxing Match (Europe) (Unknown).zip</path>
+		<name>Boxing Match</name>
+		<releasedate>19801201T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Sports / Boxing / Sports</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./Boxing Match (Europe).zip</path>
+		<name>Boxing Match</name>
+		<releasedate>19801201T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Sports / Boxing / Sports</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./Car Races (Europe).zip</path>
+		<name>Car Races</name>
+		<desc>This Cassette contains 10 games for Car Racing - for one or two drivers on the Racing Track, Ralley circuit and 3 Slalom-Tracks with different handicaps</desc>
+		<releasedate>19781201T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Casino (Europe).zip</path>
+		<name>Casino</name>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Casino</genre>
+	</game>
+	<game>
+		<path>./Chess (Europe).zip</path>
+		<name>Chess</name>
+		<releasedate>19791201T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Board game</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Chess II (Europe).zip</path>
+		<name>Chess 2</name>
+		<releasedate>19811201T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Board game</genre>
+	</game>
+	<game>
+		<path>./Circus (Europe).zip</path>
+		<name>Circus</name>
+		<releasedate>19780101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Cockpit (Europe).zip</path>
+		<name>Cockpit</name>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Simulation</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Draughts (Europe).zip</path>
+		<name>Draughts</name>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Board game</genre>
+	</game>
+	<game>
+		<path>./Electronic Pinball (Europe).zip</path>
+		<name>Electronic Pinball</name>
+		<developer>Fountain Video Games</developer>
+		<publisher>Fountain Video Games</publisher>
+		<genre>Pinball</genre>
+	</game>
+	<game>
+		<path>./Four in a Row (Europe) (Unknown).zip</path>
+		<name>Intelligence 2</name>
+		<releasedate>19790101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Thinking</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Four in a Row (Europe).zip</path>
+		<name>Intelligence 2</name>
+		<releasedate>19790101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Thinking</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Golf (Europe) (Unknown).zip</path>
+		<name>Golf</name>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Sports / Golf / Sports</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Golf (Europe).zip</path>
+		<name>Golf</name>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Sports / Golf / Sports</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Head On (Europe).zip</path>
+		<name>Head On</name>
+		<desc>Driving a high-powered Formula One racing car can be as hazardous on your televion screen as it is in real life.
+In Head On the screen is filled with the lanes of a racetrack which spread outwards from a central rectangle. The car under your control can quickly swap lanes to avoid a head on crash with the computer controlled opposition.
+Your driver is luckier than his real-life counterpart. For in this dice with death he has three lives to play with, only the third collision is terminal.
+Using the handsets you can regulate the speed of your car. By pushing the joystick to the right you increase the speed. To slow down move the joystick to the left.
+The game comes complete with small cards which fit on top of the keypads. These are used for directional control of the racing car.
+On the bottom of the screen is a clock which keeps track of the number of miles your car has covered.
+There are nine different variations including games for one or two players, a role reversal game in which you have to attempt to collide with the computer controlled car, and a version when two cars are computer controlled.</desc>
+		<developer>Fountain Video Games</developer>
+		<publisher>Fountain Video Games</publisher>
+		<genre>Racing, Driving</genre>
+	</game>
+	<game>
+		<path>./Hippodrome (Europe) (Unknown).zip</path>
+		<name>Hippodrome</name>
+		<desc>This cassette contains 16 programs for riding tournaments which are simulated on the screen of your TV set. Your challenge as a player is to select the correct pace and moment of jumpoff so that your horse can make the course with substantially no faults involved - the game is for one player alone or two persons playing against each other.</desc>
+		<releasedate>19791201T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Horse racing / Sports with animals</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Hippodrome (Europe).zip</path>
+		<name>Hippodrome</name>
+		<desc>This cassette contains 16 programs for riding tournaments which are simulated on the screen of your TV set. Your challenge as a player is to select the correct pace and moment of jumpoff so that your horse can make the course with substantially no faults involved - the game is for one player alone or two persons playing against each other.</desc>
+		<releasedate>19791201T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Horse racing / Sports with animals</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Hunting (Europe).zip</path>
+		<name>Hunting</name>
+		<desc>This cassette contains 64 programmes for shooting games which can be played by one or two players. The object is to hit as many play-symboles (Hares, Fishs, Ducks &amp;amp; Flying Birds) as possible.</desc>
+		<releasedate>19791201T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Hyperspace (Europe).zip</path>
+		<name>Hyperspace</name>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Invaders (Europe) (Fountain).zip</path>
+		<name>Invaders</name>
+		<developer>Fountain Video Games</developer>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Invaders (Europe) (Interton).zip</path>
+		<name>Invaders</name>
+		<developer>Fountain Video Games</developer>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Labyrinth (Europe) (Unknown).zip</path>
+		<name>Intelligence I</name>
+		<releasedate>19790101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Thinking</genre>
+	</game>
+	<game>
+		<path>./Labyrinth (Europe).zip</path>
+		<name>Intelligence I</name>
+		<releasedate>19790101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Thinking</genre>
+	</game>
+	<game>
+		<path>./Laser Attack (Europe).zip</path>
+		<name>Laser Attack</name>
+		<desc>You are in command of a space armada flying on a warlike mission to a planet in the outer galaxy.
+Your mission is to lead a squadron of jet fighters in an attack on the planet&amp;apos;s surface. Enemy fire comes from laser cannons placed strategically on the planet. These fire radar guided missiles which home in on your spacecraft.
+There are only two enemy cannons to contend with in the first round of Laser Attack. These are only worth one point each.
+You have an air fleet of four super-spaceships and can change planes if one is shot down.
+After the first two laser bases have been destroyed more appear on the screen. These are worth more points the further you progress through the game. When the eighth cannon has been wiped out each one thereafter earns you 10 points.
+To avoid the missiles you must fly your ship swiftly and accurately to confuse the projectile&amp;apos;s computer guided system. Your ships are controlled with the handsets by moving the joystick to the left or right, and up and down.
+To activate your own weapons push the red button on the hanset but take care to aim and fire at the right moment.
+Several variations are included in the game with varying degrees of difficulty. Game four only gives you one chance to blast a laser cannon. If you miss a missile will automatically lock onto your craft&amp;apos;s position and destroy it.</desc>
+		<developer>Fountain Video Games</developer>
+		<publisher>Fountain Video Games</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Mastermind (Europe).zip</path>
+		<name>Intelligence 3</name>
+		<releasedate>19800101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Thinking</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Mathematics I (Europe) (Unknown).zip</path>
+		<name>Mathematics 1</name>
+		<releasedate>19790101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Thinking</genre>
+	</game>
+	<game>
+		<path>./Mathematics I (Europe).zip</path>
+		<name>Mathematics 1</name>
+		<releasedate>19790101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Thinking</genre>
+	</game>
+	<game>
+		<path>./Mathematics II (Europe).zip</path>
+		<name>Mathematics 2</name>
+		<releasedate>19790101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Thinking</genre>
+	</game>
+	<game>
+		<path>./Melody - Simon (Europe).zip</path>
+		<name>Melody - Simon</name>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Thinking</genre>
+	</game>
+	<game>
+		<path>./Memory I - Flag Capture (Europe).zip</path>
+		<name>Memory I - Flag Capture</name>
+		<releasedate>19790101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Thinking</genre>
+	</game>
+	<game>
+		<path>./Metropolis - Hangman (Europe).zip</path>
+		<name>Metropolis - Hangman</name>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Strategy</genre>
+	</game>
+	<game>
+		<path>./Monster Man (Europe) (Unknown).zip</path>
+		<name>Monster-Man</name>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Monster Man (Europe).zip</path>
+		<name>Monster-Man</name>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Motocross (Europe).zip</path>
+		<name>Motocross</name>
+		<releasedate>19790101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Outer Space Combat (Europe).zip</path>
+		<name>Outer Space Combat</name>
+		<releasedate>19800101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Paddle Games (Europe).zip</path>
+		<name>Paddle Games</name>
+		<releasedate>19780101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./Pinball (Europe).zip</path>
+		<name>Pinball</name>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Pinball / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Planet Defender (Europe).zip</path>
+		<name>Planet Defender</name>
+		<desc>Planet Defender is a Missile Command variant. The player is in control of planetary defense cannons and must intercept incoming missiles fired by the Zylons to the targets at the bottom of the screen.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Radofin Electronics</developer>
+		<publisher>Radofin Electronics</publisher>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./Reversi (Europe) (Unknown).zip</path>
+		<name>Intelligence 4 - Attack</name>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Board game</genre>
+	</game>
+	<game>
+		<path>./Reversi (Europe).zip</path>
+		<name>Intelligence 4 - Attack</name>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Board game</genre>
+	</game>
+	<game>
+		<path>./Road Race (Europe).zip</path>
+		<name>Car Races</name>
+		<desc>This Cassette contains 10 games for Car Racing - for one or two drivers on the Racing Track, Ralley circuit and 3 Slalom-Tracks with different handicaps</desc>
+		<releasedate>19781201T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Shoot Out (Europe).zip</path>
+		<name>Shoot Out</name>
+		<desc>Perfect your marksmanship in a shoot out to the death in the desert sands of the wild west.
+That&amp;apos;s the theme of one of the new games for the Acetronic MPU 1000 home video games centre. Either play against the computer or take on a friend or foe in this captivating game called Shoot Out.
+The tension and excitement of those lawless days of gunfights are all there for £14.95. You take the part of one the cowboys on the screen, who is in a gunfight and must save his skin by being quick off the draw.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Fountain Video Games</developer>
+		<publisher>Fountain Video Games</publisher>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./Shooting Gallery (Europe).zip</path>
+		<name>Shooting Gallery</name>
+		<desc>Here are 32 shooting games for firing at small objects of every kind running, flying and swimming across your screen. One or two players can play this by steering their cursor using the analogue joystick</desc>
+		<releasedate>19790101T000000</releasedate>
+		<developer>Acetronic</developer>
+		<publisher>Acetronic</publisher>
+	</game>
+	<game>
+		<path>./Soccer (Europe) (Fountain).zip</path>
+		<name>Soccer</name>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Sports / Football (Soccer) / Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Soccer (Europe) (Interton).zip</path>
+		<name>Soccer</name>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Sports / Football (Soccer) / Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Solitaire (Europe).zip</path>
+		<name>Solitaire</name>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Casino / Cards / Casino</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Super Invaders (Europe).zip</path>
+		<name>Super Invaders</name>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Super Knockout (Europe) (Unknown).zip</path>
+		<name>Super Knockout</name>
+		<developer>Radofin Electronics</developer>
+	</game>
+	<game>
+		<path>./Super-Space (Europe).zip</path>
+		<name>Super-Space</name>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Tank Battle - Air Battle (Europe).zip</path>
+		<name>Tank Battle - Air Battle</name>
+		<releasedate>19780101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./Tank-Plane Battle (Europe).zip</path>
+		<name>Tank Battle - Air Battle</name>
+		<releasedate>19780101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Shooter</genre>
+	</game>
+	<game>
+		<path>./Winter Sports (Europe).zip</path>
+		<name>Winter Sports</name>
+		<desc>Ski-jumping or slalom. With this cassette you can test your skill and your ability in these two events either on your own or in a contest with another player.</desc>
+		<releasedate>19790101T000000</releasedate>
+		<developer>Interton Electronic</developer>
+		<publisher>Interton Electronic</publisher>
+		<genre>Sports</genre>
+		<players>1-2</players>
+	</game>
+</gameList>

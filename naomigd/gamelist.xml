@@ -1,0 +1,541 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./azumanga.zip</path>
+		<name>Azumanga Daioh Puzzle Bobble</name>
+		<desc>Arcade Puzzle Bobble game based on the hit manga and anime.</desc>
+		<releasedate>20020101T000000</releasedate>
+		<developer>MOSS</developer>
+		<publisher>Taito</publisher>
+		<genre>Puzzle / Puzzle / Throw</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./bdrdown.zip</path>
+		<name>Border Down</name>
+		<desc>Border Down is a pseudo sequel to Taito&amp;apos;s Metal Black. The games share certain enemy designs, story elements, gameplay mechanics and staff members.
+It&amp;apos;s a horizontal Shoot &amp;apos;em up developed by G.rev and released after the &amp;amp;quot;death&amp;amp;quot; of the Dreamcast</desc>
+		<releasedate>20030101T000000</releasedate>
+		<developer>G.Rev</developer>
+		<publisher>G.Rev</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+		<rating>0.9</rating>
+	</game>
+	<game>
+		<path>./cfield.zip</path>
+		<name>Chaos Field</name>
+		<desc>Do you love battling the boss ships that appear at the end of each level of your favorite shmup? How about a game where you battle nothing BUT bosses? Your wish is granted with Chaos Field!!
+The game draws on elements from other shooters to create its own unique hybrid style of play. You&amp;apos;ll have a lock-on feature to take enemies and certain bullets out, as well as a &amp;amp;quot;Radiant Silvergun&amp;amp;quot;-style short-range energy field that will absorb certain bullets.
+The action plays out in top-down fashion in the time-honored traditions of the shooting genre. Enemies and bullets will swarm like bees to honey, and it will be up to you to destroy everything, while avoiding getting blown up.</desc>
+		<releasedate>20040101T000000</releasedate>
+		<developer>Able</developer>
+		<publisher>Milestone</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+		<rating>0.65</rating>
+	</game>
+	<game>
+		<path>./chocomk.zip</path>
+		<name>Musapey No Choco Marker</name>
+		<desc>Musapey no Choco Marker is a puzzle game for the Sega Dreamcast console and Sega NAOMI arcade platform.</desc>
+		<releasedate>20020101T000000</releasedate>
+		<developer>Ecole</developer>
+		<publisher>Ecole</publisher>
+		<genre>Puzzle / Puzzle / Equalize</genre>
+		<players>1-2</players>
+		<rating>0.65</rating>
+	</game>
+	<game>
+		<path>./cleoftp.zip</path>
+		<name>Cleopatra Fortune Plus</name>
+		<desc>Cleopatra Fortune is a puzzle game with a difference. Line up the falling stone blocks to entomb treasure and claim it for yourself. With colorful graphics that bring ancient Egypt to life, Cleopatra Fortune offers an unmissable challenge.</desc>
+		<releasedate>20020101T000000</releasedate>
+		<developer>Altron</developer>
+		<publisher>Taito</publisher>
+		<genre>Puzzle / Puzzle / Equalize</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./confmiss.zip</path>
+		<name>Confidential Mission</name>
+		<desc>A group of terrorists have stolen the World&amp;apos;s Collisions satellite. CMF sends two of its agents, Howard Gibson and Jean Clifford, to investigate. They first infiltrate a museum, where they find out that the &amp;amp;quot;Agares&amp;amp;quot; group is behind the plot. As soon as they grab the disc with the information, one of the Agares leaders prevent them from getting the disc. After they retrieve the disc, they are sent to a train traveling through the mountains. Irina Mikalova, the satellite programmer, has been kidnapped by Agares and forced to reprogram the satellite.
+Howard and Jean manage to rescue Irina but are stopped by the General, who is defeated by the two agents. With the help of Irina, CMF locates Agares Headquarters, where the satellite control is being transported to a submarine. Howard and Jean manage to make it through the base and find the Agares Leader, who plans to use the satellite to destroy the CMF Headquarters.
+After being defeated, the leader uses a self-destruct sequence to defeat the two agents and escapes with the satellite data, but the agents manage to use the satellite to destroy the submarine and the leader. The two agents escape, and CMF is saved.</desc>
+		<releasedate>20000101T000000</releasedate>
+		<developer>Hitmaker</developer>
+		<publisher>SEGA</publisher>
+		<genre>Shooter / Lightgun Shooter</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./cvs2.zip</path>
+		<name>Capcom Vs. Snk 2 Millionaire Fighting 2001</name>
+		<desc>Capcom vs. SNK 2 combines characters and gameplay elements from various Capcom and SNK fighting games, mainly the Street Fighter and The King of Fighters seriesthough elements are also borrowed from the Fatal Fury and Samurai Shodown series.
+In contrast to the original Capcom vs. SNK, characters no longer have a specific &amp;amp;quot;Ratio.&amp;amp;quot; Instead the player can select up to three characters in a team and give an amount or ratio (up to four) to each as desired. In console versions of the game, players can also choose a 1-on-1 game or a 3-on-3 game in arcade mode with the ratio system removed.
+Unlike the first game, which was based on the King of Fighters-style two-strength, four button system of punches and kicks, Capcom vs. SNK 2 is based on the three strength, six-button system of punches and kicks, native to the Street Fighter series, with the SNK characters being tweaked to fit the 6-button style. The overall system is derivative of Street Fighter Alpha, however, a number of different fighting styles called &amp;amp;quot;grooves&amp;amp;quot;, which mimic other Capcom and SNK games, are included in the engine. These dictate both the character&amp;apos;s Super Gauge system, and special techniques, such as dashes, running, and guard cancels, called &amp;amp;quot;Subsystems&amp;amp;quot;.
+There are six grooves in total, each designtated with a letter, along with custom grooves that can be programmed in home versions of the game. Each player designates prior to the match which groove his or her team will use.</desc>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./cvsgd.zip</path>
+		<name>Capcom Vs. Snk Millennium Fight 2000 Pro</name>
+		<desc>Capcom Vs. SNK - Millennium Fight 2000 Pro is an updated version of &amp;amp;quot;Capcom Vs. SNK - Millennium Fight 2000&amp;amp;quot;, with 2 new fighters (Dan Hibiki from Capcom and Joe Higashi from SNK).</desc>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./dygolf.zip</path>
+		<name>Virtua Golf / Dynamic Golf</name>
+		<desc>Dynamic Golf is a challenging golf video game for up to four players. Compete in several different sessions including stroke play, match play and skins. The game features precise ball control including backspin, topspin and shot shaping. Players can start at any hole. There are Nearest to the Pin and Longest Drive contests within the multiplayer games.</desc>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Wow Entertainment</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Sports / Golf</genre>
+		<players>1</players>
+		<rating>0.9</rating>
+	</game>
+	<game>
+		<path>./ggxx.zip</path>
+		<name>Guilty Gear Xx</name>
+		<desc>Guilty Gear X2 is the sequel to Arc System Works&amp;apos; high-resolution fighter, Guilty Gear X. Similar to its predecessor, Guilty Gear X2 offers various tweaks and improvements, along with more tangible additions such as new fighters and extra modes. Gameplay is governed by a multitude of powerful special moves such as Psych Bursts, Roman Cancels, Overdrives, Faultless Defense, Dead Angles, and One-Hit Kills (Sammy Studios nomenclature for a stock selection of, cancels, air juggles and counters). A roster of 23 playable characters (some hidden) awaits players, and features an indiscriminate collection of old and new, though no less quirky, faces. Among the new arrivals are the androgynous, yo-yo wielding Bridget and I-No, a leather-clad woman armed with a guitar.</desc>
+		<releasedate>20020523T000000</releasedate>
+		<developer>Arc System Works</developer>
+		<publisher>Sammy Corporation</publisher>
+		<genre>Fighting / Versus / Fighting</genre>
+		<players>1-2</players>
+		<rating>0.85</rating>
+	</game>
+	<game>
+		<path>./ggxxac.zip</path>
+		<name>Guilty Gear Xx Accent Core</name>
+		<desc>This is the 4th edition under the XX banner and allows players to once again get their fill of fast paced intense 2-D anime mayhem. In this version Force Breaks are added which are power moves that use up a quarter of tension gauge. Parrying is another addition, where the fighter flashing gold while parrying. If successful the opponent is vulnerable, if not the fighter cannot block for a limited time.
+Other changes include the air moves cancels to air dash, throw breaks, additional character moves and story arcs.</desc>
+		<releasedate>20060101T000000</releasedate>
+		<developer>Arc System Works</developer>
+		<publisher>SEGA</publisher>
+		<genre>Fighting / Versus / Fighting</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./ggxxrl.zip</path>
+		<name>Guilty Gear Xx #reload</name>
+		<desc>Guilty Gear XX #Reload is a 2003 fighting game by Sammy and Arc System Works in Arc System Works&amp;apos;s Guilty Gear series of fighting games. Sega brought it to the PlayStation Portable in Japan in 2005.
+In addition, PlayStation 2, Xbox, and PC versions were also released, but by Sammy (JP/US) and Zoo Digital Publishing (EU), sometimes renamed Guilty Gear X2 #Reload. The Japanese Xbox version uses Sega&amp;apos;s &amp;amp;quot;Violent Actions are Included in the Soft&amp;amp;quot; icon. Later releases of the Japanese PS2 version were published by Sega, but neither Sega nor Sony mark when this happened.</desc>
+		<releasedate>20030101T000000</releasedate>
+		<developer>Arc System Works</developer>
+		<publisher>SEGA</publisher>
+		<genre>Fighting / Versus / Fighting</genre>
+		<players>1-2</players>
+		<rating>0.85</rating>
+	</game>
+	<game>
+		<path>./ggxxsla.zip</path>
+		<name>Guilty Gear Xx Slash</name>
+		<desc>The second Japan-exclusive revision of Guilty Gear XX adds new balance changes and stage modifications while adding two characters: A.B.A. and Order-Sol.</desc>
+		<releasedate>20050101T000000</releasedate>
+		<developer>Arc System Works</developer>
+		<publisher>SEGA</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.9</rating>
+	</game>
+	<game>
+		<path>./gundmgd.zip</path>
+		<name>Mobile Suit Gundam - Federation vs Zeon</name>
+		<desc>Mobile Suit Gundam: Federation vs. Zeon offers perspective from both sides of the One Year War. It is the first game of the arcade-based &amp;amp;quot;Gundam vs&amp;amp;quot; series.</desc>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shooter / TPV / Shooter</genre>
+		<players>1-2</players>
+		<rating>0.4</rating>
+	</game>
+	<game>
+		<path>./gundmxgd.zip</path>
+		<name>Mobile Suit Gundam - Federation vs Zeon DX</name>
+		<desc>Kidou Senshi Gundam: Renpou vs. Zeon DX is an upgrade of &amp;amp;quot;Mobile Suit Gundam - Federation Vs. Zeon&amp;amp;quot; including more levels and some outer space missions.</desc>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Banpresto</publisher>
+		<genre>Shooter / TPV / Shooter</genre>
+		<players>1</players>
+		<rating>0.4</rating>
+	</game>
+	<game>
+		<path>./ikaruga.zip</path>
+		<name>Ikaruga</name>
+		<desc>Ikaruga is a shoot-em-up arcade game which brings a perfect blend of classic arcade shooting and original gameplay. The player&amp;apos;s ship can switch between two different &amp;apos;polarities&amp;apos;: White and Dark. The Dark polarity can absorb dark colored enemy bullets while the White polarity can absorb white-colored enemy bullets. If the player kills 3 enemies of the same color in a row, a combo is built up that adds to the score.</desc>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Treasure</developer>
+		<publisher>SEGA</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.85</rating>
+	</game>
+	<game>
+		<path>./jingystm.zip</path>
+		<name>Jingi Storm - The Arcade</name>
+		<desc>Jingi Storm - The Arcade is a fighting game, with nine selectables male characters plus three secret characters.
+In the gameplay all the nine fighters have female companions, whose only purpose is to deliver the winning/losing lines at the end of each match, the particularity is that being defeated these, the girls are shown in sexy poses depending on how badly the losing player was defeated.</desc>
+		<releasedate>20060101T000000</releasedate>
+		<developer>Atravia Japan</developer>
+		<publisher>Atravia Japan</publisher>
+		<genre>Fighting / Versus / Fighting</genre>
+		<players>1-2</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./karous.zip</path>
+		<name>Karous</name>
+		<desc>Karous is about a girl born of a union between an angel and a human. She gets firepower by gaining equipment like a swords, shields and guns.</desc>
+		<releasedate>20060101T000000</releasedate>
+		<developer>Milestone</developer>
+		<publisher>Milestone</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+		<rating>0.55</rating>
+	</game>
+	<game>
+		<path>./keyboard.zip</path>
+		<name>Keyboard, La</name>
+		<desc>La Keyboard is a typing game developed by Sega Rosso and published by Sega for the Sega NAOMI arcade system.</desc>
+		<releasedate>20010101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Quiz / Quiz / Japanese / Educational</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./kurucham.zip</path>
+		<name>Kuru Kuru Chameleon</name>
+		<desc>Two players take opposite corners of a rectangular playing field consisting of hexagonal tiles of various colors. Each player is in control of one set of tiles which all have the same color and all touch on at least one side. On each turn, the player chooses one of the remaining colors, which turns their current set of tiles into that color and adds all adjacent tiles of that color to their set. The first player to have a majority of the field&amp;apos;s tiles in their control wins.</desc>
+		<releasedate>20060101T000000</releasedate>
+		<developer>Starfish</developer>
+		<publisher>SEGA</publisher>
+		<genre>Puzzle / Equalize / Puzzle</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./lupinsho.zip</path>
+		<name>Lupin The 3rd - The Shooting</name>
+		<desc>Lupin The Third is a gun game based on the hit anime movie &amp;amp;quot;Lupin III&amp;amp;quot;, featuring a mixture of real animation footage &amp;amp; 3D graphics.</desc>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Wow Entertainment</developer>
+		<publisher>SEGA</publisher>
+		<genre>Lightgun Shooter / Shooter</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./luptype.zip</path>
+		<name>Lupin The 3rd - The Typing</name>
+		<desc>Lupin - The Typing is a game like &amp;amp;quot;Typing of the Dead&amp;amp;quot;, that means you &amp;apos;shoot&amp;apos; enemies by typing words on a keyboard.</desc>
+		<releasedate>20020101T000000</releasedate>
+		<developer>Wow Entertainment</developer>
+		<publisher>SEGA</publisher>
+		<genre>Various</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./meltyb.zip</path>
+		<name>Melty Blood - Act Cadenza Version B</name>
+		<desc>Melty Blood: Act Cadenza Version B is a fighting game developed by TYPE-MOON and Ecole Software, and published by Sega for the Sega NAOMI arcade system. It is part of the Melty Blood series, and is an update to Melty Blood: Act Cadenza Ver. A.</desc>
+		<releasedate>20060101T000000</releasedate>
+		<developer>Ecole</developer>
+		<publisher>SEGA</publisher>
+		<genre>Fighting / Versus / Fighting</genre>
+		<players>1-2</players>
+		<rating>0.85</rating>
+	</game>
+	<game>
+		<path>./meltybld.zip</path>
+		<name>Melty Blood - Act Cadenza Ver. A</name>
+		<desc>Melty Blood - Act Cadenza ver. A is a collaboration between two top doujin (aka enthusiast) groups - TYPE-MOON and Watanabe Seisakujo - created this series matching the caliber of the best fighting games. This offering is the first Melty Blood after the groups went &amp;amp;quot;official&amp;amp;quot; sometime in 2004.</desc>
+		<releasedate>20050101T000000</releasedate>
+		<developer>Ecole</developer>
+		<publisher>SEGA</publisher>
+		<genre>Fighting / Versus / Fighting</genre>
+		<players>1-2</players>
+		<rating>0.85</rating>
+	</game>
+	<game>
+		<path>./moeru.zip</path>
+		<name>Moeru Casinyo</name>
+		<desc>Moeru Casinyo is a gambling game developed by Altron and published by Sega for the Sega NAOMI arcade system. The game features card games and slot machines.</desc>
+		<releasedate>20020101T000000</releasedate>
+		<developer>Altron</developer>
+		<publisher>SEGA</publisher>
+		<genre>Playing cards / Casino / Cards / Casino</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./mok.zip</path>
+		<name>Maze Of The Kings, The</name>
+		<desc>The Maze of the Kings is a great fighting / shooting game, where players assume the roles of archaeological treasure hunters armed with magical canes! Travels across rivers and deserts and explore the insides of pyramids, while searching for lost treasure and killing mummies and other evil creatures along the way. Players can choose what type of firepower to use for their magical canes: Light, Spark, or Fire.</desc>
+		<releasedate>20020101T000000</releasedate>
+		<developer>Hitmaker</developer>
+		<publisher>SEGA</publisher>
+		<genre>Adventure / Lightgun Shooter / Shooter</genre>
+		<players>2</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./monkeyba.zip</path>
+		<name>Monkey Ball</name>
+		<desc>Monkey Ball is a Sega NAOMI GD-ROM arcade game, originally released in 2001. It is the first game in the Super Monkey Ball series.
+The arcade cabinet of Monkey Ball is unique for its banana-shaped joystick. All the bananas in the game are sponsored by Dole, a practise that would carry through to its successor, Super Monkey Ball and Super Monkey Ball 2. There are three characters, AiAi, MeeMee and Baby, three difficulty levels and numerous puzzles to complete.
+Monkey Ball was somewhat unique at the time of release. Though marble/ball rolling games had been done in the past, such as Marble Madness, these types of games are fairly rare, and none had ever been presented in 3D.
+Monkey Ball itself was not ported to consoles. Instead, an upgraded version titled Super Monkey Ball was released for the GameCube a few years later. It contains all the levels seen in Monkey Ball, plus enhanced graphics and extra features.</desc>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Amusement Vision</developer>
+		<publisher>SEGA</publisher>
+		<genre>Action / Labyrinth / Puzzle / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./psyvar2.zip</path>
+		<name>Psyvariar 2 - The Will To Fabricate</name>
+		<desc>In Psyvariar 2, one player controls one of two mech fighters through five vertically scrolling stages, each of which contains a number of enemies and finishes with a boss. To defeat them, the player can use a regular rapid-fire shot, a more concentrated &amp;amp;quot;rolling shot&amp;amp;quot;, or a limited supply of screen-clearing bombs. At the beginning of the game the player can choose between two characters, Kei and Yuhei. Kei plays in a more traditional manner, using a wide shot and normal bomb, while Yuhei has a narrow shot and a bomb which increases the player&amp;apos;s Buzz radius.</desc>
+		<releasedate>20030101T000000</releasedate>
+		<developer>Success</developer>
+		<publisher>Taito</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./puyofev.zip</path>
+		<name>Puyo Pop Fever / Puyo Puyo Fever</name>
+		<desc>Puyo Pop Fever is a puzzle game of the falling-block variety, the goal of which is to clear your blocks (Puyos) by combining four or more of the same color, which will then vanish. This will produce Nuisance Puyos. These colorless Puyos will fall onto your opponents screen, thus blocking chains and combos they could create. These pesky Puyos can only be exterminated by removing neighboring Puyos.
+When an opponent sends Nuisance Puyos to your screen you can try to &amp;amp;quot;offset&amp;amp;quot; by clearing your own Puyos and limiting the number that would fall on your screen. This will also increase your Fever Meter. When this meter fills you will be given a set of prearranged Puyos with which you can wrack up giant combos and send tons of Nuisance Puyos to your opponent. When any player&amp;apos;s field becomes so full that they can no longer drop Puyos they lose the game.</desc>
+		<releasedate>20030101T000000</releasedate>
+		<developer>Sonic Team</developer>
+		<publisher>SEGA</publisher>
+		<genre>Puzzle / Fall / Puzzle</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./radirgy.zip</path>
+		<name>Radirgy</name>
+		<desc>Radirgy is a cartoon style shoot&amp;apos;em up.</desc>
+		<releasedate>20050101T000000</releasedate>
+		<developer>Milestone</developer>
+		<publisher>Milestone</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./senko.zip</path>
+		<name>Senko No Ronde</name>
+		<desc>Senko No Ronde is an oppositional fighting game set in space. Players must try to shoot the enemy&amp;apos;s plane and then once the enemy plane is close, the battle changes to hand-to-hand combat and players fight each other directly.</desc>
+		<releasedate>20050101T000000</releasedate>
+		<developer>G.Rev</developer>
+		<publisher>SEGA</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./senkosp.zip</path>
+		<name>Senko No Ronde Sp</name>
+		<desc>It is the sequel to Senko no Ronde, and includes many features backported from the Xbox 360 game Senko no Ronde Rev. X.</desc>
+		<releasedate>20060101T000000</releasedate>
+		<developer>G.Rev</developer>
+		<publisher>SEGA</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./sfz3ugd.zip</path>
+		<name>Street Fighter Zero 3 Upper</name>
+		<desc>&amp;amp;quot;Street Fighter Zero 3&amp;amp;quot; (&amp;amp;quot;Street Fighter Alpha 3&amp;amp;quot; outside Japan and southeast Asia) was released for the Sony PlayStation (1998), Sega Dreamcast (1999) and Sega Saturn (1999) with additional features not found in the original arcade version. This game, &amp;amp;quot;Street Fighter Zero 3 Upper&amp;amp;quot;, is the arcade port of those console versions, which was released exclusively in Japan. Changes and additions brought in from the console version includes hidden characters Balrog (&amp;apos;Mike Bison&amp;apos; in Japan), Juni and Juli playable from the start, joining the new characters to the game which includes past Street Fighter legends Guile, Dee Jay, Fei Long and T. Hawk. In total, 34 playable characters are in the game.</desc>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./shaktamb.zip</path>
+		<name>Shakatto Tambourine - Cho Powerup Chu</name>
+		<desc>Another update to Shakkato Tambourine, Cho Powerup Chu adds new songs to the Samba de Amigo-inspired tambourine game from SEGA.</desc>
+		<releasedate>20010101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Music and Dancing</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./shikgam2.zip</path>
+		<name>Shikigami No Shiro 2</name>
+		<desc>Shikigami no Shiro II is a shoot&amp;apos;em up featuring 7 selectable characters. There are five levels of two stages each.</desc>
+		<releasedate>20030101T000000</releasedate>
+		<developer>Alfa System</developer>
+		<publisher>Taito</publisher>
+		<genre>Shoot&amp;apos;em Up / Shoot&amp;apos;em Up / Vertical</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./spkrbtl.zip</path>
+		<name>Spikers Battle</name>
+		<desc>Spikers Battle is the fourth installment to the Spikeout series. Putting an arena-styled competitive twist to the formula, Spikers Battle retains it&amp;apos;s 3D beat-&amp;apos;em-up gameplay but takes a more traditional verses fighting game approach.</desc>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Amusement Vision</developer>
+		<publisher>SEGA</publisher>
+		<genre>Beat&amp;apos;em Up / Fighting / Fighting / 3D</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./sprtjam.zip</path>
+		<name>Sports Jam</name>
+		<desc>Football, Baseball, Basketball, Hockey, Tennis, Soccer, Golf, and Cycling! You must master skills from each of these sports to take on competitors in your quest to earn the title of King of Sports! Each game features full 3D characters and background graphics detailing your accomplishments or defeats. Play well and you&amp;apos;ll learn what it feels like to be a champion in the greatest sports the world has to offer!</desc>
+		<releasedate>20000101T000000</releasedate>
+		<developer>Wow Entertainment</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Multisports / Sports / Compilation</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./ss2005.zip</path>
+		<name>Super Shanghai 2005</name>
+		<desc>Super Shanghai 2005 (c) 2005 Starfish, Inc.  - TECHNICAL -  Sega NAOMI hardware.  - TRIVIA -  Released in April 2005.  - PORTS -  * Consoles : Sony PlayStation 2 (2004, &amp;amp;quot;Starfish&amp;amp;quot;)  - SOURCES -  Game&amp;apos;s ROM.</desc>
+		<releasedate>20050101T000000</releasedate>
+		<developer>Starfish</developer>
+		<publisher>Starfish</publisher>
+		<genre>Mahjong / Asiatic board game</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./starseek.zip</path>
+		<name>Doki Doki Idol Star Seeker</name>
+		<desc>Idol Star Seeker is a minesweeper-style arcade game played on a field of hexagonal tiles. The objective is to mark all of the mines and remove all of the tiles within the time limit to reveal an image of a scantily clad girl. Every stage features a new background image to reveal, but if the stage is not completed in a timely manner the image changes to that of the sulking fully clothed model but the player still has a chance to complete the stage and continue the game. However if the timer runs completely out, then it is game over.</desc>
+		<releasedate>20010101T000000</releasedate>
+		<developer>G.Rev</developer>
+		<publisher>G-Rev</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./takoron.zip</path>
+		<name>Noukone Puzzle Takoron</name>
+		<desc>Noukone Puzzle Takoron is an arcade puzzle game released for Sega NAOMI arcade hardware. The game was released on the Wii as Octomania under another publisher.</desc>
+		<releasedate>20060101T000000</releasedate>
+		<developer>Compile Heart</developer>
+		<publisher>SEGA</publisher>
+		<genre>Puzzle</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./tetkiwam.zip</path>
+		<name>Tetris Kiwamemichi</name>
+		<desc>Tetris Kiwamemichi is a Tetris games made by Success, heavily influenced by Arika&amp;apos;s &amp;amp;quot;Tetris - The Grand Master&amp;amp;quot; series.</desc>
+		<releasedate>20040101T000000</releasedate>
+		<developer>Success</developer>
+		<publisher>Success</publisher>
+		<genre>Puzzle / Puzzle / Fall</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./trgheart.zip</path>
+		<name>Trigger Heart Exelica</name>
+		<desc>Trigger Heart Exelica is a shooter where, besides shooting, you can lock on to and capture enemy ships, and then use them as shields and/or throw them at other enemies.</desc>
+		<releasedate>20060101T000000</releasedate>
+		<developer>Warashi</developer>
+		<publisher>Warashi</publisher>
+		<genre>Shoot&amp;apos;em Up / Shoot&amp;apos;em Up / Vertical</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./trizeal.zip</path>
+		<name>Trizeal</name>
+		<desc>Trizeal is a vertical shoot&amp;apos;em up. Your spacecraft can be morphed into 3 models supporting different shooting types, including front missiles, homing rockets and wide shot. You will operate your ship with 3 action buttons: shoot, morph and bomb. A power up system allows you to boost your ship into 5 different levels.</desc>
+		<releasedate>20040101T000000</releasedate>
+		<developer>Triangle Service</developer>
+		<publisher>Taito</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./undefeat.zip</path>
+		<name>Under Defeat</name>
+		<desc>In Under Defeat, one or two players control a helicopter through five (generally) vertically scrolling stages. Each stage has a range of military themed enemies, including tanks, gunships and other helicopters, as well as an end of level boss. To encourage risky play for high reward, bosses are harder and yield more points when a player has fewer lives left. Once the player has completed the five stages, the game starts a second loop on stage 2-1, a mirrored version of stage 1-1 with an increased difficulty level and altered background. Once stage 2-5 has been completed, the game is over.</desc>
+		<releasedate>20050101T000000</releasedate>
+		<developer>G.Rev</developer>
+		<publisher>G-Rev</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./usagiym.zip</path>
+		<name>Usagi - Yamashiro Mahjong Hen</name>
+		<desc>The mahjong simulator lets players pick a partner and play two-on-two tag battles. The game stars the popular characters Usagi, Yujihyou, and many others.</desc>
+		<releasedate>20030101T000000</releasedate>
+		<developer>Warashi</developer>
+		<publisher>Warashi</publisher>
+		<genre>Asiatic board game / Mahjong</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./vathlete.zip</path>
+		<name>Virtua Athlete</name>
+		<desc>Virtua Athlete is a sport simulation.</desc>
+		<releasedate>20020101T000000</releasedate>
+		<developer>Hitmaker</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Multisports / Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./vtennis2.zip</path>
+		<name>Virtua Tennis 2 / Power Smash 2</name>
+		<desc>Virtua Tennis 2 (known as Power Smash 2 in Japan or as Sega Sports Tennis 2K2 in the United States) is a tennis simulation video game created by Sega&amp;apos;s in-house company Hitmaker in 2001 for the NAOMI arcade game board, for the Dreamcast. and PlayStation 2. A version was also made for the Game Boy Advance, simply called Virtua Tennis.
+In this game, the player steps into the shoes of 16 real players to compete in tennis matches against the CPU or other players. The game also offers the possibility of creating two players, a man and a woman, so that, by training and equipping them, they can win multiple tournaments until they reach the top of the tennis world.</desc>
+		<releasedate>20011123T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Tennis / Sports</genre>
+		<players>1-4</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./vtennisg.zip</path>
+		<name>Virtua Tennis / Power Smash</name>
+		<desc>A tennis game where the user can play as a number of real-life professional tennis players of the era competing in a number of real tournaments.At the time of release it was widely regarded as the most realistic tennis simulator ever produced, and received very positive reviews from critics.Virtua Tennis only includes male players, specifically those active in the game during the late 1990s. Female players were not introdced until Virtua Tennis 2.</desc>
+		<releasedate>20000101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Tennis / Sports</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./wsbbgd.zip</path>
+		<name>World Series Baseball / Super Major League</name>
+		<desc>World Series Baseball, called Super Major League in Japan, is a 2001 baseball game for the Sega NAOMI GD-ROM by Sega.</desc>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Wow Entertainment</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Baseball / Sports</genre>
+		<players>1-2</players>
+	</game>
+</gameList>

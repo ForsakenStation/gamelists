@@ -1,0 +1,641 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./280 Zzzap ~ Dodgem (USA).zip</path>
+		<name>280 Zzzap+dodgem</name>
+		<desc>The title was named after the US advertising campaign for the Datsun 280Z. Players can drive up to 200 miles per hour (320 km/h) while navigating a tricky road course at night. Players must watch out for treacherous turns, nasty competitors, and the ever-present time limit.
+It is one of the earliest games, if not the earliest, with authorized branding.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Racing, Driving</genre>
+	</game>
+	<game>
+		<path>./Amazing Maze ~ Tic-Tac-Toe (USA).zip</path>
+		<name>Amazing Maze+tic Tac Toe</name>
+		<desc>Two mind-boggling challenges! Amazing Maze is a race through a maze between you and the computer or another player. The maze is truly amazing because it changes every time you play. Select easy ones or hard ones to match any skill level. Tic-Tac-Toe is the traditional game with a diabolical twist. You get to play against the computer! 1 or 2 players.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Compilation</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Artillery Duel (USA) (Proto) (Alt).zip</path>
+		<name>Artillery Duel</name>
+		<desc>In this two player game each player controls an artillery gun set in a mountain landscape with the goal of destroying the other player. Players take turns firing at each other; on each turn you have a limited amount of time in which the barrel angle and powder level can be set in order to control the direction and distance of the shot. When deciding on your shot, you will need to take the current conditions into account, which includes wind speed/direction and any mountains that may get in your way. Successfully destroying your opponents gun will earn you a point, and the first player to reach the set number of points wins the game. There are multiple skill levels available which set the amount of time you have to make a shot.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Perkins Engineering</developer>
+		<publisher>Astrocade</publisher>
+		<genre>Strategy</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Artillery Duel (USA) (Proto).zip</path>
+		<name>Artillery Duel</name>
+		<desc>In this two player game each player controls an artillery gun set in a mountain landscape with the goal of destroying the other player. Players take turns firing at each other; on each turn you have a limited amount of time in which the barrel angle and powder level can be set in order to control the direction and distance of the shot. When deciding on your shot, you will need to take the current conditions into account, which includes wind speed/direction and any mountains that may get in your way. Successfully destroying your opponents gun will earn you a point, and the first player to reach the set number of points wins the game. There are multiple skill levels available which set the amount of time you have to make a shot.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Perkins Engineering</developer>
+		<publisher>Astrocade</publisher>
+		<genre>Strategy</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Astro Battle (USA).zip</path>
+		<name>Astro Battle</name>
+		<desc>Astro Battle 2009 (or sometimes just Astro Battle) is a Space Invaders clone published by Bally Manufacturing in 1978 for the Bally Astrocade arcade system. The aim is to defeat waves of aliens with a laser cannon and earn as many points as possible.[citation needed] Unlike Space Invaders, Astro Battle 2009 is in color</desc>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Bally Manufacturing</developer>
+		<publisher>Astrocade</publisher>
+		<genre>Shooter / Space Invaders Like / Shoot&amp;apos;em Up / Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Bally Black Box (USA).zip</path>
+		<name>Bally Black Box</name>
+		<desc>Find five balls hidden in the box by sending probes into the box and seeing where they come out. Like the Parker Brothers game but with full hand-control operation and screen feed-back (no notes to keep while playing).</desc>
+		<developer>Steve Walters</developer>
+	</game>
+	<game>
+		<path>./Bally Pin (USA).zip</path>
+		<name>Bally Pin</name>
+		<desc>Bally Pin is a pinball game featuring two different tables. The game is played with two joysticks, with one controlling the two left flippers and the other controlling the two to the right. The game can be played by up to four players who take turns until all player have used up all of their five balls. The aim is simply to get the highest score. The two tables are similar but with slightly different layouts and both feature six bumpers (lit or unlit), drop targets, upper kicker targets and a spinner. The ball is meant to react as a real ball would when struck by a flipper with the speed and angle of it being affected by where on the flipper it is hit.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Pinball</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Blackjack ~ Poker ~ Acey-Duecy (USA).zip</path>
+		<name>Blackjack+poker+acey-deucy</name>
+		<desc>Blackjack/Poker/Acey-Deucey is a game compilation, that features 3 card games. 
+Blackjack and Acey-Deucey can be played 1 or more players, while Poker doesn&amp;apos;t feature single-player.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Casino / Cards / Casino</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Blast Droids (USA).zip</path>
+		<name>Blast Droids</name>
+		<desc>Blast Droids has players flying a ship around a horizontal arena, firing at alien vessels while being careful to avoid shots that ricochet off of the walls.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Esoterica</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Bowling (USA) (Proto).zip</path>
+		<name>Bowling</name>
+		<desc>It&amp;apos;s like actually being at the alley. The game has all of the action and sounds of the real thing. Direct your ball with as much hook as you want. Make strikes, spares, but watch out for splits and gutter-balls! Keeps score according to official rules. Try your hand at a perfect game! Can be played alone or by up to 4 players.</desc>
+		<releasedate>19850101T000000</releasedate>
+		<publisher>Astrocade</publisher>
+		<genre>Sports / Bowling / Sports</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Candyman (USA).zip</path>
+		<name>Candyman</name>
+		<desc>This factory is in a mess since the two jokers have scattered life savers all over the floor. The Candy Man must eat them up as quickly as possible while avoiding the jokers.
+Be careful the jokers will get their buddies, the gremlins, to help them keep the life savers. Are you up to it? This game will give you all the enjoyment of it&amp;apos;s cousin of coin-up fame. With Blue Screen Bonus Scoe &amp;amp; Bonus Lives.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>L&amp;amp;M Software</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Chicken (USA).zip</path>
+		<name>Chicken</name>
+		<desc>Get your chickens across SIX LANES of traffic! Success allows the next weekday to come up (traffic gets worse). &amp;apos;GAME OVER&amp;apos; appears when player 1 has lost his last chicken, unless player 2 scores, then the game plays to the last chicken. When a player looses his last chicken it leaves a spot on the roadway. If another chicken touches this spot, he&amp;apos;s dead! The game goes from Sunday to Saturday then &amp;apos;Holiday&amp;apos; (after that, who knows).</desc>
+		<publisher>Bit Fiddlers</publisher>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Claim Jumper (USA).zip</path>
+		<name>Claim Jumpers</name>
+		<desc>Claim Jumper is a strategy game for the entire family. The goal of this game is to strategically place your lines on the board and claim as much area as you possibly can by closing in a square. Be careful not to let someone else grab your claim! Your claim marker will go in the box that you complete. This game can be played by one to four people, and if you wish you can even let &amp;amp;quot;Bally&amp;amp;quot; in on the fun. That&amp;apos;s a total of five players at one time.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>L&amp;amp;M Software</publisher>
+		<genre>Puzzle</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Clowns ~ Brickyard (USA).zip</path>
+		<name>Brickyard+clowns</name>
+		<desc>This cartridge consists of two games: Brickyard and Clowns. Both games can be played by one to four players.
+In Clowns you get points for popping balloons at the top of the screen. To reach them, you have to move a seesaw under a jumping clown. This will launch away the clown already standing on the seesaw, hopefully towards the balloons. 
+Brickyard is a clone of Breakout. It is almost identical to the original game but differs in that the ball moves in a trajectory and not in a straight path. The game can be played in four different difficulties that alters the speed of the ball as well as the size of the paddle.</desc>
+		<releasedate>19790101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Action</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Conan the Barbarian (USA) (Proto).zip</path>
+		<name>Conan The Barbarian</name>
+		<desc>Fearsome monsters give chase through a series of mazes as Conan, armed with his sword, battles them. Various levels allow you to play this adventure game with skills ranging from novice to professional. See how many monsters you can get.</desc>
+		<releasedate>19850101T000000</releasedate>
+		<publisher>Dave Carson Software</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Conan the Barbarian (USA).zip</path>
+		<name>Conan The Barbarian</name>
+		<desc>Fearsome monsters give chase through a series of mazes as Conan, armed with his sword, battles them. Various levels allow you to play this adventure game with skills ranging from novice to professional. See how many monsters you can get.</desc>
+		<releasedate>19850101T000000</releasedate>
+		<publisher>Dave Carson Software</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Cosmic Raider (USA).zip</path>
+		<name>Cosmic Raiders</name>
+		<desc>Cosmic Raiders is a side-scrolling shoot &amp;apos;em up similar to Defender. Like in that game the player&amp;apos;s space ship can move both left and right and there is also a radar showing the locations of enemies. The game takes place in the alien sector Larkin and the player&amp;apos;s objective is to defend a planet under attack while also collecting energy sources from an evil alien race called the Larkins. In every level four bombs are dropped along with a number of fighters to ensure the bombs reach the surface of the planet. The objective of the game is simply to clear all the enemies and get the highest score possible. For every two bombs destroyed an energy star that the player can collect will appear. By picking it up the player&amp;apos;s ship is energized with an invincible energy shield. Once all enemies have been cleared from one level the game moves on to the next.
+Before starting out it&amp;apos;s possible to choose the number of players (1-4), number of lives (1-9) and the intensity of the game (0-9). Level 0 is the easiest one and the only one where enemies do not get harder as the game goes on. Each player can have a different intensity level.</desc>
+		<releasedate>19821101T000000</releasedate>
+		<developer>Action Graphics</developer>
+		<publisher>Astrocade</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Cosmic Raiders (USA) (Proto) (Alt).zip</path>
+		<name>Cosmic Raiders</name>
+		<desc>Cosmic Raiders is a side-scrolling shoot &amp;apos;em up similar to Defender. Like in that game the player&amp;apos;s space ship can move both left and right and there is also a radar showing the locations of enemies. The game takes place in the alien sector Larkin and the player&amp;apos;s objective is to defend a planet under attack while also collecting energy sources from an evil alien race called the Larkins. In every level four bombs are dropped along with a number of fighters to ensure the bombs reach the surface of the planet. The objective of the game is simply to clear all the enemies and get the highest score possible. For every two bombs destroyed an energy star that the player can collect will appear. By picking it up the player&amp;apos;s ship is energized with an invincible energy shield. Once all enemies have been cleared from one level the game moves on to the next.
+Before starting out it&amp;apos;s possible to choose the number of players (1-4), number of lives (1-9) and the intensity of the game (0-9). Level 0 is the easiest one and the only one where enemies do not get harder as the game goes on. Each player can have a different intensity level.</desc>
+		<releasedate>19821101T000000</releasedate>
+		<developer>Action Graphics</developer>
+		<publisher>Astrocade</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Cosmic Raiders (USA) (Proto).zip</path>
+		<name>Cosmic Raiders</name>
+		<desc>Cosmic Raiders is a side-scrolling shoot &amp;apos;em up similar to Defender. Like in that game the player&amp;apos;s space ship can move both left and right and there is also a radar showing the locations of enemies. The game takes place in the alien sector Larkin and the player&amp;apos;s objective is to defend a planet under attack while also collecting energy sources from an evil alien race called the Larkins. In every level four bombs are dropped along with a number of fighters to ensure the bombs reach the surface of the planet. The objective of the game is simply to clear all the enemies and get the highest score possible. For every two bombs destroyed an energy star that the player can collect will appear. By picking it up the player&amp;apos;s ship is energized with an invincible energy shield. Once all enemies have been cleared from one level the game moves on to the next.
+Before starting out it&amp;apos;s possible to choose the number of players (1-4), number of lives (1-9) and the intensity of the game (0-9). Level 0 is the easiest one and the only one where enemies do not get harder as the game goes on. Each player can have a different intensity level.</desc>
+		<releasedate>19821101T000000</releasedate>
+		<developer>Action Graphics</developer>
+		<publisher>Astrocade</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Cosmic Raiders (v3.5) (USA) (Proto).zip</path>
+		<name>Cosmic Raiders</name>
+		<desc>Cosmic Raiders is a side-scrolling shoot &amp;apos;em up similar to Defender. Like in that game the player&amp;apos;s space ship can move both left and right and there is also a radar showing the locations of enemies. The game takes place in the alien sector Larkin and the player&amp;apos;s objective is to defend a planet under attack while also collecting energy sources from an evil alien race called the Larkins. In every level four bombs are dropped along with a number of fighters to ensure the bombs reach the surface of the planet. The objective of the game is simply to clear all the enemies and get the highest score possible. For every two bombs destroyed an energy star that the player can collect will appear. By picking it up the player&amp;apos;s ship is energized with an invincible energy shield. Once all enemies have been cleared from one level the game moves on to the next.
+Before starting out it&amp;apos;s possible to choose the number of players (1-4), number of lives (1-9) and the intensity of the game (0-9). Level 0 is the easiest one and the only one where enemies do not get harder as the game goes on. Each player can have a different intensity level.</desc>
+		<releasedate>19821101T000000</releasedate>
+		<developer>Action Graphics</developer>
+		<publisher>Astrocade</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Cosmic Raiders (v3.6) (USA) (Proto).zip</path>
+		<name>Cosmic Raiders</name>
+		<desc>Cosmic Raiders is a side-scrolling shoot &amp;apos;em up similar to Defender. Like in that game the player&amp;apos;s space ship can move both left and right and there is also a radar showing the locations of enemies. The game takes place in the alien sector Larkin and the player&amp;apos;s objective is to defend a planet under attack while also collecting energy sources from an evil alien race called the Larkins. In every level four bombs are dropped along with a number of fighters to ensure the bombs reach the surface of the planet. The objective of the game is simply to clear all the enemies and get the highest score possible. For every two bombs destroyed an energy star that the player can collect will appear. By picking it up the player&amp;apos;s ship is energized with an invincible energy shield. Once all enemies have been cleared from one level the game moves on to the next.
+Before starting out it&amp;apos;s possible to choose the number of players (1-4), number of lives (1-9) and the intensity of the game (0-9). Level 0 is the easiest one and the only one where enemies do not get harder as the game goes on. Each player can have a different intensity level.</desc>
+		<releasedate>19821101T000000</releasedate>
+		<developer>Action Graphics</developer>
+		<publisher>Astrocade</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Crazy Climber (USA).zip</path>
+		<name>Crazy Climber</name>
+		<desc>Apartment residents have been complaining to police about a &amp;amp;quot;Crazy Climber&amp;amp;quot; scaling their building. This climber crosses their windows, knocks things over and is a general nuisance. They also claim the climber has been barraged with flower pots, buckets of water, and baskets of fruit by a madman known only as the &amp;amp;quot;Mad Doctor.&amp;amp;quot;</desc>
+		<releasedate>20110101T000000</releasedate>
+		<developer>Riff Raff Games</developer>
+		<publisher>Riff Raff Games</publisher>
+		<genre>Platform</genre>
+	</game>
+	<game>
+		<path>./Dogpatch (USA).zip</path>
+		<name>Dog Patch</name>
+		<desc>A real down-home skeet shoot! The target spins through the air as you raise your shotgun and fire. Good shooting keeps the target bouncing between the players. An explosive 12-gauge juggling act builds a big score! Blast the target past your opponent to score points. Play long or short games and vary the number of targets. 1 or 2 players.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Fawn Dungeon (USA) (Proto) (1st Version).zip</path>
+		<name>Fawn Dungeon</name>
+		<desc>The player in this D&amp;amp;D-type game can wander around a randomly created maze, but there are no monsters. This appears to be an incomplete game as there is no objective or enemies.</desc>
+		<developer>Barry McCleave</developer>
+	</game>
+	<game>
+		<path>./Fawn Dungeon (USA) (Proto) (2nd Version).zip</path>
+		<name>Fawn Dungeon</name>
+		<desc>The player in this D&amp;amp;D-type game can wander around a randomly created maze, but there are no monsters. This appears to be an incomplete game as there is no objective or enemies.</desc>
+		<developer>Barry McCleave</developer>
+	</game>
+	<game>
+		<path>./Football (USA).zip</path>
+		<name>Football</name>
+		<desc>Complete a pass up the middle for a first down. Eight offensive play options including the end run, screen pass, long bomb, short or long passes up the middle and some elegant razzle dazzle. Offensive players have direct control of the cornerbacks. The computer controls the rest! Up to 4 players.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Sports</genre>
+	</game>
+	<game>
+		<path>./Galactic Invasion (USA).zip</path>
+		<name>Galactic Invasion</name>
+		<desc>Galactic Invasion is a port of the Namco arcade game Galaxian for the Bally Astrocade.
+Alien ships come at your missile launcher from every direction. They peel off from their formation singly or in groups of twos or threes. The more aliens you destroy, the more of their reinforcements attack. Each ship is piloted by a highly skilled captain capable of maneuvering with incredible agility. Realistic sounds add to the intensity. Up to 4 players.
+Aim your missiles at the alien ships and score points for each one you hit! The colorful invaders spin around and soar across the screen in an attempt to destroy your base.
+Excitement builds as they collide into (or bomb) one after another of your bases. Exploding several of their ships will make the aliens angry â€” they&amp;apos;ll attack you with greater speed and force than ever before.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Astrocade</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Gate Escape, The (USA).zip</path>
+		<name>Gate Escape, The</name>
+		<desc>Guide your character as you gather the small x&amp;apos;s from the screen. There are thirty two (4 rows of 8) in each level. You move your player up, down, left, right, and diagonal with the joystick. Move over an x to pick it up. Sounds easy, right? Wrong! There are eight characters whose only purpose in life is to do away with your five players! You will see a different one for each screen you complete.</desc>
+		<developer>Mike Peace</developer>
+		<publisher>WaveMakers</publisher>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Grand Prix ~ Demolition Derby (USA).zip</path>
+		<name>Grand Prix + Demolition Derby</name>
+		<desc>Grand Prix is a formula racing game played from a top down perspective. There are three different tracks that are all one screen in size. The controls simply involve accelerating and steering left and right with the aim of reaching the finish line first. The number of laps (1-99) and the difficulty level (pro or beginner) can be selected before a race. Pro differs in the speed of the cars.
+Demolition Derby is similar to Grand Prix but here the objective is to ram into the other cars until only one remains in the arena. Each car has a number of points (which is chosen by the players) and for each hit one point is lost. When a car reaches zero points it loses and cannot move any further.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Racing, Driving</genre>
+	</game>
+	<game>
+		<path>./Haunted House (USA) (Part 1).zip</path>
+		<name>Haunted House</name>
+		<desc>Haunted House is a very unusual game because it is made up of nine different loads, each of which is a separate BASIC program. This game must have been difficult to play from tape, but it&amp;apos;s easy to play from the separate digitally archived loads. I found that loading the nine BASIC programs onto my phone and loading them into the Astrocade from there worked great for this game.</desc>
+	</game>
+	<game>
+		<path>./Haunted House (USA) (Part 2).zip</path>
+		<name>Haunted House</name>
+		<desc>Haunted House is a very unusual game because it is made up of nine different loads, each of which is a separate BASIC program. This game must have been difficult to play from tape, but it&amp;apos;s easy to play from the separate digitally archived loads. I found that loading the nine BASIC programs onto my phone and loading them into the Astrocade from there worked great for this game.</desc>
+	</game>
+	<game>
+		<path>./Haunted House (USA) (Part 3).zip</path>
+		<name>Haunted House</name>
+		<desc>Haunted House is a very unusual game because it is made up of nine different loads, each of which is a separate BASIC program. This game must have been difficult to play from tape, but it&amp;apos;s easy to play from the separate digitally archived loads. I found that loading the nine BASIC programs onto my phone and loading them into the Astrocade from there worked great for this game.</desc>
+	</game>
+	<game>
+		<path>./Haunted House (USA) (Part 4).zip</path>
+		<name>Haunted House</name>
+		<desc>Haunted House is a very unusual game because it is made up of nine different loads, each of which is a separate BASIC program. This game must have been difficult to play from tape, but it&amp;apos;s easy to play from the separate digitally archived loads. I found that loading the nine BASIC programs onto my phone and loading them into the Astrocade from there worked great for this game.</desc>
+	</game>
+	<game>
+		<path>./Haunted House (USA) (Part 5).zip</path>
+		<name>Haunted House</name>
+		<desc>Haunted House is a very unusual game because it is made up of nine different loads, each of which is a separate BASIC program. This game must have been difficult to play from tape, but it&amp;apos;s easy to play from the separate digitally archived loads. I found that loading the nine BASIC programs onto my phone and loading them into the Astrocade from there worked great for this game.</desc>
+	</game>
+	<game>
+		<path>./Haunted House (USA) (Part 6).zip</path>
+		<name>Haunted House</name>
+		<desc>Haunted House is a very unusual game because it is made up of nine different loads, each of which is a separate BASIC program. This game must have been difficult to play from tape, but it&amp;apos;s easy to play from the separate digitally archived loads. I found that loading the nine BASIC programs onto my phone and loading them into the Astrocade from there worked great for this game.</desc>
+	</game>
+	<game>
+		<path>./Haunted House (USA) (Part 7).zip</path>
+		<name>Haunted House</name>
+		<desc>Haunted House is a very unusual game because it is made up of nine different loads, each of which is a separate BASIC program. This game must have been difficult to play from tape, but it&amp;apos;s easy to play from the separate digitally archived loads. I found that loading the nine BASIC programs onto my phone and loading them into the Astrocade from there worked great for this game.</desc>
+	</game>
+	<game>
+		<path>./Haunted House (USA) (Part 8).zip</path>
+		<name>Haunted House</name>
+		<desc>Haunted House is a very unusual game because it is made up of nine different loads, each of which is a separate BASIC program. This game must have been difficult to play from tape, but it&amp;apos;s easy to play from the separate digitally archived loads. I found that loading the nine BASIC programs onto my phone and loading them into the Astrocade from there worked great for this game.</desc>
+	</game>
+	<game>
+		<path>./Haunted House (USA) (Part 9).zip</path>
+		<name>Haunted House</name>
+		<desc>Haunted House is a very unusual game because it is made up of nine different loads, each of which is a separate BASIC program. This game must have been difficult to play from tape, but it&amp;apos;s easy to play from the separate digitally archived loads. I found that loading the nine BASIC programs onto my phone and loading them into the Astrocade from there worked great for this game.</desc>
+	</game>
+	<game>
+		<path>./Incredible Wizard, The (USA) (Proto) [b].zip</path>
+		<name>Incredible Wizard</name>
+		<desc>Wizard of Wor is an arcade shooter played from a top-down point of view.
+The Bally Astrocade release of the game was titled The Incredible Wizard. It had the game ref number 2017 as a suffix.
+The player controls a warrior who is trapped in a dungeon. The goal is to earn as many points as possible by shooting the numerous enemy creatures which wander about the maze like corridors. The creatures wander about at various speeds, may shoot darts at the player, and some even have the ability to disappear temporarily. At the bottom of the screen the player has a radar which can be used to locate creatures that are invisible.
+When the the player completes a maze, a Worluk sometimes appears. This creature moves rapidly and will only be on the screen momentarily. If the player destroys the creature before it escapes, the next dungeon will become a double score dungeon and all creatures will be worth twice as many points. Occasionally the Wizard of Wor himself may appear! He moves quickly and can teleport around the maze. If they destroy him, the player will earn a large amount of points.
+The game may be played by one player or two players simultaneously.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Astrocade</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Incredible Wizard, The (USA).zip</path>
+		<name>Incredible Wizard</name>
+		<desc>Wizard of Wor is an arcade shooter played from a top-down point of view.
+The Bally Astrocade release of the game was titled The Incredible Wizard. It had the game ref number 2017 as a suffix.
+The player controls a warrior who is trapped in a dungeon. The goal is to earn as many points as possible by shooting the numerous enemy creatures which wander about the maze like corridors. The creatures wander about at various speeds, may shoot darts at the player, and some even have the ability to disappear temporarily. At the bottom of the screen the player has a radar which can be used to locate creatures that are invisible.
+When the the player completes a maze, a Worluk sometimes appears. This creature moves rapidly and will only be on the screen momentarily. If the player destroys the creature before it escapes, the next dungeon will become a double score dungeon and all creatures will be worth twice as many points. Occasionally the Wizard of Wor himself may appear! He moves quickly and can teleport around the maze. If they destroy him, the player will earn a large amount of points.
+The game may be played by one player or two players simultaneously.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Astrocade</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Life (USA).zip</path>
+		<name>Life</name>
+		<desc>LIFE is a machine language program written by Jay Fenton to generate a universe of cellular objects on the TV Screen. The population of cells is changed in intervals called generations by a set of rules. These rules are to be applied simultaneously to every cell in the pattern. The application of the rules to every bit in the field constitutes a generation.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>New Image Software</publisher>
+		<genre>Simulation</genre>
+	</game>
+	<game>
+		<path>./Mazeman (USA) (Proto).zip</path>
+		<name>Mazeman</name>
+		<desc>You are captive in a maze of crazy, creepy ghosts. Its a spooky situation, and you can do one of two things: munch or be munched! Score as many points as possible, gobbling up everything in your path - including the ghosts with an appetite for YOU! Do your best to save your soul!</desc>
+		<releasedate>19840101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Mazeman (USA).zip</path>
+		<name>Mazeman</name>
+		<desc>You are captive in a maze of crazy, creepy ghosts. Its a spooky situation, and you can do one of two things: munch or be munched! Score as many points as possible, gobbling up everything in your path - including the ghosts with an appetite for YOU! Do your best to save your soul!</desc>
+		<releasedate>19840101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Ms. Candyman (USA).zip</path>
+		<name>Ms. Candyman</name>
+		<desc>Ms. Candyman must pick up all of the life savers as quickly as possible while avoiding contact with the Ghosts and Goblins. During the first half of a screen the Ghosts and Goblins will try to catch you. During the second half of a screen the Ghosts and Goblins will take up protective positions to keep you away from the life savers.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>L&amp;amp;M Software</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Muncher (USA).zip</path>
+		<name>Muncher</name>
+		<desc>You are captive in a maze of creepy ghosts. It&amp;apos;s a spooky situation, and you can do one of two things: munch or be munched. Score as many points as possible, gobbling up everything in your path - including the ghosts with an appetite for YOU! Do your best to save your soul.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Esoterica</developer>
+		<publisher>Bally</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./No-Die! (USA).zip</path>
+		<name>Muncher</name>
+		<desc>You are captive in a maze of creepy ghosts. It&amp;apos;s a spooky situation, and you can do one of two things: munch or be munched. Score as many points as possible, gobbling up everything in your path - including the ghosts with an appetite for YOU! Do your best to save your soul.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Esoterica</developer>
+		<publisher>Bally</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Pac-Man (USA) (Proto) (Alt).zip</path>
+		<name>Muncher</name>
+		<desc>You are captive in a maze of creepy ghosts. It&amp;apos;s a spooky situation, and you can do one of two things: munch or be munched. Score as many points as possible, gobbling up everything in your path - including the ghosts with an appetite for YOU! Do your best to save your soul.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Esoterica</developer>
+		<publisher>Bally</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Pac-Man (USA) (Proto).zip</path>
+		<name>Muncher</name>
+		<desc>You are captive in a maze of creepy ghosts. It&amp;apos;s a spooky situation, and you can do one of two things: munch or be munched. Score as many points as possible, gobbling up everything in your path - including the ghosts with an appetite for YOU! Do your best to save your soul.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Esoterica</developer>
+		<publisher>Bally</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Pacmaze (USA) (Proto).zip</path>
+		<name>Mazeman</name>
+		<desc>You are captive in a maze of crazy, creepy ghosts. Its a spooky situation, and you can do one of two things: munch or be munched! Score as many points as possible, gobbling up everything in your path - including the ghosts with an appetite for YOU! Do your best to save your soul!</desc>
+		<releasedate>19840101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Panzer Attack ~ Red Baron (USA).zip</path>
+		<name>Red Baron + Panzer Attack</name>
+		<desc>Red Baron is a dogfighting game played from a side perspective on a single screen. Both planes start rolling on the ground and have to lift before crashing into a barn. Once in the air the planes can be moved in all directions and it&amp;apos;s also possible to alter the speed. The aim is simply to get as many kills as possible before the time runs out. The time limit is chosen by the players before starting out.
+Panzer Attack is a tank game viewed from a top-down perspective. All player share the same single screen which has a few blockades for protections. The tanks can move in all directions and the aim of the game is simply to score points by destroying the other tanks. A battle ends when just one tank remains standing and the player with the highest score when all battle have been played wins. The number of battles can be chosen before starting out from 1-99.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Compilation</genre>
+	</game>
+	<game>
+		<path>./Pirate's Chase (USA).zip</path>
+		<name>Pirates Chase</name>
+		<desc>Yo ho ho and bottle of rum! race to scoop up as many gold doubloons as you can carry, but watch out! The pirates are on your tail! How much of the treasure can you collect before Long John Silver collects you! Score points for every doubloon and treasure chest you can steal from the pirate crew! A frantic, fast-paced gam, and the action never stop. 1or 2 players.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Astrocade</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Road Toad (USA).zip</path>
+		<name>Road Toad</name>
+		<desc>The old proverbial chicken may have crossed the road to get to the other side but the road toad has slightly different motives. In the tradition of Angels Camp you will prod the toad with the use of your joystick skillfully guiding him through several lanes of traffic that becomes increasingly congested. But watch out for the speed demon in lane 3. He often comes without warning and definitely does not break for toads.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Esoterica</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Sea Devil (USA).zip</path>
+		<name>Sea Devil</name>
+		<desc>You are the guardian of the 21st century undersea farm. Not only is this important to the survival of the people on earth but the company you work for have risked millions on this venture.
+Zardos, the evil king of a distant planet, needs this food for his-self and has sent android divers with other sea creatures to steal this food.
+You are provided with the under sea hi-tech, sub-surface cruiser. Sea Devil, equipped with the latest in sonar screens. You can spot targets at a great distance. As they come into range your laser makes quick work of the poachers and accumulate valuable sub credit points for yourself.
+Zardos personally is commanding a submarine which will fire cluster bombs to keep you at bay.
+Can you get Zardos in his sub? Hes worth 1000 points if you can.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>L&amp;amp;M Software</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Seawolf ~ Missile (USA) [b].zip</path>
+		<name>Seawolf + Missile</name>
+		<desc>Seawolf! From deep beneath the sea, you fire your torpedoes at the tankers, battleships and other targets. Your mission is to sink more enemy ships than any other sub in the wolf pack. Its a race against time and other subs in your own navy. Missile! Launch guided missiles against cargo planes, bombers and fighters! Two complete games. Hours of fun! 1 or 2 players.</desc>
+		<releasedate>19770101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Soccer (USA) (Proto) (Alt 2).zip</path>
+		<name>Soccer</name>
+		<desc>America&amp;apos;s fastest growing sport plays on your video screen. Dribble up field, pass to your teamate, shoot for the goal. Watch out for interceptions and blocking by the opposition. Up to 4 players.</desc>
+		<releasedate>19850101T000000</releasedate>
+		<publisher>ABC Hobbycraft</publisher>
+		<genre>Sports</genre>
+	</game>
+	<game>
+		<path>./Soccer (USA) (Proto) (Alt 3).zip</path>
+		<name>Soccer</name>
+		<desc>America&amp;apos;s fastest growing sport plays on your video screen. Dribble up field, pass to your teamate, shoot for the goal. Watch out for interceptions and blocking by the opposition. Up to 4 players.</desc>
+		<releasedate>19850101T000000</releasedate>
+		<publisher>ABC Hobbycraft</publisher>
+		<genre>Sports</genre>
+	</game>
+	<game>
+		<path>./Soccer (USA) (Proto) (Alt 4).zip</path>
+		<name>Soccer</name>
+		<desc>America&amp;apos;s fastest growing sport plays on your video screen. Dribble up field, pass to your teamate, shoot for the goal. Watch out for interceptions and blocking by the opposition. Up to 4 players.</desc>
+		<releasedate>19850101T000000</releasedate>
+		<publisher>ABC Hobbycraft</publisher>
+		<genre>Sports</genre>
+	</game>
+	<game>
+		<path>./Soccer (USA) (Proto) (Alt).zip</path>
+		<name>Soccer</name>
+		<desc>America&amp;apos;s fastest growing sport plays on your video screen. Dribble up field, pass to your teamate, shoot for the goal. Watch out for interceptions and blocking by the opposition. Up to 4 players.</desc>
+		<releasedate>19850101T000000</releasedate>
+		<publisher>ABC Hobbycraft</publisher>
+		<genre>Sports</genre>
+	</game>
+	<game>
+		<path>./Soccer (USA) (Proto).zip</path>
+		<name>Soccer</name>
+		<desc>America&amp;apos;s fastest growing sport plays on your video screen. Dribble up field, pass to your teamate, shoot for the goal. Watch out for interceptions and blocking by the opposition. Up to 4 players.</desc>
+		<releasedate>19850101T000000</releasedate>
+		<publisher>ABC Hobbycraft</publisher>
+		<genre>Sports</genre>
+	</game>
+	<game>
+		<path>./Soccer (USA).zip</path>
+		<name>Soccer</name>
+		<desc>America&amp;apos;s fastest growing sport plays on your video screen. Dribble up field, pass to your teamate, shoot for the goal. Watch out for interceptions and blocking by the opposition. Up to 4 players.</desc>
+		<releasedate>19850101T000000</releasedate>
+		<publisher>ABC Hobbycraft</publisher>
+		<genre>Sports</genre>
+	</game>
+	<game>
+		<path>./Solar Conqueror (USA) (Proto).zip</path>
+		<name>Solar Conqueror</name>
+		<desc>The game&amp;apos;s release date is 1982 on the game box and 1981 on the cartridge.
+Solar Conqueror is a top-down viewed shoot &amp;apos;em up with multidirectional shooting and movement similar to Asteroids or Robotron. The war hungry DEMENS are threatening to wipe out the player&amp;apos;s race with a radiation death ray and therefore the player has to conquer their solar systems.
+Each solar system consists of two or four planets and to conquer them all planets have to be defeated. In each screen a planet is located to the far right of the screen and from it various alien defenders will appear. To defeat the planet and move on to the next one the player has to kill all the enemies while avoiding getting hit by them. There are three different enemies: kamikaze combat ships, ground-to-air missiles and super fighting (killer) satellites. There are also asteroids floating around the planets that has to be avoided. Larger planets have stronger gravity which leads to the spaceship being harder control. The effect of the gravity increases as the ship gets closer to the planet.
+The game can be played by up to four players. Before starting out it&amp;apos;s possible to choose how many lives each player should have and at what levels they should start on, thereby handicapping more skilled players. Any contact with an enemy, a projectile or a planet leads to a lost life but a new one is given for each solar system conquered.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Astrocade</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Solar Conqueror (USA).zip</path>
+		<name>Solar Conqueror</name>
+		<desc>The game&amp;apos;s release date is 1982 on the game box and 1981 on the cartridge.
+Solar Conqueror is a top-down viewed shoot &amp;apos;em up with multidirectional shooting and movement similar to Asteroids or Robotron. The war hungry DEMENS are threatening to wipe out the player&amp;apos;s race with a radiation death ray and therefore the player has to conquer their solar systems.
+Each solar system consists of two or four planets and to conquer them all planets have to be defeated. In each screen a planet is located to the far right of the screen and from it various alien defenders will appear. To defeat the planet and move on to the next one the player has to kill all the enemies while avoiding getting hit by them. There are three different enemies: kamikaze combat ships, ground-to-air missiles and super fighting (killer) satellites. There are also asteroids floating around the planets that has to be avoided. Larger planets have stronger gravity which leads to the spaceship being harder control. The effect of the gravity increases as the ship gets closer to the planet.
+The game can be played by up to four players. Before starting out it&amp;apos;s possible to choose how many lives each player should have and at what levels they should start on, thereby handicapping more skilled players. Any contact with an enemy, a projectile or a planet leads to a lost life but a new one is given for each solar system conquered.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Astrocade</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Solar Conqueror (v2.8) (USA) (Proto).zip</path>
+		<name>Solar Conqueror</name>
+		<desc>The game&amp;apos;s release date is 1982 on the game box and 1981 on the cartridge.
+Solar Conqueror is a top-down viewed shoot &amp;apos;em up with multidirectional shooting and movement similar to Asteroids or Robotron. The war hungry DEMENS are threatening to wipe out the player&amp;apos;s race with a radiation death ray and therefore the player has to conquer their solar systems.
+Each solar system consists of two or four planets and to conquer them all planets have to be defeated. In each screen a planet is located to the far right of the screen and from it various alien defenders will appear. To defeat the planet and move on to the next one the player has to kill all the enemies while avoiding getting hit by them. There are three different enemies: kamikaze combat ships, ground-to-air missiles and super fighting (killer) satellites. There are also asteroids floating around the planets that has to be avoided. Larger planets have stronger gravity which leads to the spaceship being harder control. The effect of the gravity increases as the ship gets closer to the planet.
+The game can be played by up to four players. Before starting out it&amp;apos;s possible to choose how many lives each player should have and at what levels they should start on, thereby handicapping more skilled players. Any contact with an enemy, a projectile or a planet leads to a lost life but a new one is given for each solar system conquered.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Astrocade</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Solar Conqueror (v3.9) (USA) (Proto).zip</path>
+		<name>Solar Conqueror</name>
+		<desc>The game&amp;apos;s release date is 1982 on the game box and 1981 on the cartridge.
+Solar Conqueror is a top-down viewed shoot &amp;apos;em up with multidirectional shooting and movement similar to Asteroids or Robotron. The war hungry DEMENS are threatening to wipe out the player&amp;apos;s race with a radiation death ray and therefore the player has to conquer their solar systems.
+Each solar system consists of two or four planets and to conquer them all planets have to be defeated. In each screen a planet is located to the far right of the screen and from it various alien defenders will appear. To defeat the planet and move on to the next one the player has to kill all the enemies while avoiding getting hit by them. There are three different enemies: kamikaze combat ships, ground-to-air missiles and super fighting (killer) satellites. There are also asteroids floating around the planets that has to be avoided. Larger planets have stronger gravity which leads to the spaceship being harder control. The effect of the gravity increases as the ship gets closer to the planet.
+The game can be played by up to four players. Before starting out it&amp;apos;s possible to choose how many lives each player should have and at what levels they should start on, thereby handicapping more skilled players. Any contact with an enemy, a projectile or a planet leads to a lost life but a new one is given for each solar system conquered.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Astrocade</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Space Fortress (USA) (Proto).zip</path>
+		<name>Space Fortress</name>
+		<desc>Released on the Arcades as Space Zap and for the Bally Astrocade as Space Fortress.
+This is a fixed screen shoot &amp;apos;em up where the player is in control of a stationary laser base which is located in the middle of the screen. Alien space ships will appear from the four sides of the screen and launch space mines towards the laser base. The player&amp;apos;s task is simply to shoot them down before they reach and destroy the laser base.
+The game is controlled with five buttons: one for shooting and four for aiming, one for each direction. In addition to the mines and alien ships there are also attack satellites that orbit the laser base before attacking. The mines are worth 250 points, alien ships are worth 500 points and attack satellites are worth 2,000 points. The player starts out with three lives but earns a new one at 75,000, 150,000 and 300,000 points.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Astrocade</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Space Fortress (USA).zip</path>
+		<name>Space Fortress</name>
+		<desc>Released on the Arcades as Space Zap and for the Bally Astrocade as Space Fortress.
+This is a fixed screen shoot &amp;apos;em up where the player is in control of a stationary laser base which is located in the middle of the screen. Alien space ships will appear from the four sides of the screen and launch space mines towards the laser base. The player&amp;apos;s task is simply to shoot them down before they reach and destroy the laser base.
+The game is controlled with five buttons: one for shooting and four for aiming, one for each direction. In addition to the mines and alien ships there are also attack satellites that orbit the laser base before attacking. The mines are worth 250 points, alien ships are worth 500 points and attack satellites are worth 2,000 points. The player starts out with three lives but earns a new one at 75,000, 150,000 and 300,000 points.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Astrocade</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Space Invaders (USA) (Proto).zip</path>
+		<name>Astro Battle</name>
+		<desc>Astro Battle 2009 (or sometimes just Astro Battle) is a Space Invaders clone published by Bally Manufacturing in 1978 for the Bally Astrocade arcade system. The aim is to defeat waves of aliens with a laser cannon and earn as many points as possible.[citation needed] Unlike Space Invaders, Astro Battle 2009 is in color</desc>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Bally Manufacturing</developer>
+		<publisher>Astrocade</publisher>
+		<genre>Shooter / Space Invaders Like / Shoot&amp;apos;em Up / Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Space Invaders (USA).zip</path>
+		<name>Astro Battle</name>
+		<desc>Astro Battle 2009 (or sometimes just Astro Battle) is a Space Invaders clone published by Bally Manufacturing in 1978 for the Bally Astrocade arcade system. The aim is to defeat waves of aliens with a laser cannon and earn as many points as possible.[citation needed] Unlike Space Invaders, Astro Battle 2009 is in color</desc>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Bally Manufacturing</developer>
+		<publisher>Astrocade</publisher>
+		<genre>Shooter / Space Invaders Like / Shoot&amp;apos;em Up / Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Star Battle (USA) (Astrovision) [b].zip</path>
+		<name>Star Battle</name>
+		<desc>Star Battle is a space shooter based on the trench run sequence from the original Star Wars movie. The game is for one or two players and involves a battle between an X-Wing and a Tie Fighter, although since it doesn&amp;apos;t carry a license they are not called that. The X-Wing is controlled by player one while the Tie Fighter is controlled by player two or the computer. Before starting out a maximum score (1-999) is entered and the player that first reaches it wins the game. A single hit is enough to bring down the enemy ship and it is worth one point.
+The game is viewed from a third-person perspective with a pseudo 3D representation of the trench. The colour of the trench changes constantly to illustrate the forward motion of the fighters. By moving the joystick up or down the fighters accelerate or decelerate which means they move to the top of the screen and decreases in size or move to the bottom and get larger. If one moves closer to the camera the other gets further away and vice versa.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Star Battle (USA) (Bally).zip</path>
+		<name>Star Battle</name>
+		<desc>Star Battle is a space shooter based on the trench run sequence from the original Star Wars movie. The game is for one or two players and involves a battle between an X-Wing and a Tie Fighter, although since it doesn&amp;apos;t carry a license they are not called that. The X-Wing is controlled by player one while the Tie Fighter is controlled by player two or the computer. Before starting out a maximum score (1-999) is entered and the player that first reaches it wins the game. A single hit is enough to bring down the enemy ship and it is worth one point.
+The game is viewed from a third-person perspective with a pseudo 3D representation of the trench. The colour of the trench changes constantly to illustrate the forward motion of the fighters. By moving the joystick up or down the fighters accelerate or decelerate which means they move to the top of the screen and decreases in size or move to the bottom and get larger. If one moves closer to the camera the other gets further away and vice versa.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Stweek (USA).zip</path>
+		<name>ZZZ(notgame):Stweek</name>
+	</game>
+	<game>
+		<path>./Super Slope (USA).zip</path>
+		<name>Super Slope</name>
+		<desc>They called him Super Skier though he&amp;apos;d never had a lesson... And now you take up where he left off. Super Slope is a super skiing program from Eosterica. No experience necessary.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Esoterica</publisher>
+		<genre>Sports</genre>
+	</game>
+	<game>
+		<path>./Tornado Baseball ~ Tennis ~ Hockey ~ Handball (USA).zip</path>
+		<name>Tornado Baseball / Tennis / Hockey / Handball</name>
+		<desc>A combination of four different sports games, the four-in-one cartridge involves largely Pong-style Hockey, Tennis, and Handball, as well as uniquely organized Baseball game, for two players.</desc>
+		<releasedate>19770101T000000</releasedate>
+		<developer>Bally</developer>
+		<publisher>Bally</publisher>
+		<genre>Sports / Multisports / Sports</genre>
+		<rating>0.65</rating>
+	</game>
+	<game>
+		<path>./War (USA).zip</path>
+		<name>War</name>
+		<desc>This is similar to the Warlords arcade game by Atari. Up to four players can play against each other, or a lesser number against each other and the machine.</desc>
+		<releasedate>20070101T000000</releasedate>
+		<developer>Riff Raff Games</developer>
+		<publisher>Riff Raff Games</publisher>
+		<genre>Action</genre>
+	</game>
+</gameList>

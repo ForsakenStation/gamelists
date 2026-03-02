@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./bbust2.zip</path>
+		<name>Beast Busters 2nd Nightmare</name>
+		<desc>A great sequel to the original game an once again city has been invaded by the undead, the players must shoot using machine guns or bombs to fight against an entire host of monsters including zombies, mutants and other creepy creatures in this frantic first person shooter! Featuring nice graphics in 3D and excellent sounds.
+The plot is set in 2009 at the A.D. Tokyo Bay&amp;apos;s floating city, &amp;amp;quot;New Tokyo Port Town.&amp;amp;quot; Within the international specialized pathologies hospital (ISPH) rising from a corner of the city, an outbreak of an unknown virus severs contact with the outer world... authorities, carefully monitoring the situation, dispatch two marine commandos to investigate and &amp;amp;quot;expedite&amp;amp;quot; the matter. Yet what horror they will witness is...?</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Shooter</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./buriki.zip</path>
+		<name>Buriki One</name>
+		<desc>A 3-D fighting game. Choose one of 11 different fighters from around the world, each with their own unique fighting style, and compete in the world grappling tournament. Use throws, or various punches and kicks to knock your opponent out, or win by decision.
+The Control system is of special interest as the buttons are used for movement and the joystick is used to attack.</desc>
+		<releasedate>19990101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./fatfurwa.zip</path>
+		<name>Fatal Fury - Wild Ambition</name>
+		<desc>Fatal Fury: Wild Ambition re-tells the story of Terry and Andy Bogard&amp;apos;s fight to avenge their father&amp;apos;s death at the hands of Geese Howard with the use of a fully polygonal engine. The game is a 3D one-on-one fighting game that uses the standard Fatal Fury control scheme under a brand new 3D arena. Choose from a selection of classic Fatal Fury characters that includes 2 all-new characters, plus 2 secret guest stars.
+Game modes include arcade, vs, and story mode, which adds pre-rendered CGI cutscenes between certain fights.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./hng64.zip</path>
+		<name>ZZZ(notgame):#bios</name>
+		<desc>A cartridge-based arcade system board. The MVS stands for Multi Video System, and as its name suggest, offers owners the ability to put up to six different arcade titles into a single cabinet, a key economic consideration for operators with limited floorspace. With its games stored on self-contained cartridges, a game cabinet can be exchanged for a different game title by swapping the game&amp;apos;s ROM-cartridge and cabinet artwork.</desc>
+		<releasedate>19900101T000000</releasedate>
+		<publisher>SNK</publisher>
+		<genre>Various / System / Various</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./roadedge.zip</path>
+		<name>Roads Edge</name>
+		<desc>An exciting racing game up to four players linkable, featuring four challenging courses and four SUV cars to choose, different camera angles and for selectable soundtracks make this game a fun ride. The internal vibration inside the seat is a nice addition to the driving experience.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Racing TPV / Racing, Driving</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./sams64.zip</path>
+		<name>Samurai Shodown 64 / Samurai Spirits 64</name>
+		<desc>Samurai Shodown 64 is a versus fighting game, the first in the series to use fully 3D modelled graphics instead of 2D sprites.
+There are 11 selectable characters each with their own background stage. Players can move in any direction and the backgrounds have multiple levels. It is possible to knock opponents through walls or floors into a different section of stage, for example from the deck of a ship onto the docks. Opponents can also be knocked out of the ring, resulting in a &amp;amp;quot;ring out&amp;amp;quot; victory.
+</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./sams64_2.zip</path>
+		<name>Samurai Shodown 64 - Warriors Rage</name>
+		<desc>Samurai Shodown 64: Warriors Rage is a 3D versus fighting game and it is the sequel to the original Samurai Shodown 64.
+There are 13 selectable characters each with their own background stage. Win two rounds to win the match and move onto the next opponent. Each character has a life bar and also a &amp;amp;quot;stamina bar&amp;amp;quot; which slowly fills up while fighting. Once it reaches a maximum a flame appears and the fighter has the ability to execute super moves.
+The fighters are fully 3D modelled but the backgrounds still consist of 2D sprite illustrations. Throughout the game Japanese calligraphy characters and writings are used.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./xrally.zip</path>
+		<name>Xtreme Rally</name>
+		<desc>A 3-D driving game where you are in a race to the finish line against other drivers. After a race you get ranked by how long it took you to finish the race. You also get ranked if you did not finish.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>SNK</developer>
+		<publisher>SNK</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1</players>
+	</game>
+</gameList>

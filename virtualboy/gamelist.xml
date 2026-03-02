@@ -1,0 +1,797 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./- Aftermarket -/3-D BattleSnake (World) (Aftermarket) (Unl).zip</path>
+		<name>3-D Battlesnake</name>
+		<desc>A 2 player Snake game, one of the first two ever homebrews (besides Tic Tac Toe) that supported the Link Cable.</desc>
+		<releasedate>20030101T000000</releasedate>
+		<developer>DogP</developer>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/3D Crosswords (World) (Emulator Version) (Aftermarket) (Unl).zip</path>
+		<name>3D Crosswords</name>
+		<desc>Do you love to do crosswords? Well, now you can do crosswords in 3D on your Virtual Boy! This great new homebrew game allows you to enjoy three-dimensional crosswords, providing a unique and challenging gaming experience.</desc>
+		<releasedate>20140101T000000</releasedate>
+		<developer>VirtualChris</developer>
+		<publisher>Planet Virtual Boy</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/3D Crosswords (World) (Hardware Version) (Aftermarket) (Unl).zip</path>
+		<name>3D Crosswords</name>
+		<desc>Do you love to do crosswords? Well, now you can do crosswords in 3D on your Virtual Boy! This great new homebrew game allows you to enjoy three-dimensional crosswords, providing a unique and challenging gaming experience.</desc>
+		<releasedate>20140101T000000</releasedate>
+		<developer>VirtualChris</developer>
+		<publisher>Planet Virtual Boy</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Bad Apple (World) (Demo) (Emulator Version) (Aftermarket) (Unl).zip</path>
+		<name>ZZZ(notgame):Bad Apple</name>
+		<desc>Bad Apple!! is a musical track from Lotus Land Story, one of the games in the Touhou Project series. A remix with vocals was produced, and a shadow art music video was made for that remix. The video has since gained popularity as a sort of audio/video test case for retro computers, and this is its appearance on Virtual Boy.nnnnThis production contains the entire three and a half minute song and music video, presented at the full frame rate of the original. It is unusual for Virtual Boy homebrew in that it occupies 16 MB, which is the maximum size for cartridge memory without supplemental mapping circuitry.nnnnTo aid in viewing this demo without the needed kit to run it on the hardware, a slightly modified version has been provided that targets the Mednafen emulator. The audio timing is slightly different between the hardware and Mednafen, so select the version that matches the way you choose to experience it.</desc>
+		<developer>Guy Perfect</developer>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Bad Apple (World) (Demo) (Hardware Version) (Aftermarket) (Unl).zip</path>
+		<name>ZZZ(notgame):Bad Apple</name>
+		<desc>Bad Apple!! is a musical track from Lotus Land Story, one of the games in the Touhou Project series. A remix with vocals was produced, and a shadow art music video was made for that remix. The video has since gained popularity as a sort of audio/video test case for retro computers, and this is its appearance on Virtual Boy.nnnnThis production contains the entire three and a half minute song and music video, presented at the full frame rate of the original. It is unusual for Virtual Boy homebrew in that it occupies 16 MB, which is the maximum size for cartridge memory without supplemental mapping circuitry.nnnnTo aid in viewing this demo without the needed kit to run it on the hardware, a slightly modified version has been provided that targets the Mednafen emulator. The audio timing is slightly different between the hardware and Mednafen, so select the version that matches the way you choose to experience it.</desc>
+		<developer>Guy Perfect</developer>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Ballface (World) (Demo) (Aftermarket) (Unl).zip</path>
+		<name>Ballface</name>
+		<desc>“Ballface” is a direct clone of the known prototype of Faceball. It was not built with the actual ROM in hand, but using detailed descriptions provided by an individual called Mr. G prior to the ROM of Faceball getting released.</desc>
+		<releasedate>20130106T000000</releasedate>
+		<developer>DanB</developer>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/BLOX (World) (v1.0) (Aftermarket) (Unl).zip</path>
+		<name>Blox</name>
+		<desc>Blox was created by KR155E and are based off of the 1982 arcade game Sokobon, and the 1990 Game Boy game Boxxle. You move boxes around a board until they cover a tile that has a target on it. Once all the boxes are on a target you move on to the next level. Although it&amp;apos;s a simple concept, like many good games, it gets harder as you progress. The length of the game depends on what difficulty you have the game set on.</desc>
+		<releasedate>20031016T000000</releasedate>
+		<publisher>Planet Virtual Boy</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./- Aftermarket -/BLOX (World) (v1.1) (Aftermarket) (Unl).zip</path>
+		<name>Blox</name>
+		<desc>Blox was created by KR155E and are based off of the 1982 arcade game Sokobon, and the 1990 Game Boy game Boxxle. You move boxes around a board until they cover a tile that has a target on it. Once all the boxes are on a target you move on to the next level. Although it&amp;apos;s a simple concept, like many good games, it gets harder as you progress. The length of the game depends on what difficulty you have the game set on.</desc>
+		<releasedate>20031016T000000</releasedate>
+		<publisher>Planet Virtual Boy</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./- Aftermarket -/BLOX 2 (World) (En,Fr,De,Es,It,Sv,Fi,Cs,Sl) (Aftermarket) (Unl).zip</path>
+		<name>Blox 2</name>
+		<desc>BLOX 2 contains many new features, levels, languages and graphical updates compared to its predecessor. With over 1800 levels, BLOX 2 is one of the largest Virtual Boy homebrews. The levels from the original game are also available by entering a cheat code. BLOX 2 also includes “Multiblox” levels where two players work together to solve a level, each controlled by one of the directional pads.</desc>
+		<releasedate>20080915T000000</releasedate>
+		<developer>KR155E</developer>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Capitan Sevilla 2 (World) (Es) (Aftermarket) (Unl).zip</path>
+		<name>Capitan Sevilla 2</name>
+		<desc>Capitan Sevilla 2 is a port of the Action game Capitan Sevilla published on ZX Spectrum in 1988.</desc>
+		<releasedate>20101031T000000</releasedate>
+		<developer>Hi Score</developer>
+		<publisher>PVB Coding Competition 2010</publisher>
+		<genre>Action / Adventure / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Capitan Sevilla 3D (World) (En,De,Es) (Demo) (Aftermarket) (Unl).zip</path>
+		<name>Capitan Sevilla 3D</name>
+		<desc>Capitán Sevilla 3D is a remake of Capitán Sevilla 2, which in turn is a tribute and sequel to Hi-Score&amp;apos;s and Dinamic Software&amp;apos;s Capitán Sevilla for Amstrad CPC, ZX Spectrum and MSX from 1988. It&amp;apos;s a humorous side-scrolling action platformer where you jump and shoot your way through a total of 4 areas.
+The original game demo by Rubén Garcerá Soto won 2nd prize in the PVB Coding Competition 2010. In 2018, under the new name “Capitán Sevilla 3D”, the game has been rebuilt from the ground up in VUEngine by the VUEngine team. Since the original game demo was 2D-only, all the environments have been remastered in 3D. A demo has been made available to backers of the VUEngine Patreon campaign. It contained the first three (out of four) areas and was fully playable from start to finish.</desc>
+		<releasedate>20180101T000000</releasedate>
+		<developer>Jorgeche</developer>
+		<publisher>VUEngine</publisher>
+		<genre>Platform / Run &amp;amp; Jump Scrolling / Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Elevated Speed (World) (High Resolution Version) (Aftermarket) (Unl).zip</path>
+		<name>Elevated Speed</name>
+		<desc>The year is 2017. While EM vehicles have been available to the wealthy for decades, a “misplaced” shipment of military-grade EMV components has fallen into the hands of the speed gangs of San Angeles.
+A new era of racing has dawned.
+Strap yourself into the cockpit of a futuristic racing machine and step on the boost! Elevated Speed takes you to the neon-lit future of 2017 to prove yourself to be the fastest EMV driver on Earth… and beyond!</desc>
+		<releasedate>20210101T000000</releasedate>
+		<developer>PizzaRollsRoyce</developer>
+		<publisher>Planet Virtual Boy</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Elevated Speed (World) (Low Resolution Version) (Aftermarket) (Unl).zip</path>
+		<name>Elevated Speed</name>
+		<desc>The year is 2017. While EM vehicles have been available to the wealthy for decades, a “misplaced” shipment of military-grade EMV components has fallen into the hands of the speed gangs of San Angeles.
+A new era of racing has dawned.
+Strap yourself into the cockpit of a futuristic racing machine and step on the boost! Elevated Speed takes you to the neon-lit future of 2017 to prove yourself to be the fastest EMV driver on Earth… and beyond!</desc>
+		<releasedate>20210101T000000</releasedate>
+		<developer>PizzaRollsRoyce</developer>
+		<publisher>Planet Virtual Boy</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Fishbone (World) (Aftermarket) (Unl).zip</path>
+		<name>Fishbone</name>
+		<desc>Big fish eat small fish! In Fishbone you play as a fish called Bubbles and go for Highscores in a total of 4 levels by eating as many smaller fish as you can, while avoiding the ones bigger than you, bombs and other harmful things.
+</desc>
+		<releasedate>20121104T000000</releasedate>
+		<developer>ThunderStruck</developer>
+		<publisher>ThunderStruck</publisher>
+		<genre>Action / Adventure / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Fishbone (World) (Demo 1) (Aftermarket) (Unl).zip</path>
+		<name>Fishbone</name>
+		<desc>Big fish eat small fish! In Fishbone you play as a fish called Bubbles and go for Highscores in a total of 4 levels by eating as many smaller fish as you can, while avoiding the ones bigger than you, bombs and other harmful things.
+</desc>
+		<releasedate>20121104T000000</releasedate>
+		<developer>ThunderStruck</developer>
+		<publisher>ThunderStruck</publisher>
+		<genre>Action / Adventure / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Fishbone (World) (Demo 2) (Aftermarket) (Unl).zip</path>
+		<name>Fishbone</name>
+		<desc>Big fish eat small fish! In Fishbone you play as a fish called Bubbles and go for Highscores in a total of 4 levels by eating as many smaller fish as you can, while avoiding the ones bigger than you, bombs and other harmful things.
+</desc>
+		<releasedate>20121104T000000</releasedate>
+		<developer>ThunderStruck</developer>
+		<publisher>ThunderStruck</publisher>
+		<genre>Action / Adventure / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Fishbone (World) (Demo 3) (Aftermarket) (Unl).zip</path>
+		<name>Fishbone</name>
+		<desc>Big fish eat small fish! In Fishbone you play as a fish called Bubbles and go for Highscores in a total of 4 levels by eating as many smaller fish as you can, while avoiding the ones bigger than you, bombs and other harmful things.
+</desc>
+		<releasedate>20121104T000000</releasedate>
+		<developer>ThunderStruck</developer>
+		<publisher>ThunderStruck</publisher>
+		<genre>Action / Adventure / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Formula V (World) (Demo) (Emulator Version) (Aftermarket) (Unl).zip</path>
+		<name>Formula V</name>
+		<desc>Formula V is a fast, futuristic top-down racing game, think F-Zero meets Micro Machines. It is about a high velocity racing series featuring spaceship-like, hovering racers that succeeded today&amp;apos;s “Formula” racing series, like “Formula 1”. The game is currently being developed by Team VUEngine, funded through their Patreon campaign. Regular work-in-progress demos are available for backers of the campaign and there&amp;apos;s a recent public demo as well.</desc>
+		<releasedate>20220101T000000</releasedate>
+		<developer>Jorgeche</developer>
+		<publisher>KR155E</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Formula V (World) (Demo) (Hardware Version) (Aftermarket) (Unl).zip</path>
+		<name>Formula V</name>
+		<desc>Formula V is a fast, futuristic top-down racing game, think F-Zero meets Micro Machines. It is about a high velocity racing series featuring spaceship-like, hovering racers that succeeded today&amp;apos;s “Formula” racing series, like “Formula 1”. The game is currently being developed by Team VUEngine, funded through their Patreon campaign. Regular work-in-progress demos are available for backers of the campaign and there&amp;apos;s a recent public demo as well.</desc>
+		<releasedate>20220101T000000</releasedate>
+		<developer>Jorgeche</developer>
+		<publisher>KR155E</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Hamburgers En Route to Switzerland (World) (Aftermarket) (Unl).zip</path>
+		<name>Hamburgers En Route to Switzerland</name>
+		<desc>&amp;amp;quot;Hamburgers En Route To Switzerland&amp;amp;quot; is a side-scrolling Shoot&amp;apos;em Up, where you play as a flying hamburger.
+you control zybort, the burger scout, as the front of the burger flock heading towards switzerland. along the migration path are vicious milkshakes to shoot and horrible onion rings to avoid. can zybort lead the burgers to the lovely land of switzer? take that controller in your hands and find out!</desc>
+		<releasedate>20201022T000000</releasedate>
+		<developer>VirtualChris</developer>
+		<genre>Platform / Shooter Scrolling / Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Hamburgers En Route to Switzerland (World) (Demo 1) (Aftermarket) (Unl).zip</path>
+		<name>Hamburgers En Route to Switzerland</name>
+		<desc>&amp;amp;quot;Hamburgers En Route To Switzerland&amp;amp;quot; is a side-scrolling Shoot&amp;apos;em Up, where you play as a flying hamburger.
+you control zybort, the burger scout, as the front of the burger flock heading towards switzerland. along the migration path are vicious milkshakes to shoot and horrible onion rings to avoid. can zybort lead the burgers to the lovely land of switzer? take that controller in your hands and find out!</desc>
+		<releasedate>20201022T000000</releasedate>
+		<developer>VirtualChris</developer>
+		<genre>Platform / Shooter Scrolling / Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Hamburgers En Route to Switzerland (World) (Demo 2) (Aftermarket) (Unl).zip</path>
+		<name>Hamburgers En Route to Switzerland</name>
+		<desc>&amp;amp;quot;Hamburgers En Route To Switzerland&amp;amp;quot; is a side-scrolling Shoot&amp;apos;em Up, where you play as a flying hamburger.
+you control zybort, the burger scout, as the front of the burger flock heading towards switzerland. along the migration path are vicious milkshakes to shoot and horrible onion rings to avoid. can zybort lead the burgers to the lovely land of switzer? take that controller in your hands and find out!</desc>
+		<releasedate>20201022T000000</releasedate>
+		<developer>VirtualChris</developer>
+		<genre>Platform / Shooter Scrolling / Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Hyper Fighting (World) (Aftermarket) (Unl).zip</path>
+		<name>Hyper Fighting</name>
+		<desc>Port of Street Fighter 2 on Virtualboy. You can play only with Ryu and against Dhalsim, Ryu, Chun Li and Guile.</desc>
+		<releasedate>20130828T000000</releasedate>
+		<developer>M.K., Mr. Anon</developer>
+		<publisher>virtual-boy.com</publisher>
+		<genre>Fighting</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Hyper Fighting (World) (Beta) (Aftermarket) (Unl).zip</path>
+		<name>Hyper Fighting</name>
+		<desc>Port of Street Fighter 2 on Virtualboy. You can play only with Ryu and against Dhalsim, Ryu, Chun Li and Guile.</desc>
+		<releasedate>20130828T000000</releasedate>
+		<developer>M.K., Mr. Anon</developer>
+		<publisher>virtual-boy.com</publisher>
+		<genre>Fighting</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Insecticide (World) (Aftermarket) (Unl).zip</path>
+		<name>Insecticide</name>
+		<desc>It&amp;apos;s easy to kill a bug, but how about when you&amp;apos;re a bug yourself? Strap yourself into a bug&amp;apos;s shoes (wait, bugs don&amp;apos;t wear shoes, but you know what I mean) and fight to the death. Are you strong enough to perform insecticide?</desc>
+		<releasedate>20170801T000000</releasedate>
+		<developer>VirtualChris</developer>
+		<genre>Fighting</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Mario Combat (World) (Aftermarket) (Unl).zip</path>
+		<name>Mario Combat</name>
+		<desc>First person Mario shooting game.</desc>
+		<releasedate>20140101T000000</releasedate>
+		<developer>ThunderStruck</developer>
+		<publisher>Planet Virtual Boy</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Mario Kart - Virtual Cup (World) (Aftermarket) (Unl).zip</path>
+		<name>Mario Kart Virtual Cup</name>
+		<desc>homebrew of the famous karting game with Mario as hero.</desc>
+		<releasedate>20080930T000000</releasedate>
+		<developer>DogP</developer>
+		<publisher>DogP</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Mario VB (World) (Aftermarket) (Unl).zip</path>
+		<name>Mario Vb</name>
+		<desc>VB Mario Land, also known as Mario Adventure, is a canceled Mario game that was originally going to be released for the Virtual Boy. A single-level playable demo was unveiled at the Winter Consumer Electronics Show 1995 in Las Vegas.
+The game was to be a two-dimensional side-scrolling game that would also use three-dimensional perspectives, such moving between the background and foreground of the level. It would star Mario as the main character, using classic Super Mario Bros.-style elements such as Warp Pipes, Koopa Troopas and ? Blocks. Although VB Mario Land&amp;apos;s story was not revealed, a large Wario-like figure which functioned similar to a Thwomp was seen in the playable demo. In certain areas, an overhead view was displayed, much like the The Legend of Zelda series of games. The first level ends at the Goal Pole, and Mario can be seen entering a Castle.
+A three-dimensional version of Mario Bros. was mentioned to be implemented into VB Mario Land as a minigame, though this was later released as a separate game titled Mario Clash.</desc>
+		<releasedate>20080908T000000</releasedate>
+		<developer>Jorgeche</developer>
+		<genre>Platform</genre>
+		<players>1</players>
+		<rating>0.9</rating>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Null Pointer Mockup (World) (Demo) (Aftermarket) (Unl).zip</path>
+		<name>ZZZ(notgame):Null Pointer Mockup</name>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Red Square (World) (Aftermarket) (Unl).zip</path>
+		<name>Red Square</name>
+		<desc>Red Square is a Yume Nikki Fan Game for the Nintendo Virtual Boy, created in 6 weeks for the 2019 Dream Diary Jam.
+It is written entirely in NEC V810 assembly, with programming by Kresna and graphics by Nyrator.
+Play as Nina and explore her dreams, collecting various effects along the way. Once all 4 effects have been collected the ending becomes available.</desc>
+		<releasedate>20190101T000000</releasedate>
+		<developer>Kresna</developer>
+		<genre>Adventure</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Snatcher (World) (Demo) (Aftermarket) (Unl).zip</path>
+		<name>Snatcher</name>
+		<desc>Snatcher is set in the futuristic Neo Kobe City, a city of madness and decadence. The year is 2047. Mankind is facing its gravest crisis. A mysterious bio-roid life form has appeared. Its true nature and purpose are unknown. Is it some country&amp;apos;s secret weapon, or an alien from another world? They appear in the winter, killing people and taking their place in society. They wear artificial skin and can sweat and even bleed. 
+A new police force, specifically trained to fight the Snatchers, has been formed. They are JUNKERs. Every time you encounter someone, a difficult question must be asked ? is it a person or a snatcher?
+The player takes control of Gillian Seed, one of the JUNKERs. The gameplay largely follows the structure of a Japanese-style adventure. The player uses a menu-driven interface to execute commands, which include moving between locations and interacting with the environment.</desc>
+		<releasedate>20150415T000000</releasedate>
+		<developer>Hideo Kojima</developer>
+		<genre>Adventure</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Snowball Wars (World) (Demo 1) (Aftermarket) (Unl).zip</path>
+		<name>Snowball Wars</name>
+		<desc>This is war!
+Use your snowball cannon and blast your enemy! They will try to dodge your attacks, but you must take them out! Choose your opponent... and declare war!
+5 different opponents to choose from.</desc>
+		<releasedate>20070726T000000</releasedate>
+		<developer>Jorgeche</developer>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Snowball Wars (World) (Demo 2) (Aftermarket) (Unl).zip</path>
+		<name>Snowball Wars</name>
+		<desc>This is war!
+Use your snowball cannon and blast your enemy! They will try to dodge your attacks, but you must take them out! Choose your opponent... and declare war!
+5 different opponents to choose from.</desc>
+		<releasedate>20070726T000000</releasedate>
+		<developer>Jorgeche</developer>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Snowball Wars (World) (Demo 3) (Aftermarket) (Unl).zip</path>
+		<name>Snowball Wars</name>
+		<desc>This is war!
+Use your snowball cannon and blast your enemy! They will try to dodge your attacks, but you must take them out! Choose your opponent... and declare war!
+5 different opponents to choose from.</desc>
+		<releasedate>20070726T000000</releasedate>
+		<developer>Jorgeche</developer>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Soviet Union 2010 (World) (v1.0) (Aftermarket) (Unl).zip</path>
+		<name>Soviet Union 2010</name>
+		<desc>Some scientists from Vladivostok have invented a time machine and used it to go to back to the 1960s, the time of the Space Race between the USSR and USA.
+It worked, but on return to 2010, a malfunction sent them to a parallel universe where the Cold War is still going on.
+You&amp;apos;re one of the members of the Red Army. Save the scientists!
+You control a space ship that&amp;apos;s equipped with a cannon. Your mission is to destroy as many USA-serving ships as possible, and get out alive while getting as many points as possible.</desc>
+		<releasedate>20101101T000000</releasedate>
+		<developer>Matej Horvat</developer>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Soviet Union 2010 (World) (v1.2) (Aftermarket) (Unl).zip</path>
+		<name>Soviet Union 2010</name>
+		<desc>Some scientists from Vladivostok have invented a time machine and used it to go to back to the 1960s, the time of the Space Race between the USSR and USA.
+It worked, but on return to 2010, a malfunction sent them to a parallel universe where the Cold War is still going on.
+You&amp;apos;re one of the members of the Red Army. Save the scientists!
+You control a space ship that&amp;apos;s equipped with a cannon. Your mission is to destroy as many USA-serving ships as possible, and get out alive while getting as many points as possible.</desc>
+		<releasedate>20101101T000000</releasedate>
+		<developer>Matej Horvat</developer>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Soviet Union 2011 (World) (Beta 1) (Aftermarket) (Unl).zip</path>
+		<name>Soviet Union 2011</name>
+		<desc>It is now the year 2011. The war between the two superpowers is still going on. After successfully taking out scores of the United States space army&amp;apos;s ships, the Red Army has sent you to make order on Earth.
+The war on Earth is severe and has taken many lives. The United States air forces are strong and dangerous and will not go away easily.
+Have no mercy! Show them who is the boss!
+You control a Soviet airplane that&amp;apos;s equipped with a cannon. Your mission is to take down as many US airplanes as possible, and get out alive while getting a high score.</desc>
+		<releasedate>20111101T000000</releasedate>
+		<developer>Matej Horvat</developer>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Soviet Union 2011 (World) (Beta 2) (Aftermarket) (Unl).zip</path>
+		<name>Soviet Union 2011</name>
+		<desc>It is now the year 2011. The war between the two superpowers is still going on. After successfully taking out scores of the United States space army&amp;apos;s ships, the Red Army has sent you to make order on Earth.
+The war on Earth is severe and has taken many lives. The United States air forces are strong and dangerous and will not go away easily.
+Have no mercy! Show them who is the boss!
+You control a Soviet airplane that&amp;apos;s equipped with a cannon. Your mission is to take down as many US airplanes as possible, and get out alive while getting a high score.</desc>
+		<releasedate>20111101T000000</releasedate>
+		<developer>Matej Horvat</developer>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Soviet Union 2011 (World) (v1.0) (Aftermarket) (Unl).zip</path>
+		<name>Soviet Union 2011</name>
+		<desc>It is now the year 2011. The war between the two superpowers is still going on. After successfully taking out scores of the United States space army&amp;apos;s ships, the Red Army has sent you to make order on Earth.
+The war on Earth is severe and has taken many lives. The United States air forces are strong and dangerous and will not go away easily.
+Have no mercy! Show them who is the boss!
+You control a Soviet airplane that&amp;apos;s equipped with a cannon. Your mission is to take down as many US airplanes as possible, and get out alive while getting a high score.</desc>
+		<releasedate>20111101T000000</releasedate>
+		<developer>Matej Horvat</developer>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Soviet Union 2011 (World) (v1.1) (Aftermarket) (Unl).zip</path>
+		<name>Soviet Union 2011</name>
+		<desc>It is now the year 2011. The war between the two superpowers is still going on. After successfully taking out scores of the United States space army&amp;apos;s ships, the Red Army has sent you to make order on Earth.
+The war on Earth is severe and has taken many lives. The United States air forces are strong and dangerous and will not go away easily.
+Have no mercy! Show them who is the boss!
+You control a Soviet airplane that&amp;apos;s equipped with a cannon. Your mission is to take down as many US airplanes as possible, and get out alive while getting a high score.</desc>
+		<releasedate>20111101T000000</releasedate>
+		<developer>Matej Horvat</developer>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/Soviet Union 2011 (World) (v1.2) (Aftermarket) (Unl).zip</path>
+		<name>Soviet Union 2011</name>
+		<desc>It is now the year 2011. The war between the two superpowers is still going on. After successfully taking out scores of the United States space army&amp;apos;s ships, the Red Army has sent you to make order on Earth.
+The war on Earth is severe and has taken many lives. The United States air forces are strong and dangerous and will not go away easily.
+Have no mercy! Show them who is the boss!
+You control a Soviet airplane that&amp;apos;s equipped with a cannon. Your mission is to take down as many US airplanes as possible, and get out alive while getting a high score.</desc>
+		<releasedate>20111101T000000</releasedate>
+		<developer>Matej Horvat</developer>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/SPONG (World) (En,Fr,De,Es) (Demo) (Aftermarket) (Unl).zip</path>
+		<name>SPONG</name>
+		<desc>SPONG is a multiplayer top-down Pong variant for the Virtual Boy that supports the link cable. It was written as a rather simple demo project for VUEngine&amp;apos;s multiplayer capabilities.
+While the game&amp;apos;s multiplayer code is solid and working nicely, the actual gameplay is rough and unfinished. Due to a shift of priorities, the game was not developed past the initial demo that has rudimentary versions of Marathon Mode (single player) and Versus Mode (multi player) enabled, where, due to the lack of AI, you control both paddles at once in Marathon Mode.</desc>
+		<releasedate>20180101T000000</releasedate>
+		<developer>Jorgeche</developer>
+		<publisher>KR155E</publisher>
+		<genre>Action / Breakout games / Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./- Aftermarket -/StarFox (World) (Demo) (Aftermarket) (Unl).zip</path>
+		<name>ZZZ(notgame):StarFox</name>
+	</game>
+	<game>
+		<path>./- Aftermarket -/VUEngine Platformer (World) (En,Fr,De,Es-ES) (Demo) (Aftermarket) (Unl).zip</path>
+		<name>ZZZ(notgame):VUEngine Platformer</name>
+	</game>
+	<game>
+		<path>./- Demos -/Bound High (Japan) (En) (Proto).zip</path>
+		<name>Bound High</name>
+		<desc>Bound High is one of the games that could have saved the Virtualboy if the console had been relaunched. The game was postponed several times and finally cancelled due to the lack of success of the console, despite having been completed. Chalvo, the bouncing robot, tracks down alien invaders, who threaten the peace of the inhabitants of Earth, in 3D levels located in space - above Earth or in similar universes.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Japan System Supply</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Various</genre>
+		<players>1</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./- Demos -/Niko-chan Battle (Japan) (Proto).zip</path>
+		<name>Nikochan Battle</name>
+		<desc>Faceball was going to be one of the games to support the unreleased Virtual Boy GameLink cable. Like the Faceball games on other consoles (like Faceball 2000 on Game Boy and SNES), the Virtual Boy version could be described as an ego shooter with smiley balls. In a maze, which completely misses all unnecessary details and even textures, you have to hunt down and shoot all enemies in a certain time limit, which gets smaller from level to level. A radar in the upper right corner and a map of the maze, which you can be displayed by pressing Start, help you locate your foes.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Bullet Proof Software</developer>
+		<publisher>Bullet Proof Software</publisher>
+		<genre>Shooter / FPV / Shooter</genre>
+		<players>1</players>
+		<rating>0.4</rating>
+	</game>
+	<game>
+		<path>./- Demos -/Space Pinball (Japan) (En) (Proto).zip</path>
+		<name>Galactic Pinball</name>
+		<desc>Galactic Pinball is a pinball video game released in 1995 on Virtual Boy. In addition to the high scores, you can choose between four pinball tables. These are named Alien, UFO, Colony and cosmic.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Intelligent Systems</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Pinball</genre>
+		<players>1</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./- Japan -/Jack Bros. no Meiro de Hiihoo! (Japan).zip</path>
+		<name>Jack Bros</name>
+		<desc>Jack Bros., is an adventure video game released in 1995 on Virtual Boy. Once a year, at Halloween, the door between our country and the fairies opens. All fairy should return to Fairieland 23:00, otherwise, they will be banished forever. You must choose one of three Jack Bros. as your character. Each has its own attributes and weapons and special attacks.</desc>
+		<releasedate>19951030T000000</releasedate>
+		<developer>Atlus</developer>
+		<publisher>Atlus</publisher>
+		<genre>Adventure</genre>
+		<players>1</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./- Japan -/Red Alarm (Japan).zip</path>
+		<name>Red Alarm</name>
+		<desc>Bursting through incredible dimensions of Virtual space the final mission is clear. Obliterate all enemies and obstacles created by KAOS and terminate this menacing battle system from within.
+Employing an impressive arsenal of high-tech weapons and evasive maneuvers the Tech-Wing Fighter speeds on. Spinning deaths, spy pods and mosquito mechs appear from everywhere! The fate of humanity will soon be defined. Red Alarm! Red Alarm! Alarm Condition Red!!</desc>
+		<releasedate>19950721T000000</releasedate>
+		<developer>Technical Engineering Support</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Simulation</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./- Japan -/SD Gundam - Dimension War (Japan).zip</path>
+		<name>Sd Gundam - Dimension War</name>
+		<desc>Based on the popular mecha anime franchise, SD Gundam Dimension War is a turn-based strategy game where you are place in command of a small task force as you travel across the galaxy aiming to wipe out the opposing units you encounter. Gameplay is split in to two parts - a map screen where you manoeuvre your troops and a close up view for battles.</desc>
+		<releasedate>19951222T000000</releasedate>
+		<developer>Bandai</developer>
+		<publisher>Bandai</publisher>
+		<genre>Strategy</genre>
+		<players>1</players>
+		<rating>0.3</rating>
+	</game>
+	<game>
+		<path>./- Japan -/Space Invaders - Virtual Collection (Japan).zip</path>
+		<name>Space Invaders Virtual Collection</name>
+		<desc>Attention all Earthlings! Relentless alien hordes have been identified near you. Prevent the dangerous Space Invaders from landing on your territory. Use your cannon to defend against waves of descending alien invaders. Don&amp;apos;t let them hit the ground or it&amp;apos;s all over for you and the Earth! Destroy them and score points!</desc>
+		<releasedate>19951201T000000</releasedate>
+		<developer>Taito</developer>
+		<publisher>Taito</publisher>
+		<genre>Compilation / Shooter / Space Invaders Like / Shooter / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./- Japan -/Space Squash (Japan).zip</path>
+		<name>Space Squash</name>
+		<desc>Space Squash is one of those games where the premise is so simple you could write it on the back of a postage stamp and still have room to spare. You guard one end of a tunnel and your opponent guards the other as you both float around smacking a spiked ball between one another. Get it past the opposition to score a point. First to three wins.</desc>
+		<releasedate>19950909T000000</releasedate>
+		<developer>Tomcat System</developer>
+		<publisher>Coconuts Japan</publisher>
+		<genre>Sports</genre>
+		<players>1</players>
+		<rating>0.65</rating>
+	</game>
+	<game>
+		<path>./- Japan -/T&amp;E Virtual Golf (Japan).zip</path>
+		<name>Golf</name>
+		<desc>Golf is a golf video game released in 1995 on Virtual Boy. Golf comes in a 3D perspective and contains two modes &amp;amp;quot;tournament&amp;amp;quot; and &amp;amp;quot;bear play&amp;amp;quot; as well as 18 holes during the course.</desc>
+		<releasedate>19951101T000000</releasedate>
+		<developer>Technical Engineering Support</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Sports / Golf / Sports</genre>
+		<players>1</players>
+		<rating>0.85</rating>
+	</game>
+	<game>
+		<path>./- Japan -/Tobidase! Panibon (Japan).zip</path>
+		<name>Panic Bomber</name>
+		<desc>Bomberman Blasts the Island of Ever Mist!
+Get ready for explosive puzzler action with Bomberman! Detonate the worlds of Scary Ruins, Sinister Forest, and Desert Desolation. Conquer the Island of Ever Mist and capture the three celestial models of power.
+Don&amp;apos;t panic! Or you might get scorched by greedy Ms. Flashy or the deadly Count Dracu-Doom. Ignite the dreaded Doom Castle with bombastic moves and combustive strategy. Only then can you open the gates to the legendary Golden Statue of Bomberman. It&amp;apos;s a puzzling blast!</desc>
+		<releasedate>19951201T000000</releasedate>
+		<developer>Hudson Soft</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Puzzle / Fall / Puzzle</genre>
+		<players>1</players>
+		<rating>0.65</rating>
+	</game>
+	<game>
+		<path>./- Japan -/V-Tetris (Japan).zip</path>
+		<name>V-tetris</name>
+		<desc>V-Tetris is a Japanese-exclusive Tetris game for the Virtual Boy. It is not to be confused with the similar Virtual Boy title 3D Tetris, as the two games are entirely different. V-Tetris, unlike 3D Tetris, is mostly the same as the original Tetris games, the only difference being the cylindrical puzzle mode in which blocks could be placed in a 3-D spiral.</desc>
+		<releasedate>19950825T000000</releasedate>
+		<developer>Locomotive</developer>
+		<publisher>Bullet Proof Software</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./- Japan -/Vertical Force (Japan).zip</path>
+		<name>Vertical Force</name>
+		<desc>The game takes place in &amp;amp;quot;Space Era 210.&amp;amp;quot; The giant computer that takes care of a human colony planet named Odin suddenly malfunctions and decides to send an army of drone starfighters to destroy Earth. These drones emit a signal that renders all Earth starfighters useless. An archaeology team finds an ancient starfighter on the planet Ragnarok that is fortuitously impervious to the drones&amp;apos; signal. It is up to the player to command this starship and destroy all the alien drones.</desc>
+		<releasedate>19950812T000000</releasedate>
+		<developer>Hudson Soft</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+		<rating>0.65</rating>
+	</game>
+	<game>
+		<path>./- Japan -/Virtual Bowling (Japan).zip</path>
+		<name>Virtual Bowling</name>
+		<desc>Virtual Bowling is a bowling game released in 1995 on the Virtual Boy. There are three game modes: &amp;amp;quot;standard&amp;amp;quot; mode, where you complete a simple set of 10 frames to get a high score, &amp;amp;quot;Tournament&amp;amp;quot; mode, and &amp;amp;quot;training mode&amp;amp;quot; where you can place the pins freely in any combination before each throw.</desc>
+		<releasedate>19951222T000000</releasedate>
+		<developer>Athena</developer>
+		<publisher>Athena</publisher>
+		<genre>Sports / Bowling / Sports</genre>
+		<players>1</players>
+		<rating>0.3</rating>
+	</game>
+	<game>
+		<path>./- Japan -/Virtual Fishing (Japan).zip</path>
+		<name>Virtual Fishing</name>
+		<desc>Virtual Fishing aims to replicate the fishing experience, pitting you against six opponents as you compete in several competitions.
+Upon starting the game you are presented with a 3D map screen with five locations on for you to compete at, as well as a training area where you can get used to the controls, which are pretty straightforward.</desc>
+		<releasedate>19951006T000000</releasedate>
+		<developer>Locomotive</developer>
+		<publisher>Pack In Video</publisher>
+		<genre>Fishing / Hunting and Fishing</genre>
+		<players>1</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./- Japan -/Virtual Lab (Japan).zip</path>
+		<name>Virtual Lab</name>
+		<desc>Virtual Lab is a puzzle game released in 1995 on Virtual Boy. The game is a cross between Tetris and Pipe Dream. Coins fall from the top of the screen and must be arranged to form completely closed tubes.</desc>
+		<releasedate>19951208T000000</releasedate>
+		<developer>Nacoty</developer>
+		<publisher>J-Wing</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+		<rating>0.25</rating>
+	</game>
+	<game>
+		<path>./- Japan -/Virtual Pro Yakyuu '95 (Japan).zip</path>
+		<name>Virtual League Baseball</name>
+		<desc>Hey batta batta swing! You&amp;apos;re in the virtual big leagues now. Playing 18 teams from around the world. Throwing fast balls, forkballs, sinkers, sliders and changeups. Swinging for the fence, and laying down bunts. Shagging flies. Snagging drives. And tagging out runners. All in bigger-than-life 3D. With single game, all star and pennant race modes. And catch this: it&amp;apos;s the only baseball game good enough to play in the virtual boy ball park. So don&amp;apos;t drop the ball. Pick up a starting pitcher. Set your DH. And step up to the plate.</desc>
+		<releasedate>19950911T000000</releasedate>
+		<developer>Kemco</developer>
+		<publisher>Kemco</publisher>
+		<genre>Sports / Baseball / Sports</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./3-D Tetris (USA).zip</path>
+		<name>3d Tetris</name>
+		<desc>3D Tetris is a 3D Tetris game on Virtual Boy with 3 modes. The first contains five layers of Tetris blocks. Each time you complete a layer the blocks fall, disappear and you&amp;apos;ll be rewarded with points. In the second, you place the blocks around the center of a well, the aim being to make them disappear. In the third mode, a form will be posted before the start of the match. You will have to reproduce that form perfectly.</desc>
+		<releasedate>19960322T000000</releasedate>
+		<developer>T&amp;amp;E Soft</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./Galactic Pinball (Japan, USA) (En).zip</path>
+		<name>Galactic Pinball</name>
+		<desc>Galactic Pinball is a pinball video game released in 1995 on Virtual Boy. In addition to the high scores, you can choose between four pinball tables. These are named Alien, UFO, Colony and cosmic.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Intelligent Systems</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Pinball</genre>
+		<players>1</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./Golf (USA).zip</path>
+		<name>Golf</name>
+		<desc>Golf is a golf video game released in 1995 on Virtual Boy. Golf comes in a 3D perspective and contains two modes &amp;amp;quot;tournament&amp;amp;quot; and &amp;amp;quot;bear play&amp;amp;quot; as well as 18 holes during the course.</desc>
+		<releasedate>19951101T000000</releasedate>
+		<developer>Technical Engineering Support</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Sports / Golf / Sports</genre>
+		<players>1</players>
+		<rating>0.85</rating>
+	</game>
+	<game>
+		<path>./Insmouth no Yakata (Japan).zip</path>
+		<name>Insmouse No Yakata</name>
+		<desc>Deep within the pitch-black forest of the dead lies a terrible secret, a mansion filled with horrendous monsters called the Innsmouth Mansion! Once someone enters, they will have to escape from each floor before it&amp;apos;s too late. However, no matter how many monsters you go through, you won&amp;apos;t be able to run from Innsmouth&amp;apos;s evil clutches so easily. Will you be able to escape the horrifying monsters of Innsmouth and reach safety?
+Everything is up to you.</desc>
+		<releasedate>19951013T000000</releasedate>
+		<developer>Betop</developer>
+		<publisher>I&amp;apos;Max</publisher>
+		<genre>Shooter / FPV / Shooter</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./Jack Bros. (USA).zip</path>
+		<name>Jack Bros</name>
+		<desc>Jack Bros., is an adventure video game released in 1995 on Virtual Boy. Once a year, at Halloween, the door between our country and the fairies opens. All fairy should return to Fairieland 23:00, otherwise, they will be banished forever. You must choose one of three Jack Bros. as your character. Each has its own attributes and weapons and special attacks.</desc>
+		<releasedate>19951030T000000</releasedate>
+		<developer>Atlus</developer>
+		<publisher>Atlus</publisher>
+		<genre>Adventure</genre>
+		<players>1</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./Mario Clash (Japan, USA) (En).zip</path>
+		<name>Mario Clash</name>
+		<desc>Mario Clash is a game of out platforms on Virtual Boy. The player incarnates Mario. The Clash House Tower was invaded by monsters. This is Mario entrusted to the task of evacuating them. But the tower is difficult to access and Mario is forced to fight in large rooms consist of long platforms, and in the tubing.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Nintendo</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./Mario's Tennis (Japan, USA) (En).zip</path>
+		<name>Mario&amp;apos;s Tennis</name>
+		<desc>Mario&amp;apos;s Tennis Tennis is a game released in 1995 on Virtual Boy. Seven characters from the Mario universe are present: Mario, Luigi, Toad, Peach, Koopa, Yoshi and Donkey Kong Jr. playing only on one short pipe surrounded by a landscape.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Nintendo</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Sports / Tennis / Sports</genre>
+		<players>1</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./Nester's Funky Bowling (USA).zip</path>
+		<name>Nester&amp;apos;s Funky Bowling</name>
+		<desc>Nester&amp;apos;s Funky Bowling is a bowling game released in 1996 on Virtual Boy. Funky Bowling Nester is a classic bowling simulation. You can choose the mode Bowl game: if you want to play for points, in order to enroll in the high score list, Practical: if you just want to practice once, and the last challenge: if you want to play with predefined tasks.</desc>
+		<releasedate>19960226T000000</releasedate>
+		<developer>Saffire</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Sports / Bowling / Sports</genre>
+		<players>1</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./Panic Bomber (USA).zip</path>
+		<name>Panic Bomber</name>
+		<desc>Bomberman Blasts the Island of Ever Mist!
+Get ready for explosive puzzler action with Bomberman! Detonate the worlds of Scary Ruins, Sinister Forest, and Desert Desolation. Conquer the Island of Ever Mist and capture the three celestial models of power.
+Don&amp;apos;t panic! Or you might get scorched by greedy Ms. Flashy or the deadly Count Dracu-Doom. Ignite the dreaded Doom Castle with bombastic moves and combustive strategy. Only then can you open the gates to the legendary Golden Statue of Bomberman. It&amp;apos;s a puzzling blast!</desc>
+		<releasedate>19951201T000000</releasedate>
+		<developer>Hudson Soft</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Puzzle / Fall / Puzzle</genre>
+		<players>1</players>
+		<rating>0.65</rating>
+	</game>
+	<game>
+		<path>./Red Alarm (USA).zip</path>
+		<name>Red Alarm</name>
+		<desc>Bursting through incredible dimensions of Virtual space the final mission is clear. Obliterate all enemies and obstacles created by KAOS and terminate this menacing battle system from within.
+Employing an impressive arsenal of high-tech weapons and evasive maneuvers the Tech-Wing Fighter speeds on. Spinning deaths, spy pods and mosquito mechs appear from everywhere! The fate of humanity will soon be defined. Red Alarm! Red Alarm! Alarm Condition Red!!</desc>
+		<releasedate>19950721T000000</releasedate>
+		<developer>Technical Engineering Support</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Simulation</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./Teleroboxer (Japan, USA) (En).zip</path>
+		<name>Teleroboxer</name>
+		<desc>In a savage display of pounding moves and lightning action, robotic boxers from around the globe step into a futuristic ring. Mirroring the movements of the humans in control, each Teleroboxer is capable of surviving defense matches unbearable to mankind.
+Slug it out to the staggering end to determine the true world champion. Created with specialized Techtronic powers and unique personalities, these responsive machines show no mercy on their way to the brutal top.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Nintendo</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Sports / Boxing / Sports</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./Vertical Force (USA).zip</path>
+		<name>Vertical Force</name>
+		<desc>The game takes place in &amp;amp;quot;Space Era 210.&amp;amp;quot; The giant computer that takes care of a human colony planet named Odin suddenly malfunctions and decides to send an army of drone starfighters to destroy Earth. These drones emit a signal that renders all Earth starfighters useless. An archaeology team finds an ancient starfighter on the planet Ragnarok that is fortuitously impervious to the drones&amp;apos; signal. It is up to the player to command this starship and destroy all the alien drones.</desc>
+		<releasedate>19950812T000000</releasedate>
+		<developer>Hudson Soft</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+		<rating>0.65</rating>
+	</game>
+	<game>
+		<path>./Virtual Boy Wario Land (Japan, USA) (En).zip</path>
+		<name>Virtual Boy Wario Land</name>
+		<desc>Yikes!!! Get ready for a devious treasure hunt with the infamous scheming Wario. Capture the shining gold and vast treasures locked deep inside a hidden cave. But, beware of poison ponds, perilous prisons, endless walls and creepy woods! Make a quick change into Sea Dragon Wario, Eagle Wario or Bull Wario and utilize their mighty strengths. Blow away enemy cave defenders with body attacks and power actions. Succeed in this greedy plot to seize the riches of this underground world and find this key to freedom!</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Nintendo</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+		<rating>0.9</rating>
+	</game>
+	<game>
+		<path>./Virtual League Baseball (USA).zip</path>
+		<name>Virtual League Baseball</name>
+		<desc>Hey batta batta swing! You&amp;apos;re in the virtual big leagues now. Playing 18 teams from around the world. Throwing fast balls, forkballs, sinkers, sliders and changeups. Swinging for the fence, and laying down bunts. Shagging flies. Snagging drives. And tagging out runners. All in bigger-than-life 3D. With single game, all star and pennant race modes. And catch this: it&amp;apos;s the only baseball game good enough to play in the virtual boy ball park. So don&amp;apos;t drop the ball. Pick up a starting pitcher. Set your DH. And step up to the plate.</desc>
+		<releasedate>19950911T000000</releasedate>
+		<developer>Kemco</developer>
+		<publisher>Kemco</publisher>
+		<genre>Sports / Baseball / Sports</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./Waterworld (USA).zip</path>
+		<name>Waterworld</name>
+		<desc>THE DEACON AWAITS!
+The Deacon will stop at nothing to control the world&amp;apos;s most precious resource...
+And he&amp;apos;s turned his blood-thirsty Smokers loose on the Atoller civilization in a frantic search for Enola - the tattooed girl who holds the secret to Dryland. Only you can smoke the Smokers and deck the Deacon!
+Waterworld brings your Virtual Boy screaming to life with incredibly smooth and realistic 3D animations, particle effects and texture mapped rendered graphics. So step into this action packed arcade experience today and learn what 3D gaming is all about.</desc>
+		<releasedate>19951221T000000</releasedate>
+		<developer>Ocean</developer>
+		<publisher>Ocean</publisher>
+		<genre>Shooter / Vehicle, TPV / Shooter</genre>
+		<players>1</players>
+	</game>
+</gameList>

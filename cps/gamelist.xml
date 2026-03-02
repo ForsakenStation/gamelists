@@ -1,0 +1,708 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./1942.zip</path>
+		<name>1942</name>
+		<desc>&amp;amp;quot;1942&amp;amp;quot; is a vertically-scrolling shoot-em-up set in the Pacific theater during World War II, in which the goal is to reach Tokyo and destroy the entire Japanese air fleet.
+The player pilots a plane, the &amp;amp;quot;Super Ace&amp;amp;quot; and has to shoot down waves of enemy planes while avoiding incoming enemy fire and performing a limited number of rolls to evade enemy planes and shots.
+During the game, waves of red enemy planes periodically appear. If the player manages to destroy a red wave, a power-up will be dropped and can be picked up to win either increased power (doubling the player&amp;apos;s guns from two to four), a smart bomb that destroys all on-screen enemy planes the instant it&amp;apos;s collected, two wingmen planes that flank the plane and increase firepower, or simply extra points.
+At the end of each stage, the &amp;apos;Super Ace&amp;apos; lands on an aircraft carrier and bonus points are awarded based on player performance. &amp;amp;quot;1942&amp;amp;quot; differs from other games in that its levels are numbered in reverse order.</desc>
+		<releasedate>19840101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./1943.zip</path>
+		<name>1943 - The Battle Of Midway</name>
+		<desc>Set in the Pacific theater of World War II, off the coast of the Midway Atoll. The goal is to attack the Japanese Air Fleet that bombed the players&amp;apos; American aircraft carrier, pursue all Japanese air and sea forces, fly through the 16 levels of play, make their way and destroy the Japanese battleship Yamato. 11 levels consist of an air-to-sea battle (with a huge battleship or an aircraft carrier as an End-Level Boss), while 5 levels consist of an all-aerial battle against a squadron of Japanese bombers and a mother bomber that needs to be destroyed.
+As in 1942, players pilot a P-38. Two buttons are used: one for regular attacks and one for special actions that executes either a loop or one of three special attacks that damage the plane. Unlike in 1942, the player only has one life, with one refillable energy meter. Destroying a complete formation of red enemy planes will result in a power-up, such as a health boost or a temporary special weapon that replaces the default twin gun.</desc>
+		<releasedate>19870101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./1943kai.zip</path>
+		<name>1943 Kai - Midway Kaisen</name>
+		<desc>An update of 1943 with tweaked weapons, fewer levels, and a new soundtrack.</desc>
+		<releasedate>19870101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./1943mii.zip</path>
+		<name>1943 - The Battle Of Midway Mark 2</name>
+		<desc>1943: The Battle of Midway Mark II is an unofficial  US version of the 1943 kai.
+The game appear to be a hack game.
+The airplane sprites are from 1943kai, but the background is from 1943.</desc>
+		<releasedate>19870101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot&amp;apos;em Up / Shoot&amp;apos;em Up / Vertical</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./ataxx.zip</path>
+		<name>Ataxx</name>
+		<desc>The object of the game is to fill the 7x7 tiled board with your colored globs. This is done by moving your glob adjacent to your opponent&amp;apos;s glob and turning it to your color. 2 types of moves can be made during the game: first, placing a glob adjacent to one of your own duplicates it; or second, a glob may jump two spaces, but it will not be duplicated. The number and arrangement of obstacles in the playfield changes between each round, so strategies must be changed in order to accommodate these barriers.
+Eventually, all the empty spaces on the board are filled, and the player with the most colored globs wins. In single-player mode if the human player wins, they must face a more difficult computer opponent in the next round. The game is over when time runs out, regardless if you&amp;apos;re winning or not. You can &amp;apos;buy-in&amp;apos; at any time.</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Board game</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./avengers.zip</path>
+		<name>Avengers</name>
+		<desc>Avenger takes place in Paradise City, where the villain, &amp;amp;quot;Geshita&amp;amp;quot;, has captured six girls from the city. The player&amp;apos;s objective (as Ryu or Ko) is to banish &amp;amp;quot;Geshita&amp;amp;quot; from Paradise City once and for all. During the game, the player can pick up powerups like the &amp;amp;quot;Speed Up&amp;amp;quot;, the Super Punch, Grenades, Shurikens, Nunchaku and extra health.</desc>
+		<releasedate>19870101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Vertical</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./bionicc.zip</path>
+		<name>Bionic Commando</name>
+		<desc>Bionic Commando is a scrolling platform shoot-em-up set ten years after the end of World War III, with the player taking on the role of &amp;apos;Super Joe&amp;apos;; an elite Commando tasked with infiltrating the enemy&amp;apos;s heavily defended military base to discover their secrets plans and destroy their missile silos. 
+To aid him in his mission, Joe is equipped with a bionic arm; a telescopic grappling hook that is used to traverse the many platforms and ledges that make up the game&amp;apos;s levels. The arm can also be used to temporarily stun enemies or knock them from platforms, as well as to retrieve the bonus items, wooden crates and weapons that are occasionally dropped into the war zone by parachute. 
+As well as the bionic arm, Joe is armed with a shotgun used to kill enemies and destroy obstructions. The shotgun can only be fired left and right, however, and cannot be used at the same time as the bionic arm. More powerful guns can be picked up throughout the game. </desc>
+		<releasedate>19870101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Shooter Scrolling / Platform</genre>
+		<players>1-2</players>
+		<rating>0.4</rating>
+	</game>
+	<game>
+		<path>./blkdrgon.zip</path>
+		<name>Black Tiger</name>
+		<desc>&amp;amp;quot;Black Dragon/Tiger is a scrolling platform shoot-em-up set in a fantasy world and is the spiritual successor to the Capcom classic, &amp;amp;quot;&amp;amp;quot;Ghosts&amp;apos;n&amp;apos; Goblins&amp;amp;quot;&amp;amp;quot;.
+The player takes on the role of a barbarian who must jump and fight his way through a variety of levels, collecting treasure and weapon power-ups and rescuing the trapped &amp;apos;wise old men&amp;apos; that litter them. Rescuing them awards &amp;apos;Zeny coins&amp;apos;; these allow the player to buy weapon and armor upgrades, keys for treasure chests, and potions.Occasionally, a rescued wise man will also offer to sell the player weapon and armor power-ups.
+The barbarian hero is armed with a spiked mace as well as unlimited throwing daggers. Both these and the armor worn by the barbarian can be upgraded by finding or buying power-ups.
+The sprawling, eight-way scrolling levels are packed with hidden bonuses to encourage and reward exploration. Many levels also include a hidden dungeon. Special items can be found by attacking certain walls.&amp;amp;quot;</desc>
+		<releasedate>19870101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Platform / Fighter Scrolling</genre>
+		<players>1-2</players>
+		<rating>0.95</rating>
+	</game>
+	<game>
+		<path>./block.zip</path>
+		<name>Block Block</name>
+		<desc>A ball travels across the screen, bouncing off the top and side walls of the screen. When a brick is hit, the ball bounces away and the brick is destroyed. The player loses a turn when the ball touches the bottom of the screen. To prevent this from happening, the player has a movable paddle to bounce the ball upward and back into play.</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Action / Action / Breakout games</genre>
+		<players>1-2</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./bowlrama.zip</path>
+		<name>Bowl-o-rama</name>
+		<desc>Bowl-O-Rama has 3 different bowling variations to choose from &amp;apos;Regulation Bowling&amp;apos;, &amp;apos;Flash-O-Matic&amp;apos;, and &amp;apos;BlackJack&amp;apos;</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Sports / Bowling / Sports</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./capbowl.zip</path>
+		<name>Capcom Bowling</name>
+		<desc>This top-down view bowling game allows up to four players to compete. The trackball controls the aim and power of your throw and two buttons control the left and right hook respectively. There are graphic displays of turkeys, splits, gutters etc. and the game keeps track of scoring and high scores.</desc>
+		<releasedate>19880101T000000</releasedate>
+		<developer>Incredible Technologies</developer>
+		<publisher>Capcom</publisher>
+		<genre>Sports / Sports / Bowling</genre>
+		<players>1-4</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./cbasebal.zip</path>
+		<name>Capcom Baseball - Suketto Gaijin Oo-abare</name>
+		<desc>Capcom Baseball: Suketto Gaijin Oo-Abare is a pretty rare baseball game.</desc>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Sports / Sports / Baseball</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./coh1000c.zip</path>
+		<name>ZZZ(notgame):Zn1</name>
+		<releasedate>19950101T000000</releasedate>
+		<publisher>Capcom</publisher>
+		<genre>Various / System / Various</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./commando.zip</path>
+		<name>Commando</name>
+		<desc>Commando is a vertically scrolling shoot&amp;apos;em up in which the player takes on the role of a highly trained commando soldier called &amp;amp;quot;Super Joe&amp;amp;quot;, who starts the game by being dropped off in a jungle by a helicopter. 
+Joe&amp;apos;s mission is to rescue captives and destroy the enemy bases and strongholds that appear at the end of each level, killing as many enemy soldiers as possible in the process. 
+The end-of-level strongholds see waves of enemy soldiers ordered to attack by a cowardly officer, who immediately runs away. Shooting the fleeing officer earns the player bonus points. Along the way, players can attempt to free prisoners-of-war by shooting their enemy guard escorts as they are transported across the screen.
+Super Joe carries only two weapons: a limited-range machine gun with unlimited shots, and a limited supply of hand grenades. Extra grenades can be picked up as the player progresses through the levels.</desc>
+		<releasedate>19850101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Data East</publisher>
+		<genre>Shooter / Shooter / Run and Gun</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./cworld.zip</path>
+		<name>Adventure Quiz - Capcom World</name>
+		<desc>The princess of the Capcom Kingdom was kidnapped, and the hero must pass by six worlds to save her. In the end of each world he faces a Capcom character.
+Press one of four buttons to see how many spaces you will move. When you land on a space, you will then have to answer qustion before your opponent does or time runs out. If you answer the required amount of questions you can move on.</desc>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Quiz / Quiz / Japanese</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./diamond.zip</path>
+		<name>Diamond Run</name>
+		<desc>An arcade puzzle game in which a single player must tunnel their way through a number of underground caves, collecting the many gems spread throughout the levels. Each cave is littered with rocks which, should they fall onto the player, will result in a loss of life. Carefully planned tunnels can be dug to manipulate the direction in which the rocks fall, however, which makes them an effective weapon against the many enemies that populate the levels. A number of red explosives can be found which can also be used to kill enemies and also to destroy any walls blocking the player&amp;apos;s path. Again, like the rocks, these must be used carefully to prevent the explosion from killing the player.
+In order to complete a level, a specified number of gems must be collected. Once a sufficient amount of gems have been collected, an exit will open which the player must enter to proceed to the next cave.
+Diamond Run is heavily based on First Star&amp;apos;s Commodore C64 classic, &amp;apos;Boulder Dash&amp;apos;.</desc>
+		<releasedate>19890101T000000</releasedate>
+		<developer>KH Video</developer>
+		<publisher>KH Video</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1-2</players>
+		<rating>0.3</rating>
+	</game>
+	<game>
+		<path>./dokaben.zip</path>
+		<name>Dokaben</name>
+		<desc>A Japanese baseball game played using a deck of random cards. Interesting design.</desc>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Playing cards / Sports / Sports / Baseball</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./dyger.zip</path>
+		<name>Dyger</name>
+		<desc>Dyger is a 2D vertically scrolling shoot &amp;apos;em up game in which you take control of a lone pilot and her spaceship. A commando group known as Dyger is responsible for the protection of Earth. In 2125 a female member of Dyger accidentally detonates an atomic weapon that destroys a city. After four years of feeling guilty, she decides to cryogenically freeze herself.
+In 2188, Earth is invaded by an alien host. After an earthquake in 2189 she awakens. Soon realizing Earth has been overrun, she decides to redeem herself by taking on the alien hordes herself. 
+As you make progress and fight off various spacecraft, static guns, tanks, ships and bosses, power-ups come available. The spacecraft has separate weapons for flying and ground-based units/ships. The game can be played solo or with a friend.</desc>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Philko</developer>
+		<publisher>Philko</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./exedexes.zip</path>
+		<name>Exed Exes</name>
+		<desc>Exed Exes is an arcade vertical shooter developed by Capcom. It was licensed to Memetron and released outside of Japan in the arcades as Savage Bees Memetron (licensor to the game). It uses similar hardware to Capcom&amp;apos;s 1942, but it is more of a spiritual successor to Capcom&amp;apos;s earlier shooter Vulgus. It takes place in a science fiction alien hive where you must pilot your ship through many stages protected by insects, some as large as your craft, and some even larger.
+What made Exed Exes stand apart from other shooters, besides the high resolution graphics for its time, and the detailed use of parallax scrolling to indicate depth, was the fact that it was one of the earliest vertical shooters to allow for two player simultaneous play. Rather than waiting for one player to take his turn, two players could enjoy the game at the same time, and even work cooperatively to get further along in the game.</desc>
+		<releasedate>19850101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./f1dream.zip</path>
+		<name>F-1 Dream</name>
+		<desc>You take the role of a newcomer race driver. Beginning in the Formula 3000, you will have to prove yourself worthy of being promoted to Formula 1 and challenge the best drivers of the late eighties.
+From a top-down perspective and decorated with cute &amp;amp;quot;deformed&amp;amp;quot; graphics, it may offer a serious challenge. There are two race instances: first you have to beat the clock in a single lap to qualify for a good position in the race, and second you have to beat your opponents. You also have to keep an eye on your car&amp;apos;s condition, as the tires and body wear out, so part of your strategy must consider pit stops.
+It features little details that add realism to it. This includes several real brands advertised in the game and others that have one or two letters changed in the logo but are very easy to recognize. So it is with your opponents, featuring the great Ayrton Senna, Alain Prost, or Nigel Mansell. The car behavior also features skids when speeding at corners, gears, and damage.</desc>
+		<releasedate>19880101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Racing, Driving / Racing, Driving / Racing</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./fateulc.zip</path>
+		<name>Fate - Unlimited Codes</name>
+		<desc>Fate/unlimited codes is a Fighting Game spinoff of the Fate/stay night series.
+The game takes place during the Fifth Holy Grail War from the perspective of several characters, including Shirou Emiya and Saber. Cameo appearances consist of Bazett Fraga Mcremitz, Saber Alter, Leysritt and the Lancer from the Fourth Holy Grail War.</desc>
+		<releasedate>20080101T000000</releasedate>
+		<developer>Eighting</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./fghtjam.zip</path>
+		<name>Capcom Fighting Jam</name>
+		<desc>Capcom Fighting Jam is a mixup from various Capcom series: &amp;amp;quot;Street Fighter II&amp;amp;quot;, &amp;amp;quot;Street Fighter Zero (otherwise known as Street Fighter Alpha)&amp;amp;quot;, &amp;amp;quot;Street Fighter III&amp;amp;quot;, &amp;amp;quot;Warzard (otherwise known as Red Earth)&amp;amp;quot;, &amp;amp;quot;Darkstalkers&amp;amp;quot;. The game features 4 (and sometimes 5 for boss characters) characters from each of the series.
+Capcom Fighting Jam also features a new original character named Ingrid. She was originally supposed to debut in the canceled Capcom Fighting All-Stars project.
+Each fighter uses the fighting system from which game they came from. Examples include the parry system for SFIII characters, the custom combo for Alpha characters, and the EX moves for Darkstalker characters.</desc>
+		<releasedate>20040101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./gng.zip</path>
+		<name>Ghosts&amp;apos;n Goblins</name>
+		<desc>Ghosts &amp;apos;n Goblins is a platform game where the player controls a knight, named Sir Arthur, who must defeat zombies, ogres, demons, cyclops, dragons and other monsters in order to rescue Princess Prin Prin, who has been kidnapped by Satan, king of Demon World. Along the way the player can pick up new weapons, bonuses and extra suits of armor that can help in this task.
+The player can only be hit twice before losing a life. If the player loses a life, they are returned to the start of the level, or the halfway point if they have managed to get that far. Furthermore, each life can only last a certain length of time. After defeating the final boss, the player must then replay the entire game on a higher difficulty level to reach the genuine final battle.</desc>
+		<releasedate>19850101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+		<rating>0.9</rating>
+	</game>
+	<game>
+		<path>./gundzaft.zip</path>
+		<name>Mobile Suit Gundam Seed - Federation Vs Zaft</name>
+		<desc>Federation VS Z.A.F.T. is the third main entry in Capcom &amp;amp; Bandai&amp;apos;s vs. Gundam series, part of the massive Gundam anime franchise, based on the then-recent Gundam Seed series. Just like the previous title, it is a third-person arcade action game not unlike Virtual On, where the player can choose from a wide variety of different Mobile Suits and pilots, fighting for one of three different factions.</desc>
+		<releasedate>20050101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Banpresto</publisher>
+		<genre>Shooter / Shooter / TPV</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./gunsmoke.zip</path>
+		<name>Gun.smoke</name>
+		<desc>Gun.Smoke is a vertically-scrolling shoot-em-up set in the Wild West, in which the player takes the role of a Billy; a young Sheriff charged with hunting down and killing a number of infamous &amp;apos;Wanted&amp;apos; outlaws.
+Each level is packed with gun-toting bandits and the Sheriff must shoot his way through the stage, before finally taking on the wanted outlaw &amp;apos;boss&amp;apos; character at the end. Each outlaw wields a special weapon unique to them, such as a Winchester rifle, knives, darts or boomerangs.
+Shooting the barrels that litter the levels reveals power-ups such as boots (for extra speed), rifles (for increased range) and bullets (for rapid fire). The game&amp;apos;s 3 directional fire buttons (for firing left, right or ahead) can be combined (pressed Simultaneously) to create a total of 8 different firing directions.</desc>
+		<releasedate>19850101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shooter / Shooter / Run and Gun</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./hatena.zip</path>
+		<name>Adventure Quiz 2 - Hatena? No Daibouken</name>
+		<desc>The game features the character Hatena, who goes on a great adventure in seven maps. Characters from Kamen no Ninja Hanamaru have a guest appearance in the game as enemies.</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Quiz / Quiz / Japanese</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./higemaru.zip</path>
+		<name>Pirate Ship Higemaru</name>
+		<desc>Take on the role of Momotaro who must launch barrels at enemies to stop the evil Higemaru pirates.</desc>
+		<releasedate>19840101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1-2</players>
+		<rating>0.4</rating>
+	</game>
+	<game>
+		<path>./jgakuen.zip</path>
+		<name>Rival Schools - United By Fate</name>
+		<desc>The story of Rival Schools introduces the player to a Japanese city called Aoharu City, where several local schools are the victims of unknown attacks and kidnappings of students and staff. The various characters in the game set out to find who is responsible for the attacks on their school, with the cut-scenes and fights portraying their interactions with the other schools and among themselves. Eventually, the story reveals that an elite school in the city, Justice High, is responsible for the attacks. The player&amp;apos;s team eventually faces off against Raizo Imawano, the principal of the school, and first boss of the game. If certain requirements are met during the fight against Raizo, the story would continue as the player would then head into a true final boss fight against Hyo Imawano, Raizo&amp;apos;s nephew and the true mastermind behind the events of the game.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./kenseim.zip</path>
+		<name>Ken Sei Mogura - Street Fighter 2</name>
+		<desc>Ken Sei Mogura is an arcade &amp;apos;Whack-a-Mole&amp;apos; style game. The game play like any other &amp;apos;Whack-a-Mole&amp;apos; style game, with a &amp;apos;Street Fighter II&amp;apos; theme. Player one&amp;apos;s side assumes Ryu and Player two&amp;apos;s side is Chun-Li. The moles are replaced with M.Bisons. On the games screen, it shows the two hitting a chibi style M.Bison with mallets in Bison&amp;apos;s actual &amp;apos;SFII&amp;apos; stage in Thailand.</desc>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Various</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./kikaioh.zip</path>
+		<name>Tech Romancer</name>
+		<desc>Tech Romancer is a futuristic robotic 3-D fighting game from Capcom that draws heavily from the various subgenres of mecha anime.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./lastduel.zip</path>
+		<name>Last Duel</name>
+		<desc>The player alternates between using the car and the spaceship each level. The vehicle has two main attacks, one of which varies depending on the form the vehicle took. In car mode, the vehicle can jump over potholes and enemies. While in ship mode, the vehicle can perform a barrel roll, rendering it temporarily invincible.
+The player can select power-ups, including a large, slow-firing laser, a double shot, a wide shot, and options that provided side attacks. Boosts were only available in ship mode. Each driving section is timed, and if the player fails to reach the boss in time, they will lose a life. However, once the player encounters the boss, the timer will be removed.</desc>
+		<releasedate>19880101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shooter / Shooter / Vehicle, Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./leds2011.zip</path>
+		<name>Led Storm Rally 2011</name>
+		<desc>By 2011, the only way to travel at top speed is on skyways build high above the ground. These become popular with boy-racers and general speed freaks pretty soon, and that&amp;apos;s why you&amp;apos;re aiming to hurtle across them in this arcade conversion.
+The road scrolls vertically, with some moderately sharp bends in a manner similar to Spy Hunter You have a jump device to clear the many jumps, or to land onto and flatten the other maniacs who line the road. You must choose which path to follow at OutRun-style forks in the road.
+The roads contain bonus tags including bonus points, a battering ram to make contact with other cars more effective, and energy boosts to replenish damage. If you leave the road you must replace your car onto it using a directable winch which appears at the appropriate point.</desc>
+		<releasedate>19880101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./ledstorm.zip</path>
+		<name>Led Storm</name>
+		<desc>By 2011, the only way to travel at top speed is on skyways built high above the ground. These become popular with boy-racers and general speed freaks pretty soon, and that&amp;apos;s why you&amp;apos;re aiming to hurtle across them in this arcade conversion. 
+The road scrolls vertically, with some moderately sharp bends in a manner similar to Spy Hunter You have a jump device to clear the many jumps, or to land onto and flatten the other maniacs who line the road. You must choose which path to follow at OutRun-style forks in the road. 
+The roads contain bonus tags including bonus points, a battering ram to make contact with other cars more effective, and energy boosts to replenish damage. If you leave the road you must replace your car onto it using a directable winch which appears at the appropriate point.</desc>
+		<releasedate>19880101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Racing, Driving / Racing, Driving / Racing</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./lpadv.zip</path>
+		<name>Logic Pro Adventure</name>
+		<desc>A nonogram/Picross type logic puzzle released for arcades in Japan only.</desc>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Deniam</developer>
+		<publisher>Amuse</publisher>
+		<genre>Puzzle / Various</genre>
+		<players>1-2</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./lwings.zip</path>
+		<name>Legendary Wings</name>
+		<desc>The human race was about to achieve the evolution from an ancient civilization to a state of millennium with the help of DARK, a super powerful computer left by spacemen long ago. DARK suddenly began to malfunction.
+The world was in a panic. The human race was on the brink of extinction.
+ARES, god of war, gave two young men Wings of Love and Courage and entrusted them with the survival and future of the human race. Time is of the essence. Destroy DARK Take wings, legendary soldiers.</desc>
+		<releasedate>19860101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./mtetrisc.zip</path>
+		<name>Magical Tetris Challenge</name>
+		<desc>Capcom and Disney join forces to bring you the Magical Tetris Challenge. Choose either Mickey, Minnie, Donald or Goofy and compete in competitive battles of everyone&amp;apos;s favourite block game from Mother Russia, Tetris.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Puzzle / Puzzle / Fall</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./nbajamte.zip</path>
+		<name>Nba Jam Te</name>
+		<desc>An update of the classic &amp;apos;NBA JAM&amp;apos;. New players, new features but still the same classic gameplay.</desc>
+		<releasedate>19940101T000000</releasedate>
+		<developer>Midway</developer>
+		<publisher>Midway</publisher>
+		<genre>Sports / Sports / Basketball</genre>
+		<players>1-4</players>
+		<rating>0.9</rating>
+	</game>
+	<game>
+		<path>./plsmaswd.zip</path>
+		<name>Star Gladiator 2 - Nightmare Of Bilstein</name>
+		<desc>Plasma Sword: Nightmare of Bilstein is the successor of Star Gladiator released for Playstation. Like its predecessor it was first released on Arcade before being ported to the Dreamcast.
+The game features 22 anime-like characters in a 3-dimensional futuristic world, except for the backgrounds and the menus, which are plain 2D bitmaps without a lot of movement. The stages are unlimited in all directions, so it&amp;apos;s not possible to fall off the edge. The speciality of this game are the so called &amp;amp;quot;plasma moves&amp;amp;quot;, visually very appealing special moves which fill the screen and can be executed when you have collected enough &amp;amp;quot;plasma power&amp;amp;quot;. Despite of the 22 characters there are only 11 different move layouts, as one layout is shared by two characters.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.9</rating>
+	</game>
+	<game>
+		<path>./qsangoku.zip</path>
+		<name>Quiz Sangokushi</name>
+		<desc>As the title implies, this is primarily a quiz game; however, it also has elements of strategy. It is possible to play against the computer or compete with another player. The strategy part of the game is set in the Three Kingdoms era. The player chooses one of the famous historical leaders from the time period, and the country he/she plans to invade. Each leader has different statistics (such as &amp;amp;quot;knowledge&amp;amp;quot;), which influence the difficulty of the following trivia questions.
+The timed quiz begins immediately after the choice of a &amp;amp;quot;war scenario&amp;amp;quot;, depicted as a &amp;amp;quot;battle of minds&amp;amp;quot; between famous Three Kingdoms characters. However, the quiz itself is dedicated to Japanese geography, history, and pop culture, having nothing to do with the history of China. On several occasions, the players are also able to choose exactly in which field to compete (Japanese popular music, anime, sports, etc.).</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Quiz / Quiz / Japanese</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./qsound_hle.zip</path>
+		<name>ZZZ(notgame):qsound</name>
+	</game>
+	<game>
+		<path>./qtono1.zip</path>
+		<name>Quiz Tonosama No Yabou</name>
+		<desc>It is a quiz game with a feudal Japanese war theme.</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Quiz / Quiz / Japanese</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./rushcrsh.zip</path>
+		<name>Speed Rumbler, The</name>
+		<desc>The Speed Rumbler is a action game where the player races against the clock in an armored car piloted by Super Joe, destroying other cars and saving captives along the way. Super Joe&amp;apos;s car is armed with a gun that he can use to shoot down enemy cars, but the enemy cars have a few tricks up their sleeve, so Super Joe should always be on guard. As the player progresses through the game&amp;apos;s six stages, Super Joe can be given a boost by saving captives, who then award him with bonus points, increased fire power, or speed-ups. If Super Joe&amp;apos;s car is destroyed, he can continue the fight on foot with his rifle. But unfortunately, Super Joe is not as powerful as his car - one hit and he&amp;apos;s history. Super Joe has 24 &amp;amp;quot;hours&amp;amp;quot; to destroy Zapper. The game is over when Super Joe runs out of lives or time - or if he successfully completes his mission.</desc>
+		<releasedate>19860101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shooter / Shooter / Vehicle, Vertical</genre>
+		<players>1-2</players>
+		<rating>0.9</rating>
+	</game>
+	<game>
+		<path>./sbxc.zip</path>
+		<name>Sengoku Basara X Cross</name>
+		<desc>Sengoku Basara X is a spin-off of the Sengoku Basara series, developed by Arc System Works (well-known at the time for the Guilty Gear series) in the style of their one-on-one fighting games.</desc>
+		<releasedate>20080101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./sectionz.zip</path>
+		<name>Section Z</name>
+		<desc>As a sole astronaut, you must penetrate the Balangool alien spacecraft and destroy the L-Brain.The player maneuvers the space ranger throughout the enemy space station, which consists of 26 alphabetically ordered sections, from A to the titular Section Z. The game is divided into five stages, each consisting of five sections (the final stage having six). The player will fight a boss at the end of each stage. The game&amp;apos;s stages alternate between horizontal and vertical-scrolling. The player will lose a life every time they get hit. Additional lives can be obtained if the player achieves a high enough score. The controls consist of two buttons, one for shooting and the other for changing the character&amp;apos;s aim to the left or right. This allows the player to shoot in one direction while moving away in the opposite. By destroying certain dome-shaped containers, the player can obtain one of three power-up items represented by letters: S (speed), P (power), and B (bonus points).</desc>
+		<releasedate>19850101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shooter / Shooter / Plane / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./sf.zip</path>
+		<name>Street Fighter</name>
+		<desc>Martial arts masters Ryu and Ken enter a worldwide martial arts tournament spanning 5 nations as they face 10 of the world&amp;apos;s greatest fighters. The game can be played alone or with 2 players competing, with Player 1 taking the role of Ryu and Player 2 as Ken. The predecessor to the ultra-popular &amp;amp;quot;Street Fighter II - The World Warrior&amp;amp;quot;.</desc>
+		<releasedate>19870101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.9</rating>
+	</game>
+	<game>
+		<path>./sfex.zip</path>
+		<name>Street Fighter Ex</name>
+		<desc>Street Fighter EX is a 2D fighting game with 3D graphics, released for arcade machines in 1996. It was a joint production between Capcom and Arika, although Arika alone was responsible for programming. It was the first Street Fighter game with polygonal graphics.
+The Street Fighter EX fighting system uses the fighting systems of the Street Fighter II and Street Fighter Alpha series. It plays like a 2D fighting game, but certain moves can be zoomed in and out thanks to the 3D graphics. The game uses special moves and Super Combos similar to previous games in the series. As with Street Fighter Alpha and Darkstalkers, the Super Combo meter, used to perform these and other moves, is divided into three levels. The game introduces several new features to enhance the player&amp;apos;s combat options.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./sfex2.zip</path>
+		<name>Street Fighter Ex2</name>
+		<desc>Street Fighter EX2 is a 3-D game, in the normally-2-D Street Fighter game series.</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./sfex2p.zip</path>
+		<name>Street Fighter Ex2 Plus</name>
+		<desc>This is an improved Street Fighter EX 2 version, including the various game modes of Street Fighter EX+, notably the Expert mode, which was the main feature of the original title. It adds various bonuses, like the satellite destruction, or the fight against a Cycloid, which can only be beaten in the new Excel mode, the new gameplay mechanic of EX 2.</desc>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Arika</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./sfexp.zip</path>
+		<name>Street Fighter Ex Plus</name>
+		<desc>This arcade-only update of Street Fighter EX makes some hidden characters selectable.</desc>
+		<releasedate>19970101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./sftm.zip</path>
+		<name>Street Fighter - The Movie</name>
+		<desc>Shadaloo - The world&amp;apos;s most dangerous crime-infested city located in Southeast Asia. When UN sent a team here to rescue the refugees, 63 of them were taken hostage by General Bison, the dictator of Shadaloo who owns a high-tech weapon army. Bison demanded a ransom of $20 billion for their release. Now the UN has decided to send an emergency force to Shadaloo under the command of Colonel Guile! As the entire world anxiously watches the situation unfold, the intentions, the fighting spirits, and the ambitions of the world warriors are ready to explode in Shadaloo!</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Incredible Technologies</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./shiryu2.zip</path>
+		<name>Strider 2</name>
+		<desc>Strider Hiryu 2 is a direct sequel to the superb 1989 original, the player once again takes on the role of Strider Hiryu; a ninja who wields a deadly plasma-ejecting cypher called the &amp;apos;Falchion&amp;apos;. Players start the game by selecting one of three difficult missions, with a fourth becoming available once the initial three are completed. Completing the fourth mission will unlock the final &amp;apos;boss&amp;apos; mission, in which the player must battle a number of bosses which includes the rogue &amp;apos;Strider Hien&amp;apos; from the first Strider game. Once all missions are completed, the character of Strider Hien - who wields two ranged cyphers - is unlocked.</desc>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Platform / Fighter Scrolling</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./sidearms.zip</path>
+		<name>Side Arms - Hyper Dyne</name>
+		<desc>An evil alien race called the &amp;apos;Bozon&amp;apos; are trying to wipe out Mankind, and Lieutenant Henry and Sergent Sanders are given the responsibility of saving the Human Race. They each climb into a Mobilsuit - a jet-powered, heavily armoured combat suit - and set out on their mission. 
+Side Arms is a horizontally - and occasionally vertically - scrolling shoot-em-up for one or two players. Each player has two fire buttons, one for shooting ahead and one for shooting behind; crucial for a game in which enemies attack from all directions. Shooting certain enemies will reveal power-ups - displayed as &amp;apos;POW&amp;apos; icons - and shooting the icons will either change their type, or reveal a special weapon. </desc>
+		<releasedate>19860101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./slipstrm.zip</path>
+		<name>Slip Stream</name>
+		<desc>Slipstream is a sprite-based Formula One racing game featuring four different race tracks; Germany, Japan, Australia and the obligatory Monaco.
+players can chose to race in any one of eight different F-1 racing cars, with each offering different levels of handling, acceleration, speed and grip. The game also offers three different play modes; Time Trial (raced over a single course), World Championship (raced over all four courses) and Time Trial (also raced over all four courses).
+Each car has a basic high and low gear. Also, as the player races the course, a &amp;apos;Turbo&amp;apos; meter builds up. The Turbo will occasionally kick in and give the player&amp;apos;s car a temporary speed boost. Rival cars are also able to turbo-boost.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Racing, Driving / Racing TPV</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./sonson.zip</path>
+		<name>Son Son</name>
+		<desc>Son Son is a 2-D sidescrolling platformer. The screen scrolls automatically, only stopping to fight major enemies. The screen features six continuous platforms that occasionally feature small gaps. Sonson and Tonton walk automatically across these platforms. Pressing up or down will cause them to jump up or down to the next platform. Pressing left causes them to move more slowly than the screen scrolls, and right, faster. The duo have only one attack - the ability to fire energy blasts from their staves. Touching an enemy or an unfriendly projectile causes the player to lose a life. If a player has any additional lives, they will return to the screen riding on a cloud that will give them temporary invincibility. If the player presses the control stick in any direction, the cloud will disappear and the character will resume its usual walking mode. The cloud will eventually disappear on its own if the control stick is not used.</desc>
+		<releasedate>19840101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Platform / Shooter Scrolling</genre>
+		<players>1-2</players>
+		<rating>0.9</rating>
+	</game>
+	<game>
+		<path>./starglad.zip</path>
+		<name>Star Gladiator Episode I - Final Crusade</name>
+		<desc>Set in the 24th Century, this 3D fighter pits humans against humanoids. Combo systems and counter attacks are all there, as well as some strange characters, especially Saturn who uses two yo-yos as his main weapon.
+Characters special moves in this game are called Plasma Combos and they are triggered by putting together a series of basic attacks. There are three types Plasma Combos, Hayato and Gerelt have Type A combos, Gamof, Saturn, Vector and Gore have Type B, and Zelkin, Rimgal and June have Type K. There&amp;apos;s also a Plasma Final attack which becomes available if, after the fifth Plasma Combo, the player executes a special attack followed by pressing a specific direction button (the manual does not say what these are - it&amp;apos;s up to the player to work it out)</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./tgmj.zip</path>
+		<name>Tetris The Grand Master</name>
+		<desc>TGM gameplay is similar to other Tetris games. The player must move and rotate the falling tetrominoes to form horizontal lines which, once complete, are removed. During the game, the game automatically assigns a rank to the player according to their score. This, starting at 9, can reach a maximum of GM rank (Grand Master).</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Arika</developer>
+		<publisher>Capcom</publisher>
+		<genre>Puzzle / Puzzle / Fall</genre>
+		<players>1-2</players>
+		<rating>0.9</rating>
+	</game>
+	<game>
+		<path>./tigeroad.zip</path>
+		<name>Tiger Road</name>
+		<desc>Tiger Road is a beat &amp;apos;em up in which you (as Lee Wong) must rescue the village children from the evil Ryo Ken Oh. Many levels are horizontally scrolling, although with high ledges to jump onto and follow for a slightly different path. Magic urns containing improved weapons appear frequently. Most enemies are easy to attack and only need one hit to kill, although they come at you in large hordes. Once you get to the indoor sections you will find big enemies with the ability to kill you with one hit, in sections set on multiple levels complete with stairways.</desc>
+		<releasedate>19870101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Platform / Fighter Scrolling</genre>
+		<players>1-2</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./trojan.zip</path>
+		<name>Trojan</name>
+		<desc>The game consist of six stages, where the player will face the usual series of small fry enemies, as well as a sub-boss at the middle of each stage and a boss at the end. The player is allowed to start the game at any of the six stages. However, the player must play through the entire game again after defeating the final boss, Achilles, in order to see the true ending (similarly to Ghosts&amp;apos;n Goblins). The player can continue after a game over depending on the dip switch settings.</desc>
+		<releasedate>19860101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Platform / Platform / Fighter Scrolling</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./ts2.zip</path>
+		<name>Battle Arena Toshinden 2</name>
+		<desc>Battle Arena Toshinden 2 is a 3-D, weapons-based fighting game featuring a total of 15 different fighters - 11 main fighters, 2 hidden fighters and 2 bosses. Battles take place in a number of 3-D rendered arenas. Unlike most other 3-D fighters of the time - in which only the graphics are 3-D, with the actual fighting taking place on a 2-D plane - Battle Arena Toshinden features wholly 3-D gameplay that allows players to dive out of the path of their opponent&amp;apos;s attacks.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Tamsoft</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./vulgus.zip</path>
+		<name>Vulgus</name>
+		<desc>Vulgus is pretty simple. You just pilot a spaceship and blast countless enemies. That is what is fun about this game. There is nothing complicated, just pure blasting. You only have two weapons, your blaster, and a limited supply of bombs. This title uses the time honored top-down vertically scrolling format. The background moves eternally forward, but you can move all around the screen, and can make the screen scroll both left and right. Your enemies consist of an assortment of fairly realistic looking spacecraft, some of which have a distinctive &amp;apos;insectoid&amp;apos; look to them. This game is endless and it doesn&amp;apos;t seem to have a level format. You just move forward and shoot. The backgrounds will change from time to time from planetary surfaces to space scenes and eventually they will start repeating once you blast this particularly large alien formation.</desc>
+		<releasedate>19840101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./zgundm.zip</path>
+		<name>Mobile Suit Z-gundam - A.e.u.g. Vs Titans</name>
+		<desc>Mobile Suit Z-Gundam: AEUG Vs. Titans is the sequel to Mobile Suit Gundam: Federation Vs Zion from 2001. The story takes place 7 years after the first game, up to 4 players can play simultaneously in 2 vs 2 battles. A new Hyper Combo system is added, allow two players to execute dual attacks. There are more than 15 playable characters, and certain ones (such as Z Gundam) can transform in the middle of the battle.</desc>
+		<releasedate>20030101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Banpresto</publisher>
+		<genre>Shooter / Shooter / TPV</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./zgundmdx.zip</path>
+		<name>Mobile Suit Z-gundam - A.e.u.g. Vs Titans Dx</name>
+		<desc>Mobile Suit Z Gundam: AEUG vs. Titans DX is a video game adaptation from the Mobile Suit Zeta Gundam anime. The DX version is an upgrade of Mobile Suit Z Gundam: AEUG vs. Titans</desc>
+		<releasedate>20040101T000000</releasedate>
+		<developer>Banpresto</developer>
+		<publisher>Banpresto</publisher>
+		<genre>Shooter / Shooter / TPV</genre>
+		<players>1-2</players>
+	</game>
+</gameList>

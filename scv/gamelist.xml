@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./Basic Nyuumon (Japan) (En).zip</path>
+		<name>Basic Nyuumon</name>
+		<desc>This cartridge offers:
+- a Basic language (!)
+- a character design tool..
+- and 4 games: Break Out, Block Vader, Fluit Squash and Block River.</desc>
+		<releasedate>19850101T000000</releasedate>
+		<developer>Epoch</developer>
+		<publisher>Epoch</publisher>
+		<genre>Educational</genre>
+		<players>1</players>
+	</game>
+</gameList>

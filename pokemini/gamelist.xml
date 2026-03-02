@@ -1,0 +1,442 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./Lunch Time (Europe) (Demo) (Pokemon Channel).zip</path>
+		<name>Snorlax&amp;apos;s Lunch Time</name>
+		<desc>Snorlax&amp;apos;s Lunch Time is an unused Pokémon Party Mini mini game that could be found amongst the other mini games in Pokémon Channel for the Nintendo GameCube.</desc>
+		<releasedate>20030718T000000</releasedate>
+		<developer>Ambrella</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pichu Bros. Mini (Japan).zip</path>
+		<name>Pichu Bros. Mini</name>
+		<desc>Pichu Bros. Mini? is a collection of several mini games, similar to Pokémon Party Mini.</desc>
+		<releasedate>20020809T000000</releasedate>
+		<developer>Denyusha</developer>
+		<publisher>The Pokémon Company</publisher>
+		<genre>Casual Game</genre>
+		<players>1-10</players>
+	</game>
+	<game>
+		<path>./Pichu Bros. Mini - Hoppip's Jump Match (Japan) (Preview).zip</path>
+		<name>Pichu Bros. Mini - Hoppip&amp;apos;s Jump Match</name>
+		<desc>The game stars the Pichu Bros. that starred in the anime and in Pokémon Channel. It features six mini-games and is a similar to Pokémon Party mini, so much so that this can be considered the game&amp;apos;s successor. While the game&amp;apos;s main characters are Pichu, there are a variety of other Pokémon present as well such as Pikachu, Hoppip, Teddiursa, Cubone, and others.</desc>
+		<releasedate>20020809T000000</releasedate>
+		<developer>Denyusha</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casual Game</genre>
+		<players>1-10</players>
+	</game>
+	<game>
+		<path>./Pichu Bros. Mini - Netsukikyuu (Japan) (Preview).zip</path>
+		<name>Pichu Bros. Mini - Skateboard</name>
+		<desc>Skate Pichu is a mini-game where you control a Pichu riding a skateboard. Pichu&amp;apos;s skate path is filled with ramps, which you must jump over by shaking the Pokemon Mini device. A well-timed jump will result in a speed bonus. A poorly timed jump will lose you the game. The goal is to skate as far as possible and earn as many points as possible.</desc>
+		<releasedate>20020809T000000</releasedate>
+		<developer>Denyusha</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pichu Bros. Mini - Skateboard (Japan) (Preview).zip</path>
+		<name>Pichu Bros. Mini - Skateboard</name>
+		<desc>Skate Pichu is a mini-game where you control a Pichu riding a skateboard. Pichu&amp;apos;s skate path is filled with ramps, which you must jump over by shaking the Pokemon Mini device. A well-timed jump will result in a speed bonus. A poorly timed jump will lose you the game. The goal is to skate as far as possible and earn as many points as possible.</desc>
+		<releasedate>20020809T000000</releasedate>
+		<developer>Denyusha</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Anime Card Daisakusen (Japan).zip</path>
+		<name>Pokémon Zany Cards</name>
+		<desc>Pokémon Zany Cards is a small collection of four card games featuring Pokémon-oriented cards.</desc>
+		<releasedate>20011204T000000</releasedate>
+		<developer>Denyusha</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casino / Cards / Casino</genre>
+		<players>1-5</players>
+	</game>
+	<game>
+		<path>./Pokemon Party Mini (Europe).zip</path>
+		<name>Pokémon Party Mini</name>
+		<desc>Pokémon Party Mini is a collection of several minigames, including: Hitmonchan&amp;apos;s Boxing, where you shake the system to ?punch&amp;apos;; Pikachu&amp;apos;s Rocket Start, a game where you have to launch off a starting line before another Pokémon; Bellossom&amp;apos;s Dance, a DDR-like game; Chansey&amp;apos;s Dribble, kick the ball to the finish line as quickly as possible; Slowking&amp;apos;s Judge, predict if the tennis ball will land in or out of the court; Sneasel&amp;apos;s Fakeout, a rock-paper-scissors-like game for two players; Battlefield, where two to six players battle for the highest score; and Celebi&amp;apos;s Clock, which is essentially a clock with date, alarm and stopwatch function.</desc>
+		<releasedate>20020314T000000</releasedate>
+		<developer>Denyusha</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casual Game</genre>
+		<players>1-6</players>
+	</game>
+	<game>
+		<path>./Pokemon Party Mini (Japan).zip</path>
+		<name>Pokémon Party Mini</name>
+		<desc>Pokémon Party Mini is a collection of several minigames, including: Hitmonchan&amp;apos;s Boxing, where you shake the system to ?punch&amp;apos;; Pikachu&amp;apos;s Rocket Start, a game where you have to launch off a starting line before another Pokémon; Bellossom&amp;apos;s Dance, a DDR-like game; Chansey&amp;apos;s Dribble, kick the ball to the finish line as quickly as possible; Slowking&amp;apos;s Judge, predict if the tennis ball will land in or out of the court; Sneasel&amp;apos;s Fakeout, a rock-paper-scissors-like game for two players; Battlefield, where two to six players battle for the highest score; and Celebi&amp;apos;s Clock, which is essentially a clock with date, alarm and stopwatch function.</desc>
+		<releasedate>20020314T000000</releasedate>
+		<developer>Denyusha</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casual Game</genre>
+		<players>1-6</players>
+	</game>
+	<game>
+		<path>./Pokemon Party Mini (USA).zip</path>
+		<name>Pokémon Party Mini</name>
+		<desc>Pokémon Party Mini is a collection of several minigames, including: Hitmonchan&amp;apos;s Boxing, where you shake the system to ?punch&amp;apos;; Pikachu&amp;apos;s Rocket Start, a game where you have to launch off a starting line before another Pokémon; Bellossom&amp;apos;s Dance, a DDR-like game; Chansey&amp;apos;s Dribble, kick the ball to the finish line as quickly as possible; Slowking&amp;apos;s Judge, predict if the tennis ball will land in or out of the court; Sneasel&amp;apos;s Fakeout, a rock-paper-scissors-like game for two players; Battlefield, where two to six players battle for the highest score; and Celebi&amp;apos;s Clock, which is essentially a clock with date, alarm and stopwatch function.</desc>
+		<releasedate>20020314T000000</releasedate>
+		<developer>Denyusha</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casual Game</genre>
+		<players>1-6</players>
+	</game>
+	<game>
+		<path>./Pokemon Party Mini - Baseline Judge (Europe) (GameCube).zip</path>
+		<name>Pokemon Party Mini - Baseline Judge</name>
+		<desc>The player (a Slowking) is the judge of a tennis court. The object of the game is to watch the tennis balls go by and make the correct call based on where they land. If they land to the left of the line, they&amp;apos;re in. If they land to the right or go straight through without landing, they&amp;apos;re out. The A button makes Slowking rule an out, and the B button makes it rule an in. Rather quickly, the game begins to get tricky; A ball may suddenly change direction in midair, making it land in when it looked like an out, or vice versa; a ball may also vanish for a second, then reappear as it hits the ground; Two balls may appear simultaneously (the trick with this one is to only rule the ball that can actually be seen hitting the ground). If Slowking makes an incorrect call, the game is over. Failing to make a call in time is counted as an incorrect call.
+This minigame was emulated onto Pokémon Channel as an entire Pokémon mini cartridge.</desc>
+		<releasedate>20011116T000000</releasedate>
+		<developer>Ambrella</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Party Mini - Baseline Judge (Japan) (GameCube).zip</path>
+		<name>Pokemon Party Mini - Baseline Judge</name>
+		<desc>The player (a Slowking) is the judge of a tennis court. The object of the game is to watch the tennis balls go by and make the correct call based on where they land. If they land to the left of the line, they&amp;apos;re in. If they land to the right or go straight through without landing, they&amp;apos;re out. The A button makes Slowking rule an out, and the B button makes it rule an in. Rather quickly, the game begins to get tricky; A ball may suddenly change direction in midair, making it land in when it looked like an out, or vice versa; a ball may also vanish for a second, then reappear as it hits the ground; Two balls may appear simultaneously (the trick with this one is to only rule the ball that can actually be seen hitting the ground). If Slowking makes an incorrect call, the game is over. Failing to make a call in time is counted as an incorrect call.
+This minigame was emulated onto Pokémon Channel as an entire Pokémon mini cartridge.</desc>
+		<releasedate>20011116T000000</releasedate>
+		<developer>Ambrella</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Party Mini - Baseline Judge (USA) (GameCube).zip</path>
+		<name>Pokemon Party Mini - Baseline Judge</name>
+		<desc>The player (a Slowking) is the judge of a tennis court. The object of the game is to watch the tennis balls go by and make the correct call based on where they land. If they land to the left of the line, they&amp;apos;re in. If they land to the right or go straight through without landing, they&amp;apos;re out. The A button makes Slowking rule an out, and the B button makes it rule an in. Rather quickly, the game begins to get tricky; A ball may suddenly change direction in midair, making it land in when it looked like an out, or vice versa; a ball may also vanish for a second, then reappear as it hits the ground; Two balls may appear simultaneously (the trick with this one is to only rule the ball that can actually be seen hitting the ground). If Slowking makes an incorrect call, the game is over. Failing to make a call in time is counted as an incorrect call.
+This minigame was emulated onto Pokémon Channel as an entire Pokémon mini cartridge.</desc>
+		<releasedate>20011116T000000</releasedate>
+		<developer>Ambrella</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Party Mini - Chansey's Dribble (Europe) (GameCube).zip</path>
+		<name>Pokemon Party Mini - Ricochet Dribble</name>
+		<desc>The player (a Chansey) must kick the ball to the finish line as quickly as possible. The only buttons necessary are the left and right arrows on the D-pad, as Chansey moves forward automatically. The player must ensure that whenever Chansey approaches the soccer ball, it hits the ball as close to dead center as possible. If Chansey hits the ball more to the side, it will zigzag wildly and become harder to hit. If Chansey misses the ball, it will dash back behind the ball (the player can shake the game to speed this up), wasting precious seconds.
+This minigame was emulated onto Pokémon Channel as an entire Pokémon mini cartridge.</desc>
+		<releasedate>20011116T000000</releasedate>
+		<developer>Ambrella</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Party Mini - Pikachu's Rocket Start (Europe) (GameCube).zip</path>
+		<name>Pokemon Party Mini - Rocket Start</name>
+		<desc>An Elekid pits the player (a Pikachu) against a Rattata, an Eevee, and even another Pikachu. The object of the game is to make Pikachu start running as soon as Elekid gives the signal (the system rumbles), and make it start before its opponent. Pikachu can be made to run by pressing any button or shaking the system. If Pikachu starts before Elekid&amp;apos;s signal, or if Pikachu loses a race, the game is over.
+This minigame was emulated onto Pokémon Channel as an entire Pokémon mini cartridge.</desc>
+		<releasedate>20011116T000000</releasedate>
+		<developer>Ambrella</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Party Mini - Ricochet Dribble (Japan) (GameCube).zip</path>
+		<name>Pokemon Party Mini - Ricochet Dribble</name>
+		<desc>The player (a Chansey) must kick the ball to the finish line as quickly as possible. The only buttons necessary are the left and right arrows on the D-pad, as Chansey moves forward automatically. The player must ensure that whenever Chansey approaches the soccer ball, it hits the ball as close to dead center as possible. If Chansey hits the ball more to the side, it will zigzag wildly and become harder to hit. If Chansey misses the ball, it will dash back behind the ball (the player can shake the game to speed this up), wasting precious seconds.
+This minigame was emulated onto Pokémon Channel as an entire Pokémon mini cartridge.</desc>
+		<releasedate>20011116T000000</releasedate>
+		<developer>Ambrella</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Party Mini - Ricochet Dribble (USA) (GameCube).zip</path>
+		<name>Pokemon Party Mini - Ricochet Dribble</name>
+		<desc>The player (a Chansey) must kick the ball to the finish line as quickly as possible. The only buttons necessary are the left and right arrows on the D-pad, as Chansey moves forward automatically. The player must ensure that whenever Chansey approaches the soccer ball, it hits the ball as close to dead center as possible. If Chansey hits the ball more to the side, it will zigzag wildly and become harder to hit. If Chansey misses the ball, it will dash back behind the ball (the player can shake the game to speed this up), wasting precious seconds.
+This minigame was emulated onto Pokémon Channel as an entire Pokémon mini cartridge.</desc>
+		<releasedate>20011116T000000</releasedate>
+		<developer>Ambrella</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Party Mini - Rocket Start (USA) (GameCube).zip</path>
+		<name>Pokemon Party Mini - Rocket Start</name>
+		<desc>An Elekid pits the player (a Pikachu) against a Rattata, an Eevee, and even another Pikachu. The object of the game is to make Pikachu start running as soon as Elekid gives the signal (the system rumbles), and make it start before its opponent. Pikachu can be made to run by pressing any button or shaking the system. If Pikachu starts before Elekid&amp;apos;s signal, or if Pikachu loses a race, the game is over.
+This minigame was emulated onto Pokémon Channel as an entire Pokémon mini cartridge.</desc>
+		<releasedate>20011116T000000</releasedate>
+		<developer>Ambrella</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Party Mini - Slowking's Judge (Europe) (GameCube).zip</path>
+		<name>Pokemon Party Mini - Baseline Judge</name>
+		<desc>The player (a Slowking) is the judge of a tennis court. The object of the game is to watch the tennis balls go by and make the correct call based on where they land. If they land to the left of the line, they&amp;apos;re in. If they land to the right or go straight through without landing, they&amp;apos;re out. The A button makes Slowking rule an out, and the B button makes it rule an in. Rather quickly, the game begins to get tricky; A ball may suddenly change direction in midair, making it land in when it looked like an out, or vice versa; a ball may also vanish for a second, then reappear as it hits the ground; Two balls may appear simultaneously (the trick with this one is to only rule the ball that can actually be seen hitting the ground). If Slowking makes an incorrect call, the game is over. Failing to make a call in time is counted as an incorrect call.
+This minigame was emulated onto Pokémon Channel as an entire Pokémon mini cartridge.</desc>
+		<releasedate>20011116T000000</releasedate>
+		<developer>Ambrella</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Pinball Mini (Japan) (Demo) (Pokemon Channel).zip</path>
+		<name>Pokémon Pinball Mini</name>
+		<desc>Pokémon Pinball mini? is a pinball game with several levels where a Diglett or a Pikachu acts as the ?bumping&amp;apos; mechanism.</desc>
+		<releasedate>20020316T000000</releasedate>
+		<developer>Jupiter</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Pinball</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Pinball Mini (Japan).zip</path>
+		<name>Pokémon Pinball Mini</name>
+		<desc>Pokémon Pinball mini? is a pinball game with several levels where a Diglett or a Pikachu acts as the ?bumping&amp;apos; mechanism.</desc>
+		<releasedate>20020316T000000</releasedate>
+		<developer>Jupiter</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Pinball</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Pinball Mini (USA, Europe).zip</path>
+		<name>Pokémon Pinball Mini</name>
+		<desc>Pokémon Pinball mini? is a pinball game with several levels where a Diglett or a Pikachu acts as the ?bumping&amp;apos; mechanism.</desc>
+		<releasedate>20020316T000000</releasedate>
+		<developer>Jupiter</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Pinball</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Pinball Mini (USA, Europe, Australia) (Demo) (Pokemon Channel).zip</path>
+		<name>Pokémon Pinball Mini</name>
+		<desc>Pokémon Pinball mini? is a pinball game with several levels where a Diglett or a Pikachu acts as the ?bumping&amp;apos; mechanism.</desc>
+		<releasedate>20020316T000000</releasedate>
+		<developer>Jupiter</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Pinball</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Puzzle Collection (France) (GameCube Preview).zip</path>
+		<name>Pokémon Puzzle Collection</name>
+		<desc>Pokémon Puzzle Collection is a collection of different puzzle games such as: Shadow Puzzle, where different shapes are put together to make an image of a Pokémon; Motion Puzzle, a sliding game where an image of a Pokémon has to be unscrambled; Escape, where one has to move blocks to let a Pokémon out of a maze; and a bonus for completing most of your Minidex is the game Power On, a ?Pipe Dream&amp;apos;-like game where one has to connect a Pikachu to a light bulb, creating a circuit).</desc>
+		<releasedate>20020314T000000</releasedate>
+		<developer>Jupiter</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Puzzle Collection (France).zip</path>
+		<name>Pokémon Puzzle Collection</name>
+		<desc>Pokémon Puzzle Collection is a collection of different puzzle games such as: Shadow Puzzle, where different shapes are put together to make an image of a Pokémon; Motion Puzzle, a sliding game where an image of a Pokémon has to be unscrambled; Escape, where one has to move blocks to let a Pokémon out of a maze; and a bonus for completing most of your Minidex is the game Power On, a ?Pipe Dream&amp;apos;-like game where one has to connect a Pikachu to a light bulb, creating a circuit).</desc>
+		<releasedate>20020314T000000</releasedate>
+		<developer>Jupiter</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Puzzle Collection (Germany) (GameCube Preview).zip</path>
+		<name>Pokémon Puzzle Collection</name>
+		<desc>Pokémon Puzzle Collection is a collection of different puzzle games such as: Shadow Puzzle, where different shapes are put together to make an image of a Pokémon; Motion Puzzle, a sliding game where an image of a Pokémon has to be unscrambled; Escape, where one has to move blocks to let a Pokémon out of a maze; and a bonus for completing most of your Minidex is the game Power On, a ?Pipe Dream&amp;apos;-like game where one has to connect a Pikachu to a light bulb, creating a circuit).</desc>
+		<releasedate>20020314T000000</releasedate>
+		<developer>Jupiter</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Puzzle Collection (Germany).zip</path>
+		<name>Pokémon Puzzle Collection</name>
+		<desc>Pokémon Puzzle Collection is a collection of different puzzle games such as: Shadow Puzzle, where different shapes are put together to make an image of a Pokémon; Motion Puzzle, a sliding game where an image of a Pokémon has to be unscrambled; Escape, where one has to move blocks to let a Pokémon out of a maze; and a bonus for completing most of your Minidex is the game Power On, a ?Pipe Dream&amp;apos;-like game where one has to connect a Pikachu to a light bulb, creating a circuit).</desc>
+		<releasedate>20020314T000000</releasedate>
+		<developer>Jupiter</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Puzzle Collection (Japan) (GameCube).zip</path>
+		<name>Pokémon Puzzle Collection</name>
+		<desc>Pokémon Puzzle Collection is a collection of different puzzle games such as: Shadow Puzzle, where different shapes are put together to make an image of a Pokémon; Motion Puzzle, a sliding game where an image of a Pokémon has to be unscrambled; Escape, where one has to move blocks to let a Pokémon out of a maze; and a bonus for completing most of your Minidex is the game Power On, a ?Pipe Dream&amp;apos;-like game where one has to connect a Pikachu to a light bulb, creating a circuit).</desc>
+		<releasedate>20020314T000000</releasedate>
+		<developer>Jupiter</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Puzzle Collection (Japan).zip</path>
+		<name>Pokémon Puzzle Collection</name>
+		<desc>Pokémon Puzzle Collection is a collection of different puzzle games such as: Shadow Puzzle, where different shapes are put together to make an image of a Pokémon; Motion Puzzle, a sliding game where an image of a Pokémon has to be unscrambled; Escape, where one has to move blocks to let a Pokémon out of a maze; and a bonus for completing most of your Minidex is the game Power On, a ?Pipe Dream&amp;apos;-like game where one has to connect a Pikachu to a light bulb, creating a circuit).</desc>
+		<releasedate>20020314T000000</releasedate>
+		<developer>Jupiter</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Puzzle Collection (USA) (GameCube Preview).zip</path>
+		<name>Pokémon Puzzle Collection</name>
+		<desc>Pokémon Puzzle Collection is a collection of different puzzle games such as: Shadow Puzzle, where different shapes are put together to make an image of a Pokémon; Motion Puzzle, a sliding game where an image of a Pokémon has to be unscrambled; Escape, where one has to move blocks to let a Pokémon out of a maze; and a bonus for completing most of your Minidex is the game Power On, a ?Pipe Dream&amp;apos;-like game where one has to connect a Pikachu to a light bulb, creating a circuit).</desc>
+		<releasedate>20020314T000000</releasedate>
+		<developer>Jupiter</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Puzzle Collection (USA, Europe).zip</path>
+		<name>Pokémon Puzzle Collection</name>
+		<desc>Pokémon Puzzle Collection is a collection of different puzzle games such as: Shadow Puzzle, where different shapes are put together to make an image of a Pokémon; Motion Puzzle, a sliding game where an image of a Pokémon has to be unscrambled; Escape, where one has to move blocks to let a Pokémon out of a maze; and a bonus for completing most of your Minidex is the game Power On, a ?Pipe Dream&amp;apos;-like game where one has to connect a Pikachu to a light bulb, creating a circuit).</desc>
+		<releasedate>20020314T000000</releasedate>
+		<developer>Jupiter</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Puzzle Collection Vol. 2 (Japan).zip</path>
+		<name>Pokémon Puzzle Collection Vol. 2</name>
+		<desc>Pokémon Puzzle Collection Vol. 2 is similar to the first puzzle collection, but some games are different and there are 80 new puzzles.</desc>
+		<releasedate>20020426T000000</releasedate>
+		<developer>Jupiter</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Race Mini (Japan) (Preview).zip</path>
+		<name>Pokémon Race Mini</name>
+		<desc>A traditional side-scrolling racing action game. Play as Pikachu and race against other Pokémon. If you win, more and more new Pokémon will appear.</desc>
+		<releasedate>20020719T000000</releasedate>
+		<developer>Jupiter</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Pokemon Race Mini (Japan).zip</path>
+		<name>Pokémon Race Mini</name>
+		<desc>A traditional side-scrolling racing action game. Play as Pikachu and race against other Pokémon. If you win, more and more new Pokémon will appear.</desc>
+		<releasedate>20020719T000000</releasedate>
+		<developer>Jupiter</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Pokemon Shock Tetris (Japan).zip</path>
+		<name>Pokémon Tetris</name>
+		<desc>As a variation on the Tetris gameplay them, the game used the motion detection feature of the Pokémon Mini hardware for the players to rotate the falling tetrominoes, and the player received a mild force feedback response to clearing lines of blocks....</desc>
+		<releasedate>20020321T000000</releasedate>
+		<developer>Nintendo</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Puzzle / Fall / Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Sodateyasan Mini (Japan).zip</path>
+		<name>Pokémon Breeder Mini</name>
+		<desc>Pokémon Breeder Mini (also known as Pokemon Sodateyasan Mini) is a Tamagotchi-like life simulation, in which the player cares for a young Pokémon, such as Mudkip.</desc>
+		<releasedate>20021214T000000</releasedate>
+		<developer>Jupiter</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Simulation</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Tetris (Europe) (En,Fr,De).zip</path>
+		<name>Pokémon Tetris</name>
+		<desc>As a variation on the Tetris gameplay them, the game used the motion detection feature of the Pokémon Mini hardware for the players to rotate the falling tetrominoes, and the player received a mild force feedback response to clearing lines of blocks....</desc>
+		<releasedate>20020321T000000</releasedate>
+		<developer>Nintendo</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Puzzle / Fall / Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pokemon Zany Cards (France).zip</path>
+		<name>Pokémon Zany Cards</name>
+		<desc>Pokémon Zany Cards is a small collection of four card games featuring Pokémon-oriented cards.</desc>
+		<releasedate>20011204T000000</releasedate>
+		<developer>Denyusha</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casino / Cards / Casino</genre>
+		<players>1-5</players>
+	</game>
+	<game>
+		<path>./Pokemon Zany Cards (Germany).zip</path>
+		<name>Pokémon Zany Cards</name>
+		<desc>Pokémon Zany Cards is a small collection of four card games featuring Pokémon-oriented cards.</desc>
+		<releasedate>20011204T000000</releasedate>
+		<developer>Denyusha</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casino / Cards / Casino</genre>
+		<players>1-5</players>
+	</game>
+	<game>
+		<path>./Pokemon Zany Cards (USA, Europe).zip</path>
+		<name>Pokémon Zany Cards</name>
+		<desc>Pokémon Zany Cards is a small collection of four card games featuring Pokémon-oriented cards.</desc>
+		<releasedate>20011204T000000</releasedate>
+		<developer>Denyusha</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casino / Cards / Casino</genre>
+		<players>1-5</players>
+	</game>
+	<game>
+		<path>./Snorlax's Lunch Time (Europe) (GameCube).zip</path>
+		<name>Snorlax&amp;apos;s Lunch Time</name>
+		<desc>Snorlax&amp;apos;s Lunch Time is an unused Pokémon Party Mini mini game that could be found amongst the other mini games in Pokémon Channel for the Nintendo GameCube.</desc>
+		<releasedate>20030718T000000</releasedate>
+		<developer>Ambrella</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Snorlax's Lunch Time (Japan) (GameCube).zip</path>
+		<name>Snorlax&amp;apos;s Lunch Time</name>
+		<desc>Snorlax&amp;apos;s Lunch Time is an unused Pokémon Party Mini mini game that could be found amongst the other mini games in Pokémon Channel for the Nintendo GameCube.</desc>
+		<releasedate>20030718T000000</releasedate>
+		<developer>Ambrella</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Casual Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Togepi no Daibouken (Japan) (Preview).zip</path>
+		<name>Togepi No Daibouken</name>
+		<desc>Togepi&amp;apos;s Great Adventure is an adventure game in which you have to guide Togepi out of a tower, avoiding traps.</desc>
+		<releasedate>20021018T000000</releasedate>
+		<developer>Jupiter</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Adventure</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Togepi no Daibouken (Japan).zip</path>
+		<name>Togepi No Daibouken</name>
+		<desc>Togepi&amp;apos;s Great Adventure is an adventure game in which you have to guide Togepi out of a tower, avoiding traps.</desc>
+		<releasedate>20021018T000000</releasedate>
+		<developer>Jupiter</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Adventure</genre>
+		<players>1</players>
+	</game>
+</gameList>

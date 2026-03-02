@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./Defender (USA, Europe).zip</path>
+		<name>Defender</name>
+		<desc>The Defender cartridge is patterned after the world famous Defender video arcade machine by Williams. The object of Defender is to score as many points as possible by defending the earth and the humans from wave after wave of evil invaders from outer space. You are in command of the Defender ship with its laser cannons and smart bombs. If all the humans are stolen, the earth will be destroyed and you will find yourself in outer space fighting fleet after fleet of mutants.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Williams Electronics</developer>
+		<publisher>Entex Industries, Inc</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./Space Force (USA, Europe).zip</path>
+		<name>Space Force</name>
+		<desc>The Adventure Vision Space Force cartridge is based on the famous Venture Line arcade game and includes all the key features of its big brother. Your mission is to fly the mothership through wave after wave of meteor showers launched by the evil alliance power from the planets Zereal and Xenac. Your job is to blow all alien life forms and meteors to atoms with your phaser canon, but, you had better be quick in your ability to manuever and fire. So, plug your cartridge into Adventure Vision, grab the joystick and get ready for action.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Entex Industries, Inc</developer>
+		<publisher>Entex Industries, Inc</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+		<rating>0.45</rating>
+	</game>
+	<game>
+		<path>./Super Cobra (USA, Europe).zip</path>
+		<name>Super Cobra</name>
+		<desc>This Adventure Vision cartridge is based on the famous KONAMI arcade game and includes all the key features and elements of its big brother. You are the pilot and your chopper awaits full of fuel and armed with sidewinder missles and bombs. Your mission is to fly your helicopter over 10 different terrains and get the booty at the end of the secret enemy base. It may sound easy but watch out. There are enemy rockets, magnetic space mines, UFO&amp;apos;s, and the most treacherous terrain an Ace pilot like you has ever encountered. So plug this cartridge into an Adventure Vision, grab the joystick, and get ready for action.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Konami</developer>
+		<publisher>Entex Industries, Inc</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./Turtles (USA, Europe).zip</path>
+		<name>Turtles</name>
+		<desc>This Adventure Vision cartridge is based on the famous Konami arcade game and includes all the key features and elements of its big brother.  It&amp;apos;s your job to rescue six little turtlettes and take them home.  It may sound easy, but you had better watch out because the beetles are after you.  Each floor contains eight mystery squares.  Behind six of the squares are those cute little turtlettes.  But beware, &amp;apos;cause the other two contain beetles.  If a beetle gets too close you can use a bug bomb, but use them wisely, because you only can use one at a time.  So plug your cartridge into Adventure Vision, grab the joystick, hit the start button and get ready for action and excitement.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Entex Industries, Inc</developer>
+		<publisher>Entex Industries, Inc</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+		<rating>0.85</rating>
+	</game>
+</gameList>

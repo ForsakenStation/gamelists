@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./17 und 4 (19xx)(-)(de).zip</path>
+		<name>17 und 4</name>
+	</game>
+	<game>
+		<path>./Bomber (19xx)(-)(de).zip</path>
+		<name>Bomber</name>
+	</game>
+	<game>
+		<path>./Cursor #15 - Dungeon (1979)(Sawyer, Brian).zip</path>
+		<name>Dungeon</name>
+	</game>
+	<game>
+		<path>./Cursor #16 - Fire! (1980)(Sawyer, Brian).zip</path>
+		<name>Fire!</name>
+	</game>
+	<game>
+		<path>./Cursor #19 - Miner (1980)(Longfellow, Ron).zip</path>
+		<name>Miner!</name>
+	</game>
+	<game>
+		<path>./Cursor #21 - Ouranos! (1980)(Higby, Kathy).zip</path>
+		<name>Ouranos!</name>
+	</game>
+	<game>
+		<path>./Fluglandung (19xx)(-)(de).zip</path>
+		<name>Fluglandung</name>
+	</game>
+	<game>
+		<path>./Microchess 2.0 (1978)(Jennings, Peter).zip</path>
+		<name>Microchess</name>
+	</game>
+	<game>
+		<path>./Microchess 2.0 (1978)(Jennings, Peter)[a].zip</path>
+		<name>Microchess</name>
+	</game>
+	<game>
+		<path>./Schlange (19xx)(-)(de).zip</path>
+		<name>Schlange</name>
+	</game>
+	<game>
+		<path>./Space Invaders (19xx)(-).zip</path>
+		<name>Space Invaders</name>
+	</game>
+	<game>
+		<path>./Space Invaders (19xx)(-)[b].zip</path>
+		<name>Space Invaders</name>
+	</game>
+	<game>
+		<path>./Space War (19xx)(-).zip</path>
+		<name>Space War</name>
+	</game>
+	<game>
+		<path>./Star Wars (19xx)(-)[b].zip</path>
+		<name>Star Wars</name>
+	</game>
+	<game>
+		<path>./Sternenfalle (19xx)(-)(de).zip</path>
+		<name>Sternenfalle</name>
+	</game>
+</gameList>

@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./beachspi.zip</path>
+		<name>Beach Spikers - Virtua Beach Volleyball</name>
+		<desc>The typical summer sport, beach volleyball, became an arcade game! Not only the beach volleyball fans but also all the game fans will be extremely excited by the new type of sports game.</desc>
+		<releasedate>20010701T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Volleyball / Sports</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./clubk2k3.zip</path>
+		<name>Club Kart - European Session</name>
+		<desc>This European version of &amp;amp;quot;Club Kart&amp;amp;quot; including different courses.</desc>
+		<releasedate>20030101T000000</releasedate>
+		<developer>Amusement Vision</developer>
+		<publisher>SEGA</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./clubkprz.zip</path>
+		<name>Club Kart Prize</name>
+		<desc>As the name suggests, this version of Club Kart will award the player with prizes depending on how well he or she plays - you collect coins during the race and these will be awarded to you at the end.</desc>
+		<releasedate>20030101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Racing, Driving / Racing TPV</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./initd.zip</path>
+		<name>Initial D - Arcade Stage</name>
+		<desc>Initial D: Arcade Stage is an arcade racing game based on the Initial D franchise. It was the first in a long line of arcade racers to be published by Sega for Sega arcade platforms, this one seeing a 2002 release on Sega NAOMI 2 hardware. It was released in the US and Europe under the basic title of Initial D. It was not ported to any home consoles.</desc>
+		<releasedate>20020101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Racing TPV / Racing, Driving</genre>
+		<players>1</players>
+		<rating>0.95</rating>
+	</game>
+	<game>
+		<path>./initdv2e.zip</path>
+		<name>Initial D - Arcade Stage Ver. 2</name>
+		<desc>Initial D: Arcade Stage Ver. 2 is the sequel to Initial D: Arcade Stage.</desc>
+		<releasedate>20030101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Racing TPV / Racing, Driving</genre>
+		<players>1-2</players>
+		<rating>0.95</rating>
+	</game>
+	<game>
+		<path>./initdv3e.zip</path>
+		<name>Initial D - Version 3</name>
+		<desc>Initial D Arcade Stage Ver 3 &amp;amp;quot;is a car racing game with 3 different game modes:&amp;amp;quot; Legend of the Streets &amp;amp;quot;,&amp;amp;quot; Time Attack &amp;amp;quot;and&amp;amp;quot; The Bunta Challenge! &amp;amp;quot; on 9 different tracks. Each checkpoint you pass adds time to the total time limit The first person to cross the finish line within the allotted time wins If you run out of time or cross the finish line second, you lose.</desc>
+		<releasedate>20040101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Racing TPV / Racing, Driving</genre>
+		<players>1-2</players>
+		<rating>0.95</rating>
+	</game>
+	<game>
+		<path>./kingrt66.zip</path>
+		<name>King Of Route 66, The</name>
+		<desc>The King of Route 66 is the arcade racing game sequel to 18 Wheeler: American Pro Trucker. It was later brought to the PlayStation 2 by Tose.</desc>
+		<releasedate>20020101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./soulsurf.zip</path>
+		<name>Soul Surfer</name>
+		<desc>Surf beaches all over the world, including California, Polynesia, Japan, Hawaii, South Africa, Europe, and Australia.</desc>
+		<releasedate>20020101T000000</releasedate>
+		<developer>Sega rosso</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Water / Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./vf4.zip</path>
+		<name>Virtua Fighter 4</name>
+		<desc>In this fourth installment of the Virtua Fighter series, smash your opponents in beautiful graphics, and train your own fighter!</desc>
+		<releasedate>20020101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./vf4evo.zip</path>
+		<name>Virtua Fighter 4 Evolution</name>
+		<desc>An updated version of &amp;amp;quot;Virtua Fighter 4&amp;amp;quot; with some new features, mainly two additional fighters: Brad Burns (a kick boxer) and Gou Hinogami (a judo master).</desc>
+		<releasedate>20020101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./vf4tuned.zip</path>
+		<name>Virtua Fighter 4 Final Tuned</name>
+		<desc>Final Tuned is the final update to Virtua Fighter 4. This version of the game was released only into Japanese arcades, and it made some gameplay fixes and added new stages. Also, new customization items were added.</desc>
+		<releasedate>20040101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./vstrik3.zip</path>
+		<name>Virtua Striker 3</name>
+		<desc>Virtua Striker 3 (c) 2001 Sega.  - TECHNICAL -  Sega NAOMI 2 hardware  CPU : 2 x Hitachi SH-4 32-bit RISC CPU (200 MHz 360 MIPS / 1.4 GFLOPS) Graphic Engine : 2 x PowerVR 2 (PVR2DC-CLX2) GPU&amp;apos;s Geometry Processor : Custom Videologic T+L chip &amp;apos;Elan&amp;apos; (100mhz</desc>
+		<releasedate>20010101T000000</releasedate>
+		<developer>SEGA</developer>
+		<publisher>SEGA</publisher>
+		<genre>Sports / Football (Soccer) / Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./wldrider.zip</path>
+		<name>Wild Riders</name>
+		<desc>Wild Riders is a motorcycle chase game. The player assumes the role of a biker gang member who is trying to escape from the police and avoid capture.</desc>
+		<releasedate>20010101T000000</releasedate>
+		<developer>Wow Entertainment</developer>
+		<publisher>SEGA</publisher>
+		<genre>Racing, Driving / Motorcycle / Racing, Driving</genre>
+		<players>1</players>
+	</game>
+</gameList>

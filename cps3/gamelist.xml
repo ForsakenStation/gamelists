@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./jojoban.zip</path>
+		<name>Jojo&amp;apos;s Bizarre Adventure</name>
+		<desc>Based on the Japanese manga/animé of the same name, JoJo&amp;apos;s Bizarre Adventure is a 2D fighting game from Capcom. Take on the role of one of 18 characters and compete with your friends or take on the role of Jotaro &amp;amp;quot;JoJo&amp;amp;quot; Kujo and his friends in the SUper Story Mode as they race to defeat the evil vampire, Dio Brando, and save the world!</desc>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Versus / Fighting</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./jojonr2.zip</path>
+		<name>Jojo&amp;apos;s Venture</name>
+		<desc>JoJo&amp;apos;s Venture is a 2D fighting game based off of the hit Japanese manga series JoJo&amp;apos;s Bizarre Adventure (famous for over-the-top violence, an intricate plot, and numerous Western rock music references).</desc>
+		<releasedate>19980101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./redearth.zip</path>
+		<name>Red Earth</name>
+		<desc>Red Earth take place in the year 1999 of an alternate Earth, follow the adventures of four heroes as they take on an army of mythical monsters unleashed by Scion to bring about the destruction of the world. Take your pick from Leo the Lion King, Mai-Ling the Martial artist, Tessa the Witch, or Kenji the Ninja as they fight their way across the globe in order to defeat Scion the iron giant.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Vs Co-op</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./sfiii.zip</path>
+		<name>Street Fighter 3 - New Generation</name>
+		<desc>A New Generation of Street Fighters! Features larger characters sprites than previous Street Fighter games with the smoothest, most detailed 2-D animation ever made at the time of its release, a level of quality that is yet to be matched by any other 2-D game outside of the Street Fighter III series as of 2004; some complain that too many things are animated and each animation contains too many frames, slowing down the pace of the game.</desc>
+		<releasedate>19970201T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.85</rating>
+	</game>
+	<game>
+		<path>./sfiii2.zip</path>
+		<name>Street Fighter 3 2nd Impact - Giant Attack</name>
+		<desc>Street Fighter III - 2nd Impact: Giant Attack is the sequel to &amp;amp;quot;Street Fighter III - New Generation&amp;amp;quot;. Joining the existing Street Fighter III cast are Hugo, Urien and recurring character Akuma (Gouki in the Japanese version). Other improvements include a speed increase, new moves and several damage-related tweaks.</desc>
+		<releasedate>19970930T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.85</rating>
+	</game>
+	<game>
+		<path>./sfiii3.zip</path>
+		<name>Street Fighter 3 3rd Strike - Fight For The Future</name>
+		<desc>3rd Strike increased the character roster by adding five new characters, notably including the legendary Chun-Li. New characters Remy, Makoto, Q, and Twelve were also added, bringing the total number of playable fighters to twenty. Also re-introduced was the fan-favourite &amp;apos;Destroy the Car&amp;apos; bonus stage. 
+One of the new gameplay mechanics introduced in &amp;amp;quot;3rd Strike&amp;amp;quot; is the Guard Parry, also known as the &amp;apos;Red Parry&amp;apos;, which allows players to parry during guard stun, providing the timing is correct. Another new feature is after-match player evaluations in which the winner of a two-person match is graded in Offense, Defence, Tech and Extra. In single-player Arcade mode the player will always be evaluated, even in event of a loss. The grades range from E (lowest) to MSF, or Master Street Fighter (highest).</desc>
+		<releasedate>19990101T000000</releasedate>
+		<developer>Capcom</developer>
+		<publisher>Capcom</publisher>
+		<genre>Fighting / Fighting / Versus</genre>
+		<players>1-2</players>
+		<rating>0.9</rating>
+	</game>
+</gameList>

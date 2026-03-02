@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./Flipper Slipper (1983)(Spectravideo).zip</path>
+		<name>Flipper Slipper</name>
+	</game>
+	<game>
+		<path>./Frantic Freddy (1983)(Spectravideo).zip</path>
+		<name>Frantic Freddy</name>
+		<desc>Frantic Freddy is an arcade action game where Freddy must run back and forth on the ground, dodging falling rubbish while shooting water at flames in the windows of a building. When all fires are extinguished, the game progresses to the next floor, where Freddy can climb between the floors, shooting to the left and right instead of upwards. On these levels, there are two kinds of flames – the red and the purple ones. The purple ones are more aggressive, following Freddy around the screen, and can only be put out once all the red ones are extinguished. The game progresses in this way, alternating between the upwards-shooting levels and the sideways-shooting levels.</desc>
+		<releasedate>19830101T000000</releasedate>
+	</game>
+	<game>
+		<path>./Music Mentor (1983)(Spectravideo).zip</path>
+		<name>ZZZ(notgame):Music Mentor</name>
+	</game>
+	<game>
+		<path>./Sector Alpha (1983)(Spectravideo).zip</path>
+		<name>Sector Alpha</name>
+	</game>
+	<game>
+		<path>./Super Cross Force (1983)(Spectravideo).zip</path>
+		<name>Super Cross Force</name>
+		<desc>El jugador deberá eliminar las oleadas de invasores galácticos disparando con sus dos cañones (llamados &amp;amp;quot;Spectron&amp;amp;quot;, situados uno arriba y otro abajo), moviéndose a izquierda y/o derecha al tiempo que evitar ser destruido; los marcianos pueden disparar indistintamente hacia arriba, abajo o en ambos sentidos; cuando el jugador se quede sin energía en alguno de los cañones, aparecerá una nave nodriza para proporcionarle una recarga, será necesario desplazarse para recogerla, si no, se perderá.</desc>
+	</game>
+	<game>
+		<path>./Swedish Character Set (1983)(Spectravideo).zip</path>
+		<name>ZZZ(notgame):Swedish Character Set</name>
+	</game>
+</gameList>
