@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./Anime Land (Japan).zip</path>
+		<name>Anime Land</name>
+		<desc>Frame an anime character portrait and add objects like cute adds or food to the window.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Casio</developer>
+		<publisher>Casio</publisher>
+		<genre>Educational</genre>
+		<players>1</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./Dream Change - Kogane-chan no Fashion Party (Japan).zip</path>
+		<name>Dream Change - Kogane-chan No Fashion Party</name>
+		<desc>A makeover simulation where the main character wants to be a fashion model.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Alfa System</developer>
+		<publisher>Casio</publisher>
+		<genre>Educational</genre>
+		<players>1</players>
+		<rating>0.55</rating>
+	</game>
+	<game>
+		<path>./HARIHARI Seal Paradise (Japan).zip</path>
+		<name>Harihari Seal Paradise</name>
+		<desc>HARIHARI is yet another sticker printing software.  Add an image of an animal, or write a note to a friend.</desc>
+		<releasedate>19950101T000000</releasedate>
+		<developer>Casio</developer>
+		<publisher>Casio</publisher>
+		<genre>Educational / Various / Print Club / Various</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./Little Romance (Japan).zip</path>
+		<name>Little Romance</name>
+		<desc>Little Romance is a game that allows players to create their own manga. It&amp;apos;s up to you to let your imagination run wild!</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Casio</developer>
+		<publisher>Casio</publisher>
+		<genre>Educational</genre>
+		<players>1</players>
+		<rating>0.65</rating>
+	</game>
+	<game>
+		<path>./Loopy Town no Oheya ga Hoshii! (Japan).zip</path>
+		<name>Loopy Town no Oheya ga Hoshii!</name>
+		<desc>In Loopy Town no Oheya ga Hoshii! (&amp;amp;quot;I Want a Room in Loopy Town!&amp;amp;quot;), the player is given a room to decorate with furniture and other items. But in order to get the furniture, the player must work to earn money.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Casio</developer>
+		<publisher>Casio</publisher>
+		<genre>Build And Management / Simulation</genre>
+		<players>1</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./Lupiton no Wonder Palette (Japan).zip</path>
+		<name>Lupiton No Wonder Palette</name>
+		<desc>An angel&amp;apos;s child, Lupiton, is friends with your character. Play through their interactive coloring-book world by adding real world scenery, and adding color.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Axes Art Amuse</developer>
+		<publisher>Casio</publisher>
+		<genre>Educational</genre>
+		<players>1</players>
+		<rating>0.55</rating>
+	</game>
+	<game>
+		<path>./Nigaoe Artist (Japan).zip</path>
+		<name>Nigaoe Artist</name>
+		<desc>Doodle on facial templates to make a portrait.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Casio</developer>
+		<publisher>Casio</publisher>
+		<genre>Educational</genre>
+		<players>1</players>
+		<rating>0.45</rating>
+	</game>
+	<game>
+		<path>./Pasocom Collection (Japan).zip</path>
+		<name>Pasocom Collection</name>
+		<desc>One of the titles to use the mouse.  This is a software suite with functions for word processing, drawing, music composition, astrology readings, and more.  Ten applications including a mini-game are included.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Casio</developer>
+		<publisher>Casio</publisher>
+		<genre>Compilation</genre>
+		<players>1</players>
+		<rating>0.45</rating>
+	</game>
+	<game>
+		<path>./Wanwan Aijou Monogatari (Japan).zip</path>
+		<name>Wanwan Aijou Monogatari</name>
+		<desc>An adventure from the point of view of a young girl&amp;apos;s doggie, named &amp;amp;quot;Peach&amp;amp;quot;.</desc>
+		<releasedate>19960101T000000</releasedate>
+		<developer>Alfa System</developer>
+		<publisher>Casio</publisher>
+		<genre>Adventure</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+</gameList>

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./Asterix.zip</path>
+		<name>Asterix</name>
+		<desc>Asterix is a horizontally-scrolling beat-em-up for one or two players and is based on the French comic-book series, &amp;apos;Asterix &amp;amp; Obelix&amp;apos;. Players fight as either Asterix the Gaul or his best friend, Obelix, as they take on the might of the oppressive Roman Empire. 
+Asterix and Obelix each have standard jump/attack controls, as well as a dash attack activated by tapping the joystick forward twice then pressing the attack button. Each character also posesses a powerful spinning arm attack, this is activated by holding the attack button for a short while until the character&amp;apos;s face turns red, after which players must release the button. If the button is held down for too long, the character gets out of breath and takes a few seconds to recover.
+The heroes&amp;apos; main foes are Roman legionaries and fat - ocassionally horseback riding - centurions. After an enemy has been beaten enough to fall to the ground, he can be picked up and attacked again, the nature of the attack is dependant on which character picks them up; Asterix will spin the stunned enemy above his head, whereas Obelix smashes him repeatedly into the ground. These stunned enemies also act as tempoarary weapons, as they will cause damage to any other enemies they come into contact with.
+</desc>
+		<releasedate>19920101T000000</releasedate>
+		<developer>Konami</developer>
+		<publisher>Konami</publisher>
+		<genre>Beat&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./Cliff.zip</path>
+		<name>Cliff Hanger</name>
+		<desc>Cliff is on a mission to save Clarissa from being forced to marry the evil Count Draco. Cliff Hanger is an interactive cartoon movie. The game consists of animated scenes, during which the player has to press direction buttons or the sword button in the right moment to trigger the next segment of the movie. The anime video used in the game are scenes from the Lupin III anime movies, mainly scenes from The Castle of Cagliostro and the Mystery of Mamo animated movies. Cliff in the game is Arsène Lupin III in the original anime.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Stern</developer>
+		<publisher>Stern</publisher>
+		<genre>Platform / Platform / Run &amp;amp; Jump</genre>
+		<players>1-2</players>
+		<rating>0.9</rating>
+	</game>
+	<game>
+		<path>./Cliffhanger.zip</path>
+		<name>ZZZ(notgame):Cliffhanger</name>
+		<genre>Various / Electro- Mechanical / Casino / Slot machine / Casino / Various</genre>
+	</game>
+	<game>
+		<path>./Dragon.zip</path>
+		<name>ZZZ(notgame):Dragon Model 419 (c) 1978 Gottlieb</name>
+	</game>
+	<game>
+		<path>./Fire And Ice.zip</path>
+		<name>ZZZ(notgame):Fire And Ice</name>
+		<genre>Various / Electro- Mechanical / Casino / Slot machine / Casino / Various</genre>
+	</game>
+	<game>
+		<path>./Freedomfighter.zip</path>
+		<name>Freedom Fighter</name>
+		<desc>Freedom Fighter was released by a division of Malibu Grand Prix named Millennium Game Products in 1987.  It was Millennium Game Products&amp;apos; only game before the division shut down.  Freedom Fighter used Japanese animation from the movies Galaxy Express 999 and Adieu, Galaxy Express.
+In Freedom Fighter you are a renegade freedom fighter whose mission is to stow aboard Train 999 en route to the enemy&amp;apos;s home base in space and destroy the evil Robot Guardian.  While trying to get to the Train, you must fight a colorful variety of robots from soldiers and snipers to baseball players and hover-vehicles.  If the player loses a life, the game resets to its previous decision point and offers the player the chance to choose a different one.</desc>
+		<releasedate>19870101T000000</releasedate>
+		<developer>Millennium Game</developer>
+		<publisher>Millennium Game</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+		<rating>0.9</rating>
+	</game>
+	<game>
+		<path>./Hayate.zip</path>
+		<name>Ninja Hayate</name>
+		<desc>The story takes place in Japan, you play as Hayate, a young up and coming ninja warrior out to stop the evil of Lougi and his army of ghouls and goblins. You are out to avenge your father&amp;apos;s death as well as the emperor and rescue your girlfriend from the clutches of evil and bring an end to the terror visited upon your lands.
+To play the game you must press the corresponding buttons on the screen at a certain time, such as pressing left to go left or possibly to avoid a enemies weapon or pressing one of the regular buttons to draw your weapon and attack a certain enemy.</desc>
+		<releasedate>19841101T000000</releasedate>
+		<developer>Taito</developer>
+		<publisher>Taito</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./Jack.zip</path>
+		<name>Jack The Giantkiller</name>
+		<desc>This game plays a lot like &amp;amp;quot;Donkey Kong&amp;amp;quot; except that the controls are not quite as smooth. There are 5 screens to master if you want to help Jack in his mission. You do not get to play each screen at first, they are added on as you progress through the game. The first time through the game skips from screen 1 right to screen 4.
+The 1st screen is fairly simple, you just have to climb to the top of the beanstalk. There are a few enemies, but they can be defeated by simply tossing beans at them. You can find the beans scattered all around the stalk, and picking one up adds one to your ammunition count (or two, depending on the dip switch settings).
+In the 2nd screen, Jack manuevers through the clouds and attempts to cross the drawbridge into the castle, but lions and birds stand in his way.
+The 3rd screen has Jack climbing the castle stairway in a scene that was obviously inspired by &amp;amp;quot;Donkey Kong&amp;amp;quot;. Avoid the cat and the mouse and you can make it to the top.
+On the 4th screen you have to jump from platform to platform until you reach the giant&amp;apos;s lair. There will be several treasures, grab the flashing one and try to make your escape.
+The 5th screen is the first one again, except that this time you are climbing down the beanstalk, and you have falling rocks to dodge, and the giant himself may even be after you (that one depends on the level).
+After making it back to your house you get to watch a little intermission before going after the next treasure. There are four different treasures altogether. The last one is the princess, when you have her the giant himself will follow you down the beanstalk, and you must chop it down to defeat him. After rescuing the princess the game starts over with increased difficulty.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Cinematronics</developer>
+		<publisher>Hara Industries</publisher>
+		<genre>Action / Climbing / Action</genre>
+		<players>1-2</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./Maddog.zip</path>
+		<name>Mad Dog Mccree</name>
+		<desc>Mad Dog has taken over the town, locked up the sheriff in jail, and kidnapped the Mayor and his daughter. You must make your way across town to get clues, while taking out anyone that gets in your way. Get to Mad Dog&amp;apos;s hide-out to save the Mayor and his daughter!</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>American Laser Games</developer>
+		<publisher>American Laser Games</publisher>
+		<genre>Lightgun Shooter / Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Maddog2.zip</path>
+		<name>Mad Dog 2 - The Lost Gold</name>
+		<desc>Mad Dog is back, but this time it&amp;apos;s a race to get to the Spanish Treasure. &amp;apos;Shooting Beaver&amp;apos;, &amp;apos;Buckskin Bonnie&amp;apos;, and &amp;apos;The Professor&amp;apos; are three different guides that can help you find your way to the gold. You must fight your way across the countryside coming face to face with Indians, Latinos, and of course Mad Dog&amp;apos;s men.</desc>
+		<releasedate>19920101T000000</releasedate>
+		<developer>American Laser Games</developer>
+		<publisher>American Laser Games</publisher>
+		<genre>Lightgun Shooter</genre>
+	</game>
+	<game>
+		<path>./Platoon.zip</path>
+		<name>Vs. Platoon</name>
+		<desc>Based on the scenes of the 1985 blockbuster movie this epic slice of gaming history you must become a crack soldier and take up arms to blast your way through the Vietnamese jungles to become a hero! In the brilliant Platoon you are an elite soldier and you use your incredible weapons to wage a one man war against your enemy, blasting through bad guys and saving the POWs to become the hero you have always known you are!</desc>
+		<releasedate>19870101T000000</releasedate>
+		<developer>Sunsoft</developer>
+		<publisher>Nintendo</publisher>
+		<genre>Platform / Platform / Shooter Scrolling</genre>
+		<players>1-2</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./Rollercoaster.zip</path>
+		<name>ZZZ(notgame):Roller Coaster</name>
+		<genre>Various / Electro- Mechanical / Casino / Slot machine / Casino / Various</genre>
+	</game>
+	<game>
+		<path>./Timegal.zip</path>
+		<name>Timegal</name>
+		<desc>The year is 4001. The evil Luna has stolen a time machine and plans to use it to take over the world. You are the Time Gal, a skillful and pretty scientist, and your mission is to chase Luna through different time periods, to get the time machine back, and to save the world.
+Created during the first age of &amp;amp;quot;full motion&amp;amp;quot; style, Time Gal is a conversion of an early arcade title. You watch animations of your heroine while she travels through levels, and overcome obstacles by pushing the correct button at the right moment. You can change directions, jump, shoot, etc., but everything is controlled during the never-ending fluent motion of the Time Gal. At certain points the heroine stops the time, and you have three choices to choose from.</desc>
+		<releasedate>19850101T000000</releasedate>
+		<developer>Taito</developer>
+		<publisher>Taito</publisher>
+		<genre>Action / Action / Adventure</genre>
+		<players>1</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./Timetraveler.zip</path>
+		<name>Time Traveler</name>
+		<desc>Time Traveler or Hologram Time Traveler is a stereoscopic &amp;apos;Full Motion Video&amp;apos; arcade game released in 1991 by Sega and designed by Dragon&amp;apos;s Lair creator Rick Dyer. It is the &amp;apos;first holographic video game in the world&amp;apos; because it uses a special arcade terminal that projects the characters in the game. The &amp;apos;holographic&amp;apos; effect is an optical illusion using a large curved mirror and a CRT television.
+The player controls Marshal Gram trying to save Princess Kyi-La from the Galactic Federation led by the evil Vulcor. He has found a way to manipulate and distort time.
+Like Dragon&amp;apos;s Lair, the player must make choices that can change the events of the game.</desc>
+		<releasedate>19910101T000000</releasedate>
+		<developer>Virtual Image Productions</developer>
+		<publisher>SEGA</publisher>
+		<genre>Action / Action / Adventure</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./Tron.zip</path>
+		<name>Tron</name>
+		<desc>Tron is a 1- or 2-player game set inside the &amp;apos;Tron&amp;apos; computer, and is based on the ground-breaking Disney movie of the same name.
+Tron consists of twenty-two stages - or &amp;apos;phases&amp;apos; - of play. Each phase consists of four separate games called &amp;amp;quot;domains&amp;amp;quot;, all of which must be completed before moving on to the next phase. Players can determine the order in which each of the four domains is attempted, but the domain position is random and is only revealed once that domain has been chosen.
+The four domains that make up a phase never change throughout the game, although both the difficulty level and number of enemies increases with each subsequent phase. The domains are as follows:
+LIGHT CYCLES: The player controls a Light Cycle that leaves a blue light trail in its wake. The aim is to &amp;apos;box in&amp;apos; the yellow enemy Light Cycles, making them crash into either a cycle trail (theirs or the player&amp;apos;s) or a wall. The player must also avoid any collision with either walls or light trails. The joystick controls the direction of the bike and the trigger controls its speed.
+I/O TOWER: Destroy the Grid Bugs that emerge from the grid surrounding the tower. The bugs will multiply and fill the entire screen if not stopped. Players must attempt to clear a path to - and enter - the I/O Tower before the timer runs out. The stick controls the movement of the player&amp;apos;s character and the spinner controls the direction of fire.
+TANK MAZE: Destroy all enemy tanks that are patrolling the maze. The player&amp;apos;s tank can fire in all directions and can bounce shots off walls, but can be destroyed by a single shot; while enemy tanks can only fire in the direction of travel but need three shots before they are destroyed. &amp;amp;quot;Recognizer&amp;amp;quot; tanks also feature in later phases; these Do NOT shoot but move quickly and will try to ram the player&amp;apos;s tank. The joystick controls the movement of the player&amp;apos;s tank and the spinner controls the direction of fire.
+MCP CONE: Destroy the blocks in the descending, rotating coloured column to clear a path and move the character up into the light cone above the blocks. A bonus is awarded if all of the blocks are destroyed. The stick controls the movement of the character and the spinner controls the direction of fire.
+Bonus lives are awarded periodically throughout the game as specific point scores are reached. Each enemy and item has an assigned point value (see the &amp;amp;quot;SCORING&amp;amp;quot; section for details).</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Bally Midway</developer>
+		<publisher>Bally Midway</publisher>
+		<genre>Compilation</genre>
+		<players>1-2</players>
+		<rating>0.9</rating>
+	</game>
+</gameList>

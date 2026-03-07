@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<gameList>
+	<game>
+		<path>./airball.zip</path>
+		<name>Airball</name>
+		<desc>The player begins every round atop inflating stations. These inflating stations, which are scattered throughout the arenas, also act as checkpoints. Remaining atop an inflating station for too long will cause the player to burst. A bar gauge at the bottom of the screen allows the player to monitor their air level. Navigating the levels is accomplished with the directional buttons and a jump button. The view is isometric, which can often make complicated movements (such as jumping across gaps or weaving through obstacles) difficult. Points are gathered in the form of gems that appear randomly in rooms. Players pass through the gems for collection. Airball can ascend stairs by jumping. The surrounding spikes, one of many obstacles found in the game, cause the player to burst. The yellow bar is the amount of air left in the ball, and the three balls in the lower left of the screen indicate the remaining lives. The isometric projection is very visible in this image.</desc>
+		<releasedate>19880101T000000</releasedate>
+		<developer>The Softworks Factory</developer>
+		<publisher>Atari</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./archon.zip</path>
+		<name>Archon</name>
+		<desc>The goal of Archon is, either to take control of five power points located on the board, to eliminate all the opposing pieces, or to eliminate all but one remaining imprisoned piece of the opponent&amp;apos;s. While the board is similar to a chessboard, and the various pieces are similarly designed to have various offsetting abilities, when one piece attempts to take another, the removal of the targeted piece is not automatic. Instead, the two pieces are placed into a full-screen &amp;apos;combat arena&amp;apos; and must battle (action-style, with the players running the pieces) to determine who takes the square.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Free Fall Associates</developer>
+		<publisher>Electronic Arts</publisher>
+		<genre>Board game</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./bluemax.zip</path>
+		<name>Blue Max</name>
+		<desc>The player controls a Sopwith Camel biplane during World War I, attempting to shoot down enemy planes and bomb targets on the diagonally scrolling terrain. It has strong similarities to the arcade game Zaxxon. The game is named after the medal Pour le Mérite, informally known as Blue Max. Its theme song is &amp;amp;quot;Rule, Britannia!&amp;amp;quot;.
+</desc>
+		<releasedate>19870101T000000</releasedate>
+		<developer>Synapse Software</developer>
+		<publisher>Synapse Software</publisher>
+		<genre>Shooter / Plane, FPV / Shoot&amp;apos;em Up / Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./bughunt.zip</path>
+		<name>Bug Hunt</name>
+		<desc>It&amp;apos;s late at night and you&amp;apos;re still in the lab, working out the bugs in your newest computer board... suddenly, real bugs start popping up everywhere, crawling all over your motherboard. How can you finish your work? You grab your light gun and start shooting!</desc>
+		<releasedate>19870101T000000</releasedate>
+		<developer>Rob Zdybel, Alan Murphy</developer>
+		<publisher>Atari</publisher>
+		<genre>Lightgun Shooter / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./commando.zip</path>
+		<name>Commando</name>
+		<desc>The Atari XEGS version was originally an unreleased prototype but was eventually released by Video 61.
+Several levels await your super-tough Commando in this vertical scrolling game. Armed with only a standard rifle and a few grenades you must take on hordes of Nazis. Some are wandering around in the open, while others have picked out hiding places, which you must approach from certain angles. Trees, rivers and bridges create a varied combat-like terrain and must be incorporated into your thinking. Extra grenades can be collected, and will definitely be required, as they allow you to kill from distance and thus avoid some enemy shots.</desc>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Sculptured Software</developer>
+		<publisher>Video 61</publisher>
+		<genre>Shooter / Run and Gun / Shoot&amp;apos;em Up / Shooter</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./crossbow.zip</path>
+		<name>Crossbow</name>
+		<desc>In Crossbow, you and several friends are trying to cross many treacherous landscapes in order to retrieve stolen treasures from the castle of the Evil Master. All of the members of your party are unarmed, however you carry a crossbow. Using this, you need to shoot any obstacles or hostile enemies that may get in the way of your friends as they cross the screen. You see the landscape from a first person point of view, and one by one each member of the party will walk from the left to right on the screen. There are many different landscapes that need to be crossed, each with its own variety of dangers. There are deserts with scorpions, ice caverns, jungles with hostile monkeys, a lava spewing volcano, and even the heavily guarded castle. The game starts with two friends in your party, with additional friends joining after clearing certain parts of the game. The game ends when everyone in your party has been killed.</desc>
+		<releasedate>19890401T000000</releasedate>
+		<developer>Sculptured Software</developer>
+		<publisher>Atari</publisher>
+		<genre>Shooter / FPV / Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./flgtsim2.zip</path>
+		<name>Flight Simulator 2</name>
+		<desc>This flight simulator simulates a real aircraft, the Piper PA-28-181 Archer II. For those with the knowledge, it offers practice with the variables of flight, including the avionics. The game has more features than first generation flight simulators. The game is oriented toward pilots-in-training, but there are options for laymen too: an easy mode, and a slightly more detailed reality mode. These modes do not require the same level of knowledge. Flight Simulator II is packaged with a WWI dogfighting game, called WWI Ace. In this game the plane is armed with bombs, machine guns, and a radar screen. The radar screen is anachronistic for a game set in World War I, but it is there to make the gameplay easier.</desc>
+		<releasedate>19870101T000000</releasedate>
+		<publisher>subLOGIC</publisher>
+		<genre>Simulation</genre>
+	</game>
+	<game>
+		<path>./gato.zip</path>
+		<name>GATO</name>
+		<desc>GATO is a real-time 3D submarine simulation game, where the player is a commander of a United States submarine in the Pacific Ocean during World War II against Japanese warships. Gameplay consists of missions where the primary directive is to navigate the submarine to track and intercept enemy warships on the randomly created map and close in for the kill with torpedoes. Combat itself consists of a direct visual of enemy ships (via periscope) and firing torpedoes at the correct angle to ultimately sink the ship. Be warned that although the player has the element of surprise of a submerged vessel, enemy ships will return fire. When all hell breaks loose, a disclosed submarine is a sitting duck to Japanese guns. Be prepared to direct the damage control team to fix up the damaged submarine when under fire. The mission ends when the player has successfully eliminated all targets on the map.</desc>
+		<releasedate>19870101T000000</releasedate>
+		<developer>Xanth Software F/X</developer>
+		<publisher>Atari</publisher>
+		<genre>Simulation</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./hardball.zip</path>
+		<name>Hardball!</name>
+		<desc>Hardball is a baseball action game for one or two players. You can throw a variety of pitches from fast balls to curve balls, steal bases, select team members, and substitute players as the game is played.</desc>
+		<releasedate>19850101T000000</releasedate>
+		<publisher>Accolade</publisher>
+		<genre>Sports / Baseball / Sports</genre>
+	</game>
+	<game>
+		<path>./karateka.zip</path>
+		<name>Karateka</name>
+		<desc>The evil Akuma has destroyed the protagonist&amp;apos;s homeland, killed many of his friends and kidnapped the princess Mariko. Fortunately, the hero is skilled in martial arts, so his inevitable quest to reach Akuma&amp;apos;s palace and rescue Mariko has a chance of success. Karateka is viewed from the side and features a succession of increasingly difficult opponents. Three types of punches and kicks are available to both the player character and his foes, differentiated by their height (low, medium, and high). The protagonist has a health bar, which refills itself gradually when he stands still.</desc>
+		<releasedate>19850101T000000</releasedate>
+		<publisher>Brøderbund Software</publisher>
+		<genre>Beat&amp;apos;em Up / Platform / Fighter Scrolling / Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./mean18.zip</path>
+		<name>Mean_18</name>
+	</game>
+	<game>
+		<path>./midimaze.zip</path>
+		<name>MIDI Maze</name>
+		<desc>The game is set in a maze with 90° corners, and all graphics are drawn with filled polygons. Weapon systems are limited to a plain gun with a small reloading interval. All the participants are represented by big, floating smiling faces. Up to sixteen players may compete simultaneously, but those who wish to train before a match can do it alone against drones. It is possible both to play one against all or to team up.
+Atari 8 bit version was never released, but prototype has been preserved.</desc>
+		<releasedate>19890101T000000</releasedate>
+		<developer>Xanth F/X</developer>
+		<publisher>Atari</publisher>
+	</game>
+</gameList>
