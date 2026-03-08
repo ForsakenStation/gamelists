@@ -1,2 +1,486 @@
 <?xml version="1.0" encoding="utf-8"?>
-<gameList/>
+<gameList>
+	<game>
+		<path>./3D Bowling (USA, Europe).zip</path>
+		<name>3d Bowling</name>
+		<desc>Despite the title, 3D Bowling has two-dimensional graphics. However, it does employ a pseudo-3D effect similar to Basketball for the Atari 2600. When the game begins, players are shown an angled/ overhead view of the pins (which look like plus signs and simply flatten when knocked over) at the top of the screen and a side-view of the bowler on the lower half of the screen. Lining up the bowler involves moving him up and down, which is how it&amp;apos;s done in PBA Bowling for the Intellivision. The bowler is very nicely animated, and the ball is even shown rolling back to him after each throw. The ball has a natural curve to the left (imitating the roll of an accomplished right-handed bowler), but players can push the keypad buttons to hook the ball right or left. - Brett Weiss.</desc>
+		<releasedate>19821201T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Sports / Bowling / Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./3D Soccer (Europe).zip</path>
+		<name>3d Soccer</name>
+		<desc>The game follows typical soccer rules; attempt to score more goals than your opponent in the two 45 minute periods (this is in simulated time). You control one player on your team at a time while the computer takes control of the rest. The game allows you to dribble and pass, and features throw ins, corner kicks, goal kicks, and in the event of a tie the game goes in to overtime! Several skill levels are available which control the speed of the game.</desc>
+		<releasedate>19821201T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Sports / Sports / Football (Soccer)</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Alien Invaders (USA, Europe).zip</path>
+		<name>Alien Invaders</name>
+		<desc>Space Invaders clone. Seventy space invaders are fast on their way towards your city. And you can be sure they&amp;apos;re not dropping in for afternoon tea!
+You have just five minutes of accelerated computer time to blast the nasties and save your city from certain destruction.
+There are three fortresses, behind which your missiles are safe.
+But watch out! These invaders are smart!
+If you hide too long, they&amp;apos;ll bombard the castle walls. So keep moving around or the evil space critters will get you. And we wouldn&amp;apos;t wish that on anyone!</desc>
+		<releasedate>19820501T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./American Football (USA, Europe).zip</path>
+		<name>American Football</name>
+		<desc>The title screen for American Football gives an isometric view of the field, but, when the action actually begins, the viewpoint switches to overhead, with 11 small stick figure players on each team. The field scrolls horizontally and is 100 &amp;amp;quot;yards&amp;amp;quot; in le</desc>
+		<releasedate>19820601T000000</releasedate>
+		<developer>Emerson Radio</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Sports</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./Astro Invader (Europe).zip</path>
+		<name>Astro Invader</name>
+		<desc>Astro Invader is a fixed screen shoot &amp;apos;em up. The player moves his laser base across the bottom of the screen and has to shoot down the aliens that appear above him. What sets Astro Invader apart from other early shoot &amp;apos;em ups is that the aliens, after being dropped from their mothership, position themselves in columns. Once a column is full the lowest alien drops down and suicide dives towards the player. As they hit the ground they explode and the player must make sure he is not within the blast radius. In addition to the standard aliens there are also UFOs that appear in the middle and to the sides of the screen. These must be shot down as they will kill the player when landing, no matter where the player is positioned. The game is over when all three lives are lost.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Autorace (Europe).zip</path>
+		<name>Auto Race</name>
+		<desc>Autorace is a one or two player racing game that puts the player behind the wheel of a race car. The player may race on five different fairly large courses. In the one player game, the player is racing the clock to finish five laps as quickly as possible.</desc>
+		<releasedate>19820501T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Baseball (USA, Europe).zip</path>
+		<name>Baseball</name>
+		<desc>Pitch &amp;apos;em up pitcher boy!   The crowd are on their toes. It&amp;apos;s two strikes, three balls. And the bases are loaded. What will you deliver?  A right curve ball? A leftie? Or your special super-speed bat-buster? Your heart&amp;apos;s pumping. The crowd is silent. You </desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Sports / Baseball / Sports</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./Basketball (Europe).zip</path>
+		<name>Basketball</name>
+		<desc>Basketball is a two-player (only) game and features four quarters, passing, blocking and jump shots. There is even overtime should it become necessary.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Sports / Basketball / Sports</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./Blackjack and Poker (Europe).zip</path>
+		<name>Black Jack And Poker</name>
+		<desc>Blackjack &amp;amp; Poker, allows you to play Blackjack or Stud Poker against the computer, or with two players.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Casino</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Boxing (Europe).zip</path>
+		<name>Boxing</name>
+		<desc>Boxing is an action boxing game for one or two players.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Emerson Radio</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Sports / Boxing / Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Brain Quiz (USA, Europe).zip</path>
+		<name>Brain Quiz</name>
+		<desc>Brain Quiz contains three competently programmed games.  Mind Breaker has players using clues to guess a secret five-digit number. In Maxit, each gamer moves their cursor around a number grid, trying to select the highest numbers possible in order to outs</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Emerson Radio</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Various</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Breakaway (USA, Europe).zip</path>
+		<name>Breakaway</name>
+		<desc>Breakaway is a Breakout clone, but it&amp;apos;s not as good as the arcade or Atari 2600 versions of Breakout because the Arcadia 2001 lacks a rotary controller. Making up for this shortcoming to a small degree is a keypad button that speeds up the paddle. Also, t</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Emerson Radio</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Capture (USA, Europe).zip</path>
+		<name>Capture</name>
+		<desc>Battle the computer or take on a friend. You&amp;apos;ll need immense concentration.   The object is to surround your opponent&amp;apos;s men on all 4 sides and take him off the board. When all the squares are occupied, the player with the most squares on the board wins. S</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Strategy</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Cat Trax (USA, Europe).zip</path>
+		<name>Cat Trax</name>
+		<desc>This is the among the oldest of battles: cat vs. dog.  You are the cat. You are trying to gather up the cat food pellets in a maze. As wonderful as that may be, the pesky canines are determined to catch you. You are chased by three dogs through the maze. </desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Emerson Radio</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Circus (Europe).zip</path>
+		<name>Circus</name>
+		<desc>Pop the balloons and score points. A wall of red, blue and white balloons will appear at the top of the screen. You must pop balloons by catching a clown on the teeter-totter and bouncing him up to the balloons. Use the controller to move the teeter-totte</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Combat (Europe).zip</path>
+		<name>Combat</name>
+		<desc>Loosely based on the tank portion of the Atari 2600 cart that originally came packed with the console.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./Crazy Climber (Europe).zip</path>
+		<name>Crazy Climber</name>
+		<desc>As Crazy Climber, climb your way to the top of a series of buildings, where a helicopter is waiting to pick you up and take you to the next building. As Climber scales a building, he is able to climb up and sideways but he cannot climb down. While climbin</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Grandstand Leisure</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action / Climbing / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Crazy Gobbler (Europe).zip</path>
+		<name>Crazy Gobbler</name>
+		<desc>Another clone of Cat Trax.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Escape (USA, Europe).zip</path>
+		<name>Escape</name>
+		<desc>A BerZerk clone.  You are trapped in a maze and enemy robots are all over! Shoot them down with your laser gun, but watch out for their counterattack: They are armed too! Be careful: Walls are electrified.   Game for 1 player.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Funky Fish (Europe).zip</path>
+		<name>Funky Fish</name>
+		<desc>You are the Funky Fish. The object of the game, here, is to attack the sea creatures who are guarding the monster. You shoot them with your bubbles and they turn into fruit. You must then eat the fruit to maintain energy. If you take to long getting the fruit, it will turn back into the sea creature it was before and continue to chase you. If you are touched by a sea creature or you touch the monster, you lose a life and become bones, sinking to the sea bottom. If you lose all your lives, the game is over.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Sun Electronics</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Golf (Europe).zip</path>
+		<name>Golf</name>
+		<desc>Golf features a nine hole, par 36 course which can be played by one or two players. The game is played from an overhead view of the course, which is complete with sand traps, water hazards, trees, and rough. </desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Sports / Golf / Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Grand Slam Tennis (USA, Europe).zip</path>
+		<name>Grand Slam Tennis</name>
+		<desc>One or two player game (uses left or both controllers)   Play against the &amp;amp;quot;PRO&amp;amp;quot; competitor or against a friend  Serve an &amp;amp;quot;ACE&amp;amp;quot;  Try your backhand  Watch out for the smash  No worry about the weather - play &amp;amp;quot;Grand Slam Tennis&amp;amp;quot; any time  Scores and plays li</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Sports / Tennis / Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Hobo (Europe).zip</path>
+		<name>Hobo</name>
+		<desc>Hobo is a lovable old rogue who wants to reach the other side of Grand Central Railway Station. But first he must cross a multi-lane freeway. &amp;apos;honk, honk&amp;apos; &amp;apos;toot, toot&amp;apos;. Those motorists won&amp;apos;t slow down for anyone - so keep on your toes.  Next Hobo scales t</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Horse Racing (Europe).zip</path>
+		<name>Horse Racing</name>
+		<desc>A fun Horse Racing game for up to 8 Players</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Sports</genre>
+		<players>1-8</players>
+	</game>
+	<game>
+		<path>./Jump Bug (Europe).zip</path>
+		<name>Jump Bug</name>
+		<desc>Jump Bug&amp;apos;s odyssey begins in a city full of monsters. Avoid their deadly touch and flee to the land of volcanoes. Here, molten lava erupts from the craters without warning. Even the cloud of ash around the crater mouth is deadly. Jump Bug must de-toxify i</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Hoei</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Jungler (USA, Europe).zip</path>
+		<name>Jungler</name>
+		<desc>Jungler is based upon an arcade game of the same name designed by Konami in 1981. Gameplay revolves around survival of the fittest among giant worms that reside underground. Each level is comprised of a single screen maze with a large open vertical area i</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Konami</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Missile War (USA, Europe).zip</path>
+		<name>Missile War</name>
+		<desc>An attack warning alarm sounds...enemy missiles are on the way!   Don&amp;apos;t waste a second. It&amp;apos;s up to you to single-handedly save 4 cities from death and destruction. You have 2 missile launchers at your fingertips, each loaded with 10 missiles. Don&amp;apos;t waste </desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Monaco Grand Prix (Europe).zip</path>
+		<name>Monaco Grand Prix</name>
+		<desc>An enjoyable game for two players.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Emerson Radio</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Racing, Driving</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./Nibblemen (Europe).zip</path>
+		<name>Nibblemen</name>
+		<desc>Controls, games and options are the same as for Cat Trax, except that the &amp;apos;red dog&amp;apos; is replaced with the &amp;apos;red ghost&amp;apos;.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Ocean Battle (USA, Europe).zip</path>
+		<name>Ocean Battle</name>
+		<desc>Somewhat similar to (but not as good as) Sea Battle for the Intellivision, Ocean Battle has each player deploying a fleet consisting of blocky looking cruisers, destroyers and submarines. Each vessel is ranked according to firing range, endurance and othe</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Strategy</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./Parashooter (Europe).zip</path>
+		<name>Parashooter</name>
+		<desc>A bottom-up shooter similar to Space Attack except you are shooting down planes and helicopters instead of aliens.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Pleiades (Europe).zip</path>
+		<name>Pleiades</name>
+		<desc>Based on the arcade game of the similar name.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Tehkan</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./R2D Tank (Europe).zip</path>
+		<name>R2d Tank</name>
+		<desc>You&amp;apos;re a highly-trained Tank Commander about to go into battle, but the odds are against you. Your tank has only one missile to start with. The rest must be picked up as you make your way through the battlefield. It&amp;apos;s heart-stopping stuff. If you run out </desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Sigma Enterprises</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Red Clash (USA, Europe).zip</path>
+		<name>Red Clash</name>
+		<desc>A solid port of the 1981 Tekhan arcade game (which was licensed to Kaneko in 1982), Red Clash lets players move their rocket in four directions, but the action scrolls vertically, and shots go straight up the screen. Gamers fire at flying saucers, aliens </desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Kaneko</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Robot Killer (Europe).zip</path>
+		<name>Robot Killer</name>
+		<desc>A BerZerk clone. You are trapped in a maze and enemy robots are all over!</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Route 16 (Europe).zip</path>
+		<name>Route 16</name>
+		<desc>The roar of revving engines numbs your senses as you wait nervously for the starter&amp;apos;s flag. Your gloved hands grip the wheel. And beneath your heavy black racing helmet, beads of perspiration form on your forehead.  Then your off! Foot flat to the floor, </desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Sun Electronics, Tehkan</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Soccer (USA, Europe).zip</path>
+		<name>Soccer</name>
+		<desc>An expectant hush settles over the crowd as the players take their positions on the field. A whistle blows. Kick-off!!  Your player takes the ball well...he&amp;apos;s moving down the field fast. Suddenly, his path is blocked. He passes to the Centre Forward. The </desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Sports</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./Space Attack (USA, Europe).zip</path>
+		<name>Space Attack</name>
+		<desc>The sky is thick with death-dealing aliens as they jostle for the privilege of blasting you into tiny specks of space dust. With ear-shattering explosions, their rockets send your senses reeling. You want to scream. But you know you must stay alert and re</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Space Mission (USA, Europe).zip</path>
+		<name>Space Mission</name>
+		<desc>The player&amp;apos;s mission in Space Mission is to rebuild a four-piece space station within about two minutes. This is done by launching a &amp;amp;quot;droneship&amp;amp;quot;, guiding it towards each piece of the station, loading each piece onto the ship, and placing the pieces in a s</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Strategy</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Space Raiders (USA, Europe).zip</path>
+		<name>Space Raiders</name>
+		<desc>You&amp;apos;re under attack by enemy flying saucers, energy bombs, missiles and deadly mutants.  Four of your spacefighters have already been blasted into outer space and the energy meter on your only remaining craft is falling fast!  10...9...8...Just a few prec</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Space Squadron (Europe).zip</path>
+		<name>Space Squadron</name>
+		<desc>One player game (uses left side controller)  Your mission is to drive your spacefighter and destroy as many mutants and aliens as possible  Also you must avoid the aliens shooting at or colliding with your spacefighter  You have three spacefighters ready </desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Space Vultures (USA, Europe).zip</path>
+		<name>Space Vultures</name>
+		<desc>Who&amp;apos;s Not a Pretty Boy Then!  Space Vultures are a vicious breed of birdlike aliens who can fly through space without the aid of space ships. They will attack any old planet that takes their fancy on their strange intergalactic migration. Nobody seems to </desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Spiders (USA, Europe).zip</path>
+		<name>Spiders</name>
+		<desc>If you&amp;apos;re scared of creepie-crawlies, this game will really have you reaching for the insect spray. These Space-spiders are mean. They arrive on your screen in red cocoons, then the horrible things start dropping from the sky.  If a spider scores a direct</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Star Chess (USA, Europe).zip</path>
+		<name>Star Chess</name>
+		<desc>It&amp;apos;s the final of the inter-galactic chess championships. As the representative for planet Earth, you&amp;apos;re pitted against the best chess strategists in the universe!  A game of fun and strategy for two players based on the well-known game of chess, but your</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Dalton Viewing &amp;amp; Whitsey</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Board game / Action</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./Super Gobbler (Europe).zip</path>
+		<name>Super Gobbler</name>
+		<desc>A very entertaining Pac-Man clone.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Emerson Radio</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Tanks a Lot (USA, Europe).zip</path>
+		<name>Tanks A Lot</name>
+		<desc>The enemy tanks are approaching  You are armed with a bazooka  &amp;amp;quot;Crouch&amp;amp;quot;, &amp;amp;quot;Aim&amp;amp;quot; - Fire! You got him and more points  Watch out for his shells  Close the gates to block the enemy tanks  Protect your commanding base vehicle  You must penetrate his barricade </desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./The End (Europe).zip</path>
+		<name>End, The</name>
+		<desc>Space bandits are trying to steal bricks from your defence bases. You&amp;apos;d better blast them fast or they&amp;apos;ll use the bricks to spell the &amp;apos;END&amp;apos;. And when that happens it&amp;apos;ll be &amp;apos;the end&amp;apos; of you!   There&amp;apos;s only one way to stop these evil brick-burglars. Zap &amp;apos;em</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Turtles (Europe).zip</path>
+		<name>Turtles / Turpin</name>
+		<desc>48 baby turtles are lost in a multi-storey carpark. It&amp;apos;s up to you to help Mother Turpin find all the little baby Turpins and escape safely from the patrolling security trucks. Mother Turpin has just one defence - Turpin bombs. Plant these where the secur</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>UA Limited</developer>
+		<publisher>Emerson Radio</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+</gameList>
