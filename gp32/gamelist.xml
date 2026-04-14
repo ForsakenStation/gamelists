@@ -288,4 +288,14 @@ The game  consists of 4 maps.</desc>
 		<genre>Puzzle</genre>
 		<rating>0.8</rating>
 	</game>
+	<game>
+		<path>./Dungeon &amp; Guarder - Dragon Gore (Korea).zip</path>
+		<name>Dungeon And Guarder - Dragon Gore</name>
+		<desc>A straightforward , bloody beat &amp;apos;em up with a medieval theme. Add experience, items and magic to the mix, and it starts to feel like something interesting. Perhaps the best thing about the game is that the developers (Gamepark) obviously know what goes into a successful beat &amp;apos;em up. The game has a very early Capcom feel to it, which is reinforced by the giant sprites and pseudo-euro music.</desc>
+		<releasedate>20011123T000000</releasedate>
+		<developer>Gamepark</developer>
+		<publisher>Gamepark</publisher>
+		<genre>Beat&amp;apos;em Up</genre>
+		<rating>0.75</rating>
+	</game>
 </gameList>

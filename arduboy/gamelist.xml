@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <gameList>
 	<game>
-		<path>./- Alternates -/1010 (World) (v0.96) (Erwin's Collection).zip</path>
+		<path>./1010 (World) (v0.96) (Erwin's Collection).zip</path>
 		<name>1010</name>
 		<desc>A 1010 block puzzle game</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -11,7 +11,7 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/1943 (World) (Erwin's Collection).zip</path>
+		<path>./1943 (World) (Erwin's Collection).zip</path>
 		<name>1943</name>
 		<desc>A version of the classic WWII game 1943: The Battle of Midway. Destroy the enemy Zeroes and Bombers. Zeros with solid wings will die on one shot, others will take multiple hits before they die. Watch your fuel, your health and ammunition - replenish these by running over the power ups!</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -20,7 +20,7 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/1943 (World) (v1.0.3) (Alt).zip</path>
+		<path>./1943 (World) (v1.0.3) (Alt).zip</path>
 		<name>1943</name>
 		<desc>A version of the classic WWII game 1943: The Battle of Midway. Destroy the enemy Zeroes and Bombers. Zeros with solid wings will die on one shot, others will take multiple hits before they die. Watch your fuel, your health and ammunition - replenish these by running over the power ups!</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -29,7 +29,7 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/1944 (World) (Erwin's Collection).zip</path>
+		<path>./1944 (World) (Erwin's Collection).zip</path>
 		<name>1944</name>
 		<desc>A version of the classic WWII game 1943: The Battle of Midway. Destroy the enemy Zeroes and Bombers. Zeros with solid wings will die on one shot, others will take multiple hits before they die. Watch your fuel, your health and ammunition - replenish these by running over the power ups!</desc>
 		<releasedate>20181031T000000</releasedate>
@@ -39,7 +39,7 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/1nvader (World) (Erwin's Collection).zip</path>
+		<path>./1nvader (World) (Erwin's Collection).zip</path>
 		<name>1nvader</name>
 		<desc>A one-button classic.</desc>
 		<releasedate>20210705T000000</releasedate>
@@ -49,7 +49,7 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/1nvader (World) (v1.0) (Alt).zip</path>
+		<path>./1nvader (World) (v1.0) (Alt).zip</path>
 		<name>1nvader</name>
 		<desc>A one-button classic.</desc>
 		<releasedate>20210705T000000</releasedate>
@@ -59,7 +59,7 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/1nvader (World) (v1.0).zip</path>
+		<path>./1nvader (World) (v1.0).zip</path>
 		<name>1nvader</name>
 		<desc>A one-button classic.</desc>
 		<releasedate>20210705T000000</releasedate>
@@ -69,7 +69,7 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/2048 (World) (v0.5) (Erwin's Collection).zip</path>
+		<path>./2048 (World) (v0.5) (Erwin's Collection).zip</path>
 		<name>2048</name>
 		<releasedate>20171031T000000</releasedate>
 		<developer>Yuki</developer>
@@ -78,21 +78,21 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/ABAsm DP1 (World) (Program) (Erwin's Collection).zip</path>
+		<path>./ABAsm DP1 (World) (Program) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):ABAsm DP1</name>
 		<desc>ABasm is an Arduboy game that lets you program your own Arduboy games, on your Arduboy! It uses an assembly language-style of programming with its own bytecode format.</desc>
 		<releasedate>20171031T000000</releasedate>
 		<developer>fuopy</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/Abshell (World) (Program) (Erwin's Collection).zip</path>
+		<path>./Abshell (World) (Program) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):Abshell</name>
 		<desc>Abshell is a command shell for Arduboy. You can send commands from PC to Arduboy via USB-serial port. No programming skills needed to draw graphics on Arduboy screen !</desc>
 		<releasedate>20171031T000000</releasedate>
 		<developer>boochow</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/AbSynth FM (World) (Program) (Erwin's Collection).zip</path>
+		<path>./AbSynth FM (World) (Program) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):abSynth FM</name>
 		<desc>FM Synthesizer with step sequencer</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -100,7 +100,7 @@
 		<genre>Various</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Arcodia (World) (Erwin's Collection).zip</path>
+		<path>./Arcodia (World) (Erwin's Collection).zip</path>
 		<name>Arcodia</name>
 		<desc>A port of the classic ZX Spectrum game &amp;apos;Arcadia&amp;apos;.</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -110,14 +110,14 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Ardu-EZ Button (World) (Program) (Erwin's Collection).zip</path>
+		<path>./Ardu-EZ Button (World) (Program) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):Ardu-EZ Button</name>
 		<desc>The Ardu-EZ button is the perfect way to relish your daily successes! Just one press and you&amp;apos;ll be greeted with a satisfying reminder of the ease with which you dispatch even the most pesky problems. A &amp;amp;quot;Most Useless&amp;amp;quot; entry to Game Jam 4.</desc>
 		<releasedate>20191116T000000</releasedate>
 		<developer>shiyouganai</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/Ardu-Racer (World) (Erwin's Collection).zip</path>
+		<path>./Ardu-Racer (World) (Erwin's Collection).zip</path>
 		<name>Ardu-Racer</name>
 		<desc>A Time Racing Trial Game for Arduboy</desc>
 		<releasedate>20200516T000000</releasedate>
@@ -128,7 +128,7 @@
 		<rating>0.5</rating>
 	</game>
 	<game>
-		<path>./- Alternates -/Ardu-Racer (World) (v1.0).zip</path>
+		<path>./Ardu-Racer (World) (v1.0).zip</path>
 		<name>Ardu-Racer</name>
 		<desc>A Time Racing Trial Game for Arduboy</desc>
 		<releasedate>20200516T000000</releasedate>
@@ -139,7 +139,7 @@
 		<rating>0.5</rating>
 	</game>
 	<game>
-		<path>./- Alternates -/Ardu-Racer (World) (v1.1).zip</path>
+		<path>./Ardu-Racer (World) (v1.1).zip</path>
 		<name>Ardu-Racer</name>
 		<desc>A Time Racing Trial Game for Arduboy</desc>
 		<releasedate>20200516T000000</releasedate>
@@ -150,7 +150,7 @@
 		<rating>0.5</rating>
 	</game>
 	<game>
-		<path>./- Alternates -/Ardu-Racer (World) (v1.2).zip</path>
+		<path>./Ardu-Racer (World) (v1.2).zip</path>
 		<name>Ardu-Racer</name>
 		<desc>A Time Racing Trial Game for Arduboy</desc>
 		<releasedate>20200516T000000</releasedate>
@@ -161,7 +161,7 @@
 		<rating>0.5</rating>
 	</game>
 	<game>
-		<path>./- Alternates -/Ardu-Whack (World) (Erwin's Collection).zip</path>
+		<path>./Ardu-Whack (World) (Erwin's Collection).zip</path>
 		<name>Ardu-Whack</name>
 		<desc>Whack them all to make the highest score!</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -171,7 +171,7 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Ardu-Whack (World) (v1.1).zip</path>
+		<path>./Ardu-Whack (World) (v1.1).zip</path>
 		<name>Ardu-Whack</name>
 		<desc>Whack them all to make the highest score!</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -181,7 +181,7 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/ArduBall (World) (Erwin's Collection).zip</path>
+		<path>./ArduBall (World) (Erwin's Collection).zip</path>
 		<name>ArduBall</name>
 		<desc>sort of 1 v 1 basketball game between you and the cpu that is fairly difficult.</desc>
 		<releasedate>20171126T000000</releasedate>
@@ -191,28 +191,28 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Arduboy Assistant (World) (Program) (Erwin's Collection).zip</path>
+		<path>./Arduboy Assistant (World) (Program) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):Arduboy Assistant</name>
 		<desc>Arduboy Assistant allows you to view raw EEPROM data, back it up through the Arduino IDE&amp;apos;s serial monitor, restore EEPROM data the same way, and even clear the entirety of the EEPROM data. Additionally, you can also test buttons, LED&amp;apos;s, speaker, serial port, and screen.</desc>
 		<releasedate>20171031T000000</releasedate>
 		<developer>crait</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/Arduboy Calendar (World) (Program) (Alt).zip</path>
+		<path>./Arduboy Calendar (World) (Program) (Alt).zip</path>
 		<name>ZZZ(notgame):Arduboy Calendar</name>
 		<desc>You can go through all the dates but saving the notes to the eeprom is not implemented correctly</desc>
 		<releasedate>20191116T000000</releasedate>
 		<developer>hartmann1301</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/Arduboy Calendar (World) (Program) (Erwin's Collection).zip</path>
+		<path>./Arduboy Calendar (World) (Program) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):Arduboy Calendar</name>
 		<desc>You can go through all the dates but saving the notes to the eeprom is not implemented correctly</desc>
 		<releasedate>20191116T000000</releasedate>
 		<developer>hartmann1301</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/Arduboy Says (World) (Erwin's Collection).zip</path>
+		<path>./Arduboy Says (World) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):Arduboy Says</name>
 		<desc>The game is simple. Remember and repeat the sequences as they show on screen. There are twenty levels generated randomly, so the game should be replayable. The random generation isn&amp;apos;t quite working perfectly, sometimes sequences repeat through the same levels (ie, level 1 is almost always Left then Right).</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -220,14 +220,14 @@
 		<genre>Puzzle</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Arduboy Sprite Editor (World) (v0.3) (Program) (Erwin's Collection).zip</path>
+		<path>./Arduboy Sprite Editor (World) (v0.3) (Program) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):Arduboy Sprite Editor</name>
 		<desc>ASE - a sprite editor for Arduboy games that runs on the Arduboy.</desc>
 		<releasedate>20191116T000000</releasedate>
 		<developer>Paul Wasson</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/ArduboyLife (World) (Erwin's Collection).zip</path>
+		<path>./ArduboyLife (World) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):ArduboyLife</name>
 		<desc>Conway&amp;apos;s Life, a cellular automaton, for the Arduboy</desc>
 		<releasedate>20190510T000000</releasedate>
@@ -235,14 +235,14 @@
 		<genre>Various</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/ArduBrain (World) (Program) (Erwin's Collection).zip</path>
+		<path>./ArduBrain (World) (Program) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):ArduBrain</name>
 		<desc>ArduBrain is an application that helps you keeping your brain sharp training your reflexes, memory, focus and much more!</desc>
 		<releasedate>20191116T000000</releasedate>
 		<developer>renato-grottesi</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/ARDUBULLETs (World) (v0.10).zip</path>
+		<path>./ARDUBULLETs (World) (v0.10).zip</path>
 		<name>ARDUBULLETs</name>
 		<desc>Avoid voluminous bullets and defeat enemy squadron in one minute.</desc>
 		<releasedate>20200328T000000</releasedate>
@@ -252,7 +252,7 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/ARDUBULLETs (World) (v0.11) (Alt).zip</path>
+		<path>./ARDUBULLETs (World) (v0.11) (Alt).zip</path>
 		<name>ARDUBULLETs</name>
 		<desc>Avoid voluminous bullets and defeat enemy squadron in one minute.</desc>
 		<releasedate>20200328T000000</releasedate>
@@ -262,7 +262,7 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/ARDUBULLETs (World) (v0.11) (Erwin's Collection).zip</path>
+		<path>./ARDUBULLETs (World) (v0.11) (Erwin's Collection).zip</path>
 		<name>ARDUBULLETs</name>
 		<desc>Avoid voluminous bullets and defeat enemy squadron in one minute.</desc>
 		<releasedate>20200328T000000</releasedate>
@@ -272,14 +272,14 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/ArduCC (World) (Program) (Erwin's Collection).zip</path>
+		<path>./ArduCC (World) (Program) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):ArduCC</name>
 		<desc>Change your credit card sized gaming system into a real credit card</desc>
 		<releasedate>20191116T000000</releasedate>
 		<developer>Vincentius Madya</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/ArduGolf (World) (FX Only).zip</path>
+		<path>./ArduGolf (World) (FX Only).zip</path>
 		<name>ArduGolf - 18-Hole Mini Golf</name>
 		<desc>Simple mini golf game rendered in 3D.</desc>
 		<releasedate>20220531T000000</releasedate>
@@ -289,7 +289,7 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/ArduGolf - 18-Hole Mini Golf (World).zip</path>
+		<path>./ArduGolf - 18-Hole Mini Golf (World).zip</path>
 		<name>ArduGolf - 18-Hole Mini Golf</name>
 		<desc>Simple mini golf game rendered in 3D.</desc>
 		<releasedate>20220531T000000</releasedate>
@@ -299,7 +299,7 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/ArduIndy (World) (Erwin's Collection).zip</path>
+		<path>./ArduIndy (World) (Erwin's Collection).zip</path>
 		<name>ArduIndy</name>
 		<desc>Inspired by ZX Spectrum game &amp;apos;Sabre Wulf&amp;apos;. An action game where you shall find 4 keys in the dungeons. After finding the 4 keys, the door to freedom opens. Beware of the skull monster, you can only kill it if you have found potion. From version 2.5 it is possible to save progress in the game and start again from where you were later on.</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -309,7 +309,7 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Ardulem (World) (Erwin's Collection).zip</path>
+		<path>./Ardulem (World) (Erwin's Collection).zip</path>
 		<name>Ardulem</name>
 		<desc>Ardulem is an attempt to bring the legendary &amp;amp;quot;Lemmings&amp;amp;quot; game to the Arduboy platform</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -319,7 +319,7 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/ArduLO (World) (Erwin's Collection).zip</path>
+		<path>./ArduLO (World) (Erwin's Collection).zip</path>
 		<name>ArduLO</name>
 		<desc>ArduLO is a clone of the puzzle game Lights Out for the Arduboy.</desc>
 		<releasedate>20210601T000000</releasedate>
@@ -329,21 +329,21 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/ArduMetronome (World) (Program) (Erwin's Collection).zip</path>
+		<path>./ArduMetronome (World) (Program) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):ArduMetronome</name>
 		<desc>A simple metronome</desc>
 		<releasedate>20191116T000000</releasedate>
 		<developer>raspberrybrain</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/ArduMetronome (World) (v1.0.0) (Program).zip</path>
+		<path>./ArduMetronome (World) (v1.0.0) (Program).zip</path>
 		<name>ZZZ(notgame):ArduMetronome</name>
 		<desc>A simple metronome</desc>
 		<releasedate>20191116T000000</releasedate>
 		<developer>raspberrybrain</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/Arduminer (World) (Erwin's Collection).zip</path>
+		<path>./Arduminer (World) (Erwin's Collection).zip</path>
 		<name>Arduminer</name>
 		<desc>Mining, crafting and combat on your arduboy. Explore 64 procedurally generated levels, conquer dungeons and upgrade your kit to survive progressively stronger enemies.</desc>
 		<releasedate>20170507T000000</releasedate>
@@ -353,7 +353,7 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Arduminer (World) (v1.0).zip</path>
+		<path>./Arduminer (World) (v1.0).zip</path>
 		<name>Arduminer</name>
 		<desc>Mining, crafting and combat on your arduboy. Explore 64 procedurally generated levels, conquer dungeons and upgrade your kit to survive progressively stronger enemies.</desc>
 		<releasedate>20170507T000000</releasedate>
@@ -363,14 +363,14 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/ArduRemote (World) (Program) (Erwin's Collection).zip</path>
+		<path>./ArduRemote (World) (Program) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):ArduRemote</name>
 		<desc>Virtual mouse and keyboard for Arduboy</desc>
 		<releasedate>20171031T000000</releasedate>
 		<developer>eried</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/ArduRogue (World) (Alt).zip</path>
+		<path>./ArduRogue (World) (Alt).zip</path>
 		<name>ArduRogue</name>
 		<desc>Retrieve the amulet of Yendor from the dungeon&amp;apos;s lowest level and return with it to the surface.</desc>
 		<releasedate>20220502T000000</releasedate>
@@ -380,35 +380,35 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/ArduSaver (World) (Program) (Erwin's Collection).zip</path>
+		<path>./ArduSaver (World) (Program) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):ArduSaver</name>
 		<desc>Do you feel your OLED is suffering from critical levels of burn-in? Is nostalgia spoiling your working day? ArduSaver to the rescue!</desc>
 		<releasedate>20191116T000000</releasedate>
 		<developer>Bert Veer</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/ArduTosh (World) (Program) (Erwin's Collection).zip</path>
+		<path>./ArduTosh (World) (Program) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):Ardutosh</name>
 		<desc>Ardutosh is an OS/desktop environment for the Arduboy made for the Arduboy game jam 4 (theme: not a game)</desc>
 		<releasedate>20191116T000000</releasedate>
 		<developer>James Howard</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/ArduTosh (World) (v1.0) (Program).zip</path>
+		<path>./ArduTosh (World) (v1.0) (Program).zip</path>
 		<name>ZZZ(notgame):Ardutosh</name>
 		<desc>Ardutosh is an OS/desktop environment for the Arduboy made for the Arduboy game jam 4 (theme: not a game)</desc>
 		<releasedate>20191116T000000</releasedate>
 		<developer>James Howard</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/ArduTosh (World) (v1.0.1) (Program).zip</path>
+		<path>./ArduTosh (World) (v1.0.1) (Program).zip</path>
 		<name>ZZZ(notgame):Ardutosh</name>
 		<desc>Ardutosh is an OS/desktop environment for the Arduboy made for the Arduboy game jam 4 (theme: not a game)</desc>
 		<releasedate>20191116T000000</releasedate>
 		<developer>James Howard</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/Arduventure - Trial of the Blade (World).zip</path>
+		<path>./Arduventure - Trial of the Blade (World).zip</path>
 		<name>Arduventure - Trial of the Blade</name>
 		<desc>Arduventure is a classic top-down 8-Bit RPG with original monochrome graphics and musical score made exclusively for the Arduboy.
 Collect items, weapons, armor, amulets and magic to fight enemies in turn-based battle system.</desc>
@@ -419,7 +419,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Ardynia (World) (Erwin's Collection).zip</path>
+		<path>./Ardynia (World) (Erwin's Collection).zip</path>
 		<name>Ardynia</name>
 		<desc>An adventure game in the style of Zelda</desc>
 		<releasedate>20181003T000000</releasedate>
@@ -429,7 +429,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/ARtillery (World) (Erwin's Collection).zip</path>
+		<path>./ARtillery (World) (Erwin's Collection).zip</path>
 		<name>ARtillery</name>
 		<desc>An Arduboy game inspired by Amiga Tanx by Gary Roberts.</desc>
 		<releasedate>20170507T000000</releasedate>
@@ -439,7 +439,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1-2</players>
 	</game>
 	<game>
-		<path>./- Alternates -/ASTEROIDS (World) (Erwin's Collection).zip</path>
+		<path>./ASTEROIDS (World) (Erwin's Collection).zip</path>
 		<name>ASTEROIDS </name>
 		<desc>The unique 2D space shooter. Ammo in the bottomless box.</desc>
 		<releasedate>20180628T000000</releasedate>
@@ -449,7 +449,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/ASTEROIDS (World) (FP).zip</path>
+		<path>./ASTEROIDS (World) (FP).zip</path>
 		<name>ASTEROIDS </name>
 		<desc>The unique 2D space shooter. Ammo in the bottomless box.</desc>
 		<releasedate>20180628T000000</releasedate>
@@ -459,7 +459,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/BEGEMMED (World) (No QR Code).zip</path>
+		<path>./BEGEMMED (World) (No QR Code).zip</path>
 		<name>Begemmed</name>
 		<desc>Get three or more matching gems in a row by swapping adjacent gems.</desc>
 		<releasedate>20210906T000000</releasedate>
@@ -469,7 +469,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/BitWars (World) (v1.0).zip</path>
+		<path>./BitWars (World) (v1.0).zip</path>
 		<name>BitWars</name>
 		<desc>You play a space ship that must shoot down bits to solve the bitwise operations problem or face a game over. You only have one shot at each problem, or it will be a game over. Good luck on your adventure of learning some bitwise operations while defending the galaxy from the evil Binpire.</desc>
 		<releasedate>20180508T000000</releasedate>
@@ -479,7 +479,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Blackjack (World) (Erwin's Collection).zip</path>
+		<path>./Blackjack (World) (Erwin's Collection).zip</path>
 		<name>Blackjack</name>
 		<desc>This is a &amp;apos;unified&amp;apos; version of the various BlackJack games from different casinos around the world. It allows splits, double up and insurance on a dealer blackjack and so forth.</desc>
 		<releasedate>20181029T000000</releasedate>
@@ -489,7 +489,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Blackjack (World).zip</path>
+		<path>./Blackjack (World).zip</path>
 		<name>Blackjack</name>
 		<desc>This is a &amp;apos;unified&amp;apos; version of the various BlackJack games from different casinos around the world. It allows splits, double up and insurance on a dealer blackjack and so forth.</desc>
 		<releasedate>20181029T000000</releasedate>
@@ -499,7 +499,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Blob Attack (World) (No QR Code).zip</path>
+		<path>./Blob Attack (World) (No QR Code).zip</path>
 		<name>Blob Attack</name>
 		<releasedate>20210906T000000</releasedate>
 		<developer>Team ARG</developer>
@@ -508,14 +508,14 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Book Reader - The Pig and the Box (World) (Program) (Erwin's Collection).zip</path>
+		<path>./Book Reader - The Pig and the Box (World) (Program) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):Book Reader - The Pig and the Box</name>
 		<desc>portable book reader</desc>
 		<releasedate>20191116T000000</releasedate>
 		<developer>drummyfish</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/Boris Goes Skiing (World) (Erwin's Collection).zip</path>
+		<path>./Boris Goes Skiing (World) (Erwin's Collection).zip</path>
 		<name>Boris goes skiing</name>
 		<desc>A clone of the ZX Spectrum game Horace goes skiing for the Arduboy</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -524,7 +524,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Bounce (World) (v1.0).zip</path>
+		<path>./Bounce (World) (v1.0).zip</path>
 		<name>Bounce</name>
 		<desc>2 Player Game. A paddle and ball game in the vein on Atari&amp;apos;s Pong. Two dogs are trying to hit the ball back and forth without the ball going past them. If the ball does go past them, that is a point for the other dog. The dog with the highest score when the player(s) stop, wins.</desc>
 		<releasedate>20170507T000000</releasedate>
@@ -533,7 +533,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Bounce! (World) (Erwin's Collection).zip</path>
+		<path>./Bounce! (World) (Erwin's Collection).zip</path>
 		<name>Bounce</name>
 		<desc>2 Player Game. A paddle and ball game in the vein on Atari&amp;apos;s Pong. Two dogs are trying to hit the ball back and forth without the ball going past them. If the ball does go past them, that is a point for the other dog. The dog with the highest score when the player(s) stop, wins.</desc>
 		<releasedate>20170507T000000</releasedate>
@@ -542,14 +542,14 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Brainfuck Interpreter (World) (Program) (Erwin's Collection).zip</path>
+		<path>./Brainfuck Interpreter (World) (Program) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):Brainfuck interpreter</name>
 		<desc>Arduboy Brainfuck interpreter. Current version has 512 characters of program memory, 256 characters of data memory, 40 characters of input and 40 characters of output with NO overflow check. Standard version is shipped with Hello World demo program</desc>
 		<releasedate>20190329T000000</releasedate>
 		<developer>red-hara</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/Breakout-V (World) (Erwin's Collection).zip</path>
+		<path>./Breakout-V (World) (Erwin's Collection).zip</path>
 		<name>Breakout-V</name>
 		<desc>Simple vertical screen version of Breakout for Arduboy.</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -558,11 +558,11 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Bubble Pop (World) (No QR Code).zip</path>
+		<path>./Bubble Pop (World) (No QR Code).zip</path>
 		<name>Bubble Pop</name>
 	</game>
 	<game>
-		<path>./- Alternates -/BurgardTime (World) (Erwin's Collection).zip</path>
+		<path>./BurgardTime (World) (Erwin's Collection).zip</path>
 		<name>BurgardTime</name>
 		<desc>Just a little homage to the classic BurgerTime.</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -571,7 +571,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Catacombs of the Damned (World) (Erwin's Collection).zip</path>
+		<path>./Catacombs of the Damned (World) (Erwin's Collection).zip</path>
 		<name>Catacombs of the damned!</name>
 		<desc>Escape from the catacomb</desc>
 		<releasedate>20190817T000000</releasedate>
@@ -581,7 +581,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Catacombs of the Damned (World) (v0.1) (Demo).zip</path>
+		<path>./Catacombs of the Damned (World) (v0.1) (Demo).zip</path>
 		<name>Catacombs of the damned!</name>
 		<desc>Escape from the catacomb</desc>
 		<releasedate>20190817T000000</releasedate>
@@ -591,7 +591,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Chicken Launcher (World) (Erwin's Collection).zip</path>
+		<path>./Chicken Launcher (World) (Erwin's Collection).zip</path>
 		<name>Chicken Launcher</name>
 		<desc>Chicken Launcher is a fun lil&amp;apos; game I made based off of Kitten Cannon. Shoot a chicken as far as you can, trying to hit springboards to give you a boost, but watch out for spikes! Your high score is recorded and saved. If you think you get a big high score, tweet me a pic!</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -599,7 +599,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Chie Magari Ita (World) (v0.10) (Erwin's Collection).zip</path>
+		<path>./Chie Magari Ita (World) (v0.10) (Erwin's Collection).zip</path>
 		<name>Chiemagari</name>
 		<desc>There are 10 different pieces. You must place all of them into the frame without overlapping.</desc>
 		<releasedate>20180301T000000</releasedate>
@@ -607,14 +607,14 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Puzzle</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Chirp (World) (Program) (Erwin's Collection).zip</path>
+		<path>./Chirp (World) (Program) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):Chirp</name>
 		<desc>Make someone go crazy with your Arduboy. Just hide it, he will briefly chirp every 1 to 15 minutes.</desc>
 		<releasedate>20191116T000000</releasedate>
 		<developer>eried</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/Choplifter (World) (Erwin's Collection).zip</path>
+		<path>./Choplifter (World) (Erwin's Collection).zip</path>
 		<name>Choplifter</name>
 		<desc>The classic Choplifter game for the Arduboy!</desc>
 		<releasedate>20180201T000000</releasedate>
@@ -623,7 +623,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Choplifter (World) (FX Enhanced).zip</path>
+		<path>./Choplifter (World) (FX Enhanced).zip</path>
 		<name>Choplifter</name>
 		<desc>The classic Choplifter game for the Arduboy!</desc>
 		<releasedate>20180201T000000</releasedate>
@@ -632,7 +632,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Chri-Bocchi Cat (World) (v0.03) (Erwin's Collection).zip</path>
+		<path>./Chri-Bocchi Cat (World) (v0.03) (Erwin's Collection).zip</path>
 		<name>Chri-Bocchi Cat</name>
 		<desc>Move the cat and bounce gift boxes for 2 minutes.</desc>
 		<releasedate>20171213T000000</releasedate>
@@ -640,7 +640,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Chrome Dino (World) (Erwin's Collection).zip</path>
+		<path>./Chrome Dino (World) (Erwin's Collection).zip</path>
 		<name>Chrome Dino</name>
 		<desc>I&amp;apos;ve recreated Chrome&amp;apos;s (in?)famous dino side-scroller running-man-style dino jumper. It&amp;apos;s just a quick hack, certainly unfinished and unoptimized but you might enjoy it.</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -648,14 +648,14 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Coder's Toolbox (World) (Program) (Erwin's Collection).zip</path>
+		<path>./Coder's Toolbox (World) (Program) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):Coder&amp;apos;s Toolbox</name>
 		<desc>A toolbox of tools for developing ArduboyTones compatible music and Sprites compatible images</desc>
 		<releasedate>20191116T000000</releasedate>
 		<developer>Filmote</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/Cooties Attack (World) (Alt).zip</path>
+		<path>./Cooties Attack (World) (Alt).zip</path>
 		<name>Cooties Attack</name>
 		<releasedate>20211125T000000</releasedate>
 		<developer>Diego Tarragona</developer>
@@ -663,7 +663,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/CowBro (World) (Erwin's Collection).zip</path>
+		<path>./CowBro (World) (Erwin's Collection).zip</path>
 		<name>CowBro</name>
 		<desc>You are a cowboy and have to shoot randomly generated targets and grab time bonuses that drop from the top of the stage to continue.</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -672,7 +672,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Shooter</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Crate Confusion (World) (Erwin's Collection).zip</path>
+		<path>./Crate Confusion (World) (Erwin's Collection).zip</path>
 		<name>Crate Confusion</name>
 		<desc>Collect fuel, don&amp;apos;t hit crates</desc>
 		<releasedate>20190315T000000</releasedate>
@@ -680,21 +680,21 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Crates 3D (World) (Erwin's Collection).zip</path>
+		<path>./Crates 3D (World) (Erwin's Collection).zip</path>
 		<name>Crates 3D</name>
 		<desc>A port of the TI-83 calculator puzzle game.</desc>
 		<releasedate>20171031T000000</releasedate>
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Cribbage (World) (Erwin's Collection).zip</path>
+		<path>./Cribbage (World) (Erwin's Collection).zip</path>
 		<name>Cribbage</name>
 		<releasedate>20190820T000000</releasedate>
 		<developer>Filmote</developer>
 		<publisher>Filmote</publisher>
 	</game>
 	<game>
-		<path>./- Alternates -/Cripple Mr Onion (World) (Erwin's Collection).zip</path>
+		<path>./Cripple Mr Onion (World) (Erwin's Collection).zip</path>
 		<name>Cripple Mr Onion!</name>
 		<desc>It&amp;apos;s a like a hilariously complicated combination of poker and blackjack, using an 8-suited deck. You can customize your character, accumulate money through betting, etc. As you gain money, your &amp;apos;rank&amp;apos; increases, with the ultimate goal of being rich enough to become the Patrician of Ankh-Morpork!</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -702,7 +702,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Puzzle</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Curse of Astarok, The (World) (v1.0) (Erwin's Collection).zip</path>
+		<path>./Curse of Astarok, The (World) (v1.0) (Erwin's Collection).zip</path>
 		<name>Curse of Astarok, The</name>
 		<desc>A push your luck Dungeon Crawl game where you need to release your town from the curse of AztaroK</desc>
 		<releasedate>20200225T000000</releasedate>
@@ -710,7 +710,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Puzzle</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Dark and Under (World) (Erwin's Collection).zip</path>
+		<path>./Dark and Under (World) (Erwin's Collection).zip</path>
 		<name>Dark &amp;amp; Under</name>
 		<desc>Do you have what it takes to survive the depths of the Undermountain? Alone?  If so, then pack your gear, strap on your shield, explore labyrinthine corridors and battle unimaginable foes to steal the greedy Dragon&amp;apos;s treasure.</desc>
 		<releasedate>20171229T000000</releasedate>
@@ -720,7 +720,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Defenduino (World) (v1.0).zip</path>
+		<path>./Defenduino (World) (v1.0).zip</path>
 		<name>Defenduino</name>
 		<desc>A clone of the arcade classic Defender for the Arduboy.</desc>
 		<releasedate>20221227T000000</releasedate>
@@ -729,7 +729,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Defenduino (World) (v1.1).zip</path>
+		<path>./Defenduino (World) (v1.1).zip</path>
 		<name>Defenduino</name>
 		<desc>A clone of the arcade classic Defender for the Arduboy.</desc>
 		<releasedate>20221227T000000</releasedate>
@@ -738,7 +738,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Defenduino (World) (v1.2) (Erwin's Collection).zip</path>
+		<path>./Defenduino (World) (v1.2) (Erwin's Collection).zip</path>
 		<name>Defenduino</name>
 		<desc>A clone of the arcade classic Defender for the Arduboy.</desc>
 		<releasedate>20221227T000000</releasedate>
@@ -747,31 +747,31 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Dice of Fate (World) (No QR Code) (Program).zip</path>
+		<path>./Dice of Fate (World) (No QR Code) (Program).zip</path>
 		<name>Dice of Fate</name>
 	</game>
 	<game>
-		<path>./- Alternates -/Dice of Fate (World) (Program).zip</path>
+		<path>./Dice of Fate (World) (Program).zip</path>
 		<name>Dice of Fate</name>
 	</game>
 	<game>
-		<path>./- Alternates -/Dungeons 2 (World) (No QR Code).zip</path>
+		<path>./Dungeons 2 (World) (No QR Code).zip</path>
 		<name>Dungeons 2</name>
 	</game>
 	<game>
-		<path>./- Alternates -/Epic Crates of Mass Destruction (World) (No QR Code).zip</path>
+		<path>./Epic Crates of Mass Destruction (World) (No QR Code).zip</path>
 		<name>Epic Crates of Mass Destruction</name>
 	</game>
 	<game>
-		<path>./- Alternates -/Escaper Droid (World) (No QR Code).zip</path>
+		<path>./Escaper Droid (World) (No QR Code).zip</path>
 		<name>Escaper Droid</name>
 	</game>
 	<game>
-		<path>./- Alternates -/Evasion (World) (v0.10) (Alt).zip</path>
+		<path>./Evasion (World) (v0.10) (Alt).zip</path>
 		<name>Evasion</name>
 	</game>
 	<game>
-		<path>./- Alternates -/Fire Panic (World) (Erwin's Collection).zip</path>
+		<path>./Fire Panic (World) (Erwin's Collection).zip</path>
 		<name>Fire</name>
 		<desc>A version of the classic Game and Watch game, Fire! Save the residents of the burning tower by catching them in your safety net and bouncing them into the awaiting ambulance. Once the ambulance is full, rush them to hospital for treatment. </desc>
 		<releasedate>20190325T000000</releasedate>
@@ -780,7 +780,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Flood Fill (World) (Erwin's Collection).zip</path>
+		<path>./Flood Fill (World) (Erwin's Collection).zip</path>
 		<name>Flood fill</name>
 		<desc>This is a simple flood fill game for the Arduboy. Starting from the top-left tile, the goal is to flood the entire board until there is only one pattern.</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -789,7 +789,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Puzzle</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Galaxion (World) (Erwin's Collection).zip</path>
+		<path>./Galaxion (World) (Erwin's Collection).zip</path>
 		<name>Galaxion</name>
 		<desc>Shooting game for Arduboy. Mission: Destroy aliens</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -798,7 +798,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Shooter</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Hollow Seeker (World) (v0.31) (Erwin's Collection).zip</path>
+		<path>./Hollow Seeker (World) (v0.31) (Erwin's Collection).zip</path>
 		<name>Hollow Seeker</name>
 		<desc>Go forward in right direction. Seek a hollow as refuge not to be crushed.</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -807,7 +807,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Hopper (World) (v0.21) (Erwin's Collection).zip</path>
+		<path>./Hopper (World) (v0.21) (Erwin's Collection).zip</path>
 		<name>Hopper</name>
 		<desc>There are square panels around you. You must jump on them and go up (foreground side). If you miss the panel and fall toward bottom, the game is over.</desc>
 		<releasedate>20171106T000000</releasedate>
@@ -817,7 +817,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Juno First (World) (v1.00) (Erwin's Collection).zip</path>
+		<path>./Juno First (World) (v1.00) (Erwin's Collection).zip</path>
 		<name>Juno First</name>
 		<desc>A version of the classic Atari game Juno First.  Kill each wave of attacking aliens before you fuel or health runs out. Rescue the captured astronaut to get extra points! Monitor your fuel, health and score using the scoreboard on the right of the playing field.</desc>
 		<releasedate>20180502T000000</releasedate>
@@ -825,7 +825,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<publisher>Filmote</publisher>
 	</game>
 	<game>
-		<path>./- Alternates -/Karateka (World) (Erwin's Collection).zip</path>
+		<path>./Karateka (World) (Erwin's Collection).zip</path>
 		<name>Karateka</name>
 		<desc>Karateka is a 1984 martial arts action game by Jordan Mechner, and was his first published game, created while attending Yale University. It was originally programmed for the Apple II, then widely ported to other platforms.</desc>
 		<releasedate>20180119T000000</releasedate>
@@ -834,7 +834,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Beat&amp;apos;em Up</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Karateka (World) (FX Enhanced).zip</path>
+		<path>./Karateka (World) (FX Enhanced).zip</path>
 		<name>Karateka</name>
 		<desc>Karateka is a 1984 martial arts action game by Jordan Mechner, and was his first published game, created while attending Yale University. It was originally programmed for the Apple II, then widely ported to other platforms.</desc>
 		<releasedate>20180119T000000</releasedate>
@@ -843,7 +843,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Beat&amp;apos;em Up</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Karateka (World) (v0.9) (Alt).zip</path>
+		<path>./Karateka (World) (v0.9) (Alt).zip</path>
 		<name>Karateka</name>
 		<desc>Karateka is a 1984 martial arts action game by Jordan Mechner, and was his first published game, created while attending Yale University. It was originally programmed for the Apple II, then widely ported to other platforms.</desc>
 		<releasedate>20180119T000000</releasedate>
@@ -852,7 +852,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Beat&amp;apos;em Up</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Knight Move (World) (v0.10).zip</path>
+		<path>./Knight Move (World) (v0.10).zip</path>
 		<name>Knight Move</name>
 		<desc>This is an action-puzzle game. You control a knight piece of the chess which can move in an L shape on the 8×4 board.</desc>
 		<releasedate>20200507T000000</releasedate>
@@ -860,7 +860,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Puzzle</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Knight Move (World) (v0.11) (Alt).zip</path>
+		<path>./Knight Move (World) (v0.11) (Alt).zip</path>
 		<name>Knight Move</name>
 		<desc>This is an action-puzzle game. You control a knight piece of the chess which can move in an L shape on the 8×4 board.</desc>
 		<releasedate>20200507T000000</releasedate>
@@ -868,7 +868,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Puzzle</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Knight Move (World) (v0.11) (Erwin's Collection).zip</path>
+		<path>./Knight Move (World) (v0.11) (Erwin's Collection).zip</path>
 		<name>Knight Move</name>
 		<desc>This is an action-puzzle game. You control a knight piece of the chess which can move in an L shape on the 8×4 board.</desc>
 		<releasedate>20200507T000000</releasedate>
@@ -876,7 +876,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Puzzle</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Kong (World) (Erwin's Collection).zip</path>
+		<path>./Kong (World) (Erwin's Collection).zip</path>
 		<name>Kong</name>
 		<desc>A remake of the classic Game and Watch game Donkey Kong</desc>
 		<releasedate>20191204T000000</releasedate>
@@ -886,7 +886,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Kooky Kookies (World) (v1.1) (Erwin's Collection).zip</path>
+		<path>./Kooky Kookies (World) (v1.1) (Erwin's Collection).zip</path>
 		<name>Kooky Kookies</name>
 		<desc>Santa has delivered the presents and filled the stockings. Help Santa eat the cookies before the kids wake up and discover him in this match 2 puzzle game. Build bigger sets to get extra time and lots of points</desc>
 		<releasedate>20171210T000000</releasedate>
@@ -894,7 +894,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Puzzle</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Lasers (World) (v0.11) (Alt).zip</path>
+		<path>./Lasers (World) (v0.11) (Alt).zip</path>
 		<name>Lasers</name>
 		<desc>A simple Ikaruga-like game</desc>
 		<releasedate>20191222T000000</releasedate>
@@ -902,7 +902,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Lasers (World) (v0.11) (Erwin's Collection).zip</path>
+		<path>./Lasers (World) (v0.11) (Erwin's Collection).zip</path>
 		<name>Lasers</name>
 		<desc>A simple Ikaruga-like game</desc>
 		<releasedate>20191222T000000</releasedate>
@@ -910,7 +910,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Lasers (World) (v0.11).zip</path>
+		<path>./Lasers (World) (v0.11).zip</path>
 		<name>Lasers</name>
 		<desc>A simple Ikaruga-like game</desc>
 		<releasedate>20191222T000000</releasedate>
@@ -918,7 +918,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Leanna the Lion (World) (v1.1) (Erwin's Collection).zip</path>
+		<path>./Leanna the Lion (World) (v1.1) (Erwin's Collection).zip</path>
 		<name>Leanna the Lion</name>
 		<desc>I may be a lion, but I know what I like: I want fresh meat from my favorite restaurant. The zoo had to close</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -926,34 +926,34 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/LoveRush (World) (v1.1.1) (Erwin's Collection).zip</path>
+		<path>./LoveRush (World) (v1.1.1) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):LoveRush</name>
 		<desc>A simple infinite shoot em up where you need to gather hearts to build-up your shields and shoot those angry faces rushing on you. You get an extra shield for every 15 hearts you gather. Speed goes up after a certain amount of points you make. What&amp;apos;s your high score?</desc>
 		<developer>Stephane Cote (Vampirics)</developer>
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Mitty the Kitty (World) (v0.1.0).zip</path>
+		<path>./Mitty the Kitty (World) (v0.1.0).zip</path>
 		<name>Mitty the Kitty</name>
 	</game>
 	<game>
-		<path>./- Alternates -/Morse Code Trainer (World) (v0.10) (Program) (Alt).zip</path>
+		<path>./Morse Code Trainer (World) (v0.10) (Program) (Alt).zip</path>
 		<name>ZZZ(notgame):Morse Code Trainer</name>
 	</game>
 	<game>
-		<path>./- Alternates -/Morse Code Trainer (World) (v0.10) (Program).zip</path>
+		<path>./Morse Code Trainer (World) (v0.10) (Program).zip</path>
 		<name>ZZZ(notgame):Morse Code Trainer</name>
 	</game>
 	<game>
-		<path>./- Alternates -/Mystic Balloon (World) (No QR Code).zip</path>
+		<path>./Mystic Balloon (World) (No QR Code).zip</path>
 		<name>Mystic Balloon</name>
 	</game>
 	<game>
-		<path>./- Alternates -/Mystic Balloon (World).zip</path>
+		<path>./Mystic Balloon (World).zip</path>
 		<name>Mystic Balloon</name>
 	</game>
 	<game>
-		<path>./- Alternates -/Omega Horizon (World) (Erwin's Collection).zip</path>
+		<path>./Omega Horizon (World) (Erwin's Collection).zip</path>
 		<name>Omega Horizon</name>
 		<desc>The planet of Turnax has extensive mineral deposits of high value to the Interplanetary Allied Confederation (IPAC). Recent unanticipated attacks by primative species have proven damaging to mining operations. Your mission is to eliminate the primitive hierarchy in minimal time.</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -963,25 +963,25 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/PI 24k (World) (v0.03) (Program) (Alt).zip</path>
+		<path>./PI 24k (World) (v0.03) (Program) (Alt).zip</path>
 		<name>ZZZ(notgame):PI 24k</name>
 		<desc>You can see 24,576 digits of circular constant</desc>
 		<releasedate>20191116T000000</releasedate>
 		<developer>OBONO</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/PI 24k (World) (v0.03) (Program) (Erwin's Collection).zip</path>
+		<path>./PI 24k (World) (v0.03) (Program) (Erwin's Collection).zip</path>
 		<name>ZZZ(notgame):PI 24k</name>
 		<desc>You can see 24,576 digits of circular constant</desc>
 		<releasedate>20191116T000000</releasedate>
 		<developer>OBONO</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/Pico Racers (World) (No QR Code).zip</path>
+		<path>./Pico Racers (World) (No QR Code).zip</path>
 		<name>Pico Racers</name>
 	</game>
 	<game>
-		<path>./- Alternates -/PiCross (World) (Erwin's Collection).zip</path>
+		<path>./PiCross (World) (Erwin's Collection).zip</path>
 		<name>PiCross</name>
 		<desc>Classic PiCross game with 300 puzzles ranging in size from 5x5 to 16x16.</desc>
 		<releasedate>20190917T000000</releasedate>
@@ -991,15 +991,15 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Prince of Arabia (World) (v1.0) (FX Only).zip</path>
+		<path>./Prince of Arabia (World) (v1.0) (FX Only).zip</path>
 		<name>Prince of Arabia</name>
 	</game>
 	<game>
-		<path>./- Alternates -/Prince of Arabia (World) (v1.1) (FX Only).zip</path>
+		<path>./Prince of Arabia (World) (v1.1) (FX Only).zip</path>
 		<name>Prince of Arabia</name>
 	</game>
 	<game>
-		<path>./- Alternates -/Psi Colo (World) (v0.10) (Erwin's Collection).zip</path>
+		<path>./Psi Colo (World) (v0.10) (Erwin's Collection).zip</path>
 		<name>Psicolo</name>
 		<desc>This is a puzzle game with dice on the 5x7 grid field. Creating a group of adjacent dice with identical pips - the size of which must be at least the number of pips - causes those dice to slowly sink into the field before disappearing. Chain reactions are possible by adding additional dice to a sinking set. Exceptionally, to get rid of &amp;apos;one pip&amp;apos; die, you have to move a &amp;apos;one pip&amp;apos; die next to some disappearing dice. Then all of the &amp;apos;one pip&amp;apos; dice will start to disappear.</desc>
 		<releasedate>20180804T000000</releasedate>
@@ -1008,7 +1008,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Puzzle</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Quarto! (World) (v0.10) (Alt).zip</path>
+		<path>./Quarto! (World) (v0.10) (Alt).zip</path>
 		<name>Quarto!</name>
 		<desc>Abstract strategy board game</desc>
 		<releasedate>20191222T000000</releasedate>
@@ -1017,7 +1017,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Puzzle</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Quarto! (World) (v0.10) (Erwin's Collection).zip</path>
+		<path>./Quarto! (World) (v0.10) (Erwin's Collection).zip</path>
 		<name>Quarto!</name>
 		<desc>Abstract strategy board game</desc>
 		<releasedate>20191222T000000</releasedate>
@@ -1026,7 +1026,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Puzzle</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Quest for Truth, The (World) (Erwin's Collection).zip</path>
+		<path>./Quest for Truth, The (World) (Erwin's Collection).zip</path>
 		<name>Quest for Truth, The</name>
 		<desc>It is a platformer game with elements of RPG and puzzle-solving challenges.</desc>
 		<releasedate>20191226T000000</releasedate>
@@ -1036,7 +1036,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Rayne the Rogue (World) (Erwin's Collection).zip</path>
+		<path>./Rayne the Rogue (World) (Erwin's Collection).zip</path>
 		<name>Rayne the Rogue</name>
 		<desc>As a child Rayne watched the rich from the streets of the village and burned with jealousy. After years and years of poverty an idea formed. Rayne has decided to sneak into the lairs of dragons and steel their treasures. Rayne need your help to navigate the dangerous caves and avoid the dragon&amp;apos;s breath to become the wealthiest person in the village, but take heed, the further Rayne gets the more treacherous it will be.</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -1046,7 +1046,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Rayne the Rogue (World) (No QR Code).zip</path>
+		<path>./Rayne the Rogue (World) (No QR Code).zip</path>
 		<name>Rayne the Rogue</name>
 		<desc>As a child Rayne watched the rich from the streets of the village and burned with jealousy. After years and years of poverty an idea formed. Rayne has decided to sneak into the lairs of dragons and steel their treasures. Rayne need your help to navigate the dangerous caves and avoid the dragon&amp;apos;s breath to become the wealthiest person in the village, but take heed, the further Rayne gets the more treacherous it will be.</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -1056,11 +1056,11 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Reverse Mermaid Hockey (World) (No QR Code).zip</path>
+		<path>./Reverse Mermaid Hockey (World) (No QR Code).zip</path>
 		<name>Reverse Mermaid Hockey</name>
 	</game>
 	<game>
-		<path>./- Alternates -/Reversi (World) (v0.10) (Erwin's Collection).zip</path>
+		<path>./Reversi (World) (v0.10) (Erwin's Collection).zip</path>
 		<name>Reversi</name>
 		<desc>A simple board game</desc>
 		<releasedate>20191222T000000</releasedate>
@@ -1068,23 +1068,23 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Puzzle</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Rhythum (World) (v1.0).zip</path>
+		<path>./Rhythum (World) (v1.0).zip</path>
 		<name>Rhythum</name>
 	</game>
 	<game>
-		<path>./- Alternates -/Rhythum (World) (v1.0.1).zip</path>
+		<path>./Rhythum (World) (v1.0.1).zip</path>
 		<name>Rhythum</name>
 	</game>
 	<game>
-		<path>./- Alternates -/RYSK (World) (v0.01).zip</path>
+		<path>./RYSK (World) (v0.01).zip</path>
 		<name>Rysk</name>
 	</game>
 	<game>
-		<path>./- Alternates -/RYSK (World) (v0.04).zip</path>
+		<path>./RYSK (World) (v0.04).zip</path>
 		<name>Rysk</name>
 	</game>
 	<game>
-		<path>./- Alternates -/SameGame (World) (v0.10) (Alt).zip</path>
+		<path>./SameGame (World) (v0.10) (Alt).zip</path>
 		<name>SameGame</name>
 		<desc>This game is played on a 10*20 rectangular field, initially filled with 5 kinds of blocks placed at random. By selecting a group of adjoining blocks of the same kind, a player may remove them from the field</desc>
 		<releasedate>20191220T000000</releasedate>
@@ -1092,7 +1092,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/SameGame (World) (v0.10) (Erwin's Collection).zip</path>
+		<path>./SameGame (World) (v0.10) (Erwin's Collection).zip</path>
 		<name>SameGame</name>
 		<desc>This game is played on a 10*20 rectangular field, initially filled with 5 kinds of blocks placed at random. By selecting a group of adjoining blocks of the same kind, a player may remove them from the field</desc>
 		<releasedate>20191220T000000</releasedate>
@@ -1100,7 +1100,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Shadow Runner (World) (No QR Code).zip</path>
+		<path>./Shadow Runner (World) (No QR Code).zip</path>
 		<name>Shadow Runner</name>
 		<desc>A shadow lost his kid, wandering too far away from the light. Now it must find his colored equal, to become one again.</desc>
 		<releasedate>20210906T000000</releasedate>
@@ -1110,7 +1110,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Shattered Lands - Towers of Perdition (World) (Erwin's Collection).zip</path>
+		<path>./Shattered Lands - Towers of Perdition (World) (Erwin's Collection).zip</path>
 		<name>Shattered Lands - Towers of Perdition</name>
 		<desc>A multi-part RPG saga</desc>
 		<releasedate>20191214T000000</releasedate>
@@ -1120,7 +1120,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Siege (World) (Erwin's Collection).zip</path>
+		<path>./Siege (World) (Erwin's Collection).zip</path>
 		<name>Siege</name>
 		<desc>The king needs your help to keep the Dark Lord&amp;apos;s army from destroying the kingdom. The Wizards will arrive after the 5th day and the rest of our army will be back in 20 days. The king is counting on you to hold the wall. Hold strong, noble archer, HOLD STRONG!</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -1129,7 +1129,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Sirene (World) (No QR Code).zip</path>
+		<path>./Sirene (World) (No QR Code).zip</path>
 		<name>Sirene</name>
 		<desc>There&amp;apos;s trouble under the sea but Nina will fight her way to the heart of it. An aquatic shoot-em-up adventure!</desc>
 		<releasedate>20161002T000000</releasedate>
@@ -1138,7 +1138,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/SNAKE (World) (CDRXavier) (Erwin's Collection).zip</path>
+		<path>./SNAKE (World) (CDRXavier) (Erwin's Collection).zip</path>
 		<name>Snake</name>
 		<desc>A Snake game by Stu. Any other information on it seems to have bitrotted away completely. (This game was adapted using an adapted version of Marcus Comstedt&amp;apos;s SoftVMS emulator for Arduboy by FManga)</desc>
 		<releasedate>20171205T000000</releasedate>
@@ -1148,7 +1148,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Stairs Sweep (World) (v0.10) (Alt).zip</path>
+		<path>./Stairs Sweep (World) (v0.10) (Alt).zip</path>
 		<name>Stairs Sweep</name>
 		<desc>Falling block puzzle game, something like Pac-Attack</desc>
 		<releasedate>20191222T000000</releasedate>
@@ -1156,7 +1156,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Puzzle</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Stairs Sweep (World) (v0.10) (Erwin's Collection).zip</path>
+		<path>./Stairs Sweep (World) (v0.10) (Erwin's Collection).zip</path>
 		<name>Stairs Sweep</name>
 		<desc>Falling block puzzle game, something like Pac-Attack</desc>
 		<releasedate>20191222T000000</releasedate>
@@ -1164,7 +1164,7 @@ Collect items, weapons, armor, amulets and magic to fight enemies in turn-based 
 		<genre>Puzzle</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/Techno Monkey (World) (Erwin's Collection).zip</path>
+		<path>./Techno Monkey (World) (Erwin's Collection).zip</path>
 		<name>Techno Monkey</name>
 		<desc>A meteor crashes in a zoo during the night.
 An alien virus spreads to the residents in the zoo and causes them to mutate into
@@ -1177,23 +1177,23 @@ Can you beat the opposing Technoids and survive?</desc>
 		<genre>Action</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/TNTANK (World) (v1.0).zip</path>
+		<path>./TNTANK (World) (v1.0).zip</path>
 		<name>TNTANK</name>
 	</game>
 	<game>
-		<path>./- Alternates -/Trolly Fish (World) (No QR Code).zip</path>
+		<path>./Trolly Fish (World) (No QR Code).zip</path>
 		<name>Trolly Fish</name>
 		<desc>Trolly Fish is a game where you control a little fish and your goal is to collect as many starfish as possible while avoiding the various oncoming enemies. There are various temporary power-ups that you can collect to aid you including: the turnfish, which turns all enemies on screen into starfish; the shootfish, which allows you to shoot at enemies using bubbles; the lifefish, which gives you an extra life; and the magnetfish, which attracts all nearby starfish towards you. There are three types of enemies in the game, a fish, a jellyfish, and a eel. If you are touched by one of these enemies and you don&amp;apos;t have an extra life then you get a game over. You control your fish using the up and down buttons on the directional pad, and the right face button is also used for certain power-ups.</desc>
 		<developer>Gaveno</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/Trolly Fish (World).zip</path>
+		<path>./Trolly Fish (World).zip</path>
 		<name>Trolly Fish</name>
 		<desc>Trolly Fish is a game where you control a little fish and your goal is to collect as many starfish as possible while avoiding the various oncoming enemies. There are various temporary power-ups that you can collect to aid you including: the turnfish, which turns all enemies on screen into starfish; the shootfish, which allows you to shoot at enemies using bubbles; the lifefish, which gives you an extra life; and the magnetfish, which attracts all nearby starfish towards you. There are three types of enemies in the game, a fish, a jellyfish, and a eel. If you are touched by one of these enemies and you don&amp;apos;t have an extra life then you get a game over. You control your fish using the up and down buttons on the directional pad, and the right face button is also used for certain power-ups.</desc>
 		<developer>Gaveno</developer>
 	</game>
 	<game>
-		<path>./- Alternates -/Turtle Bridge (World) (v1.0) (Erwin's Collection).zip</path>
+		<path>./Turtle Bridge (World) (v1.0) (Erwin's Collection).zip</path>
 		<name>Turtle Bridge</name>
 		<desc>A version of the classic Game and Watch game, Turtle Bridge!</desc>
 		<releasedate>20190525T000000</releasedate>
@@ -1202,7 +1202,7 @@ Can you beat the opposing Technoids and survive?</desc>
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Virus LQP-79 (World) (2016-06-07).zip</path>
+		<path>./Virus LQP-79 (World) (2016-06-07).zip</path>
 		<name>Virus LQP-79</name>
 		<desc>Amy lived her happy life in a pretty normal town … until that fateful accident at the nearby research facility. Officials denied the incident at first, until the entire facility was abandoned. Neighbours started acting weird. Amy didn&amp;apos;t feel safe anymore. While trying to leave town, she found herself running from a hoard of zombies. What Amy didn&amp;apos;t expect, was to find other survivors. Help her escape and rescue the ones not infected by the LQP-79 virus. Hurry!</desc>
 		<releasedate>20160608T000000</releasedate>
@@ -1210,7 +1210,7 @@ Can you beat the opposing Technoids and survive?</desc>
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Virus LQP-79 (World) (2020-06-08).zip</path>
+		<path>./Virus LQP-79 (World) (2020-06-08).zip</path>
 		<name>Virus LQP-79</name>
 		<desc>Amy lived her happy life in a pretty normal town … until that fateful accident at the nearby research facility. Officials denied the incident at first, until the entire facility was abandoned. Neighbours started acting weird. Amy didn&amp;apos;t feel safe anymore. While trying to leave town, she found herself running from a hoard of zombies. What Amy didn&amp;apos;t expect, was to find other survivors. Help her escape and rescue the ones not infected by the LQP-79 virus. Hurry!</desc>
 		<releasedate>20160608T000000</releasedate>
@@ -1218,7 +1218,7 @@ Can you beat the opposing Technoids and survive?</desc>
 		<players>1</players>
 	</game>
 	<game>
-		<path>./- Alternates -/Yatzy (World) (Erwin's Collection).zip</path>
+		<path>./Yatzy (World) (Erwin's Collection).zip</path>
 		<name>Yatzy</name>
 		<desc>The classic dice game is now available for the ARDUBOY! Play Solo or play with up to two friends with pass and play.</desc>
 		<releasedate>20171031T000000</releasedate>
@@ -1227,7 +1227,7 @@ Can you beat the opposing Technoids and survive?</desc>
 		<genre>Puzzle</genre>
 	</game>
 	<game>
-		<path>./- Alternates -/YUM YUM (World) (No QR Code).zip</path>
+		<path>./YUM YUM (World) (No QR Code).zip</path>
 		<name>YUM YUM</name>
 	</game>
 	<game>
@@ -4202,5 +4202,58 @@ Can you beat the opposing Technoids and survive?</desc>
 		<releasedate>20171031T000000</releasedate>
 		<developer>FerJerez</developer>
 		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Balancing Act (World) (v1.0).zip</path>
+		<name>Balancing Act</name>
+		<desc>What&amp;apos;s a person to do when given superhuman strength?
+Join a circus and show the world your superhuman strength by holding up heavy objects!
+The secret to your power is that you can lift anything as long as you don&amp;apos;t have too much weight on one side.</desc>
+		<releasedate>20201224T000000</releasedate>
+		<developer>RetrobitCoder</developer>
+		<publisher>itch.io</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Choplifter (World) (v1.1.1).zip</path>
+		<name>Choplifter</name>
+		<desc>The classic Choplifter game for the Arduboy!</desc>
+		<releasedate>20180201T000000</releasedate>
+		<developer>Filmote</developer>
+		<publisher>Filmote</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Chri-Bocchi Cat (World) (v0.04).zip</path>
+		<name>Chri-Bocchi Cat</name>
+		<desc>Move the cat and bounce gift boxes for 2 minutes.</desc>
+		<releasedate>20171213T000000</releasedate>
+		<developer>OBONO</developer>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Virus LQP-79 (World) (No QR Code).zip</path>
+		<name>Virus LQP-79</name>
+		<desc>Amy lived her happy life in a pretty normal town … until that fateful accident at the nearby research facility. Officials denied the incident at first, until the entire facility was abandoned. Neighbours started acting weird. Amy didn&amp;apos;t feel safe anymore. While trying to leave town, she found herself running from a hoard of zombies. What Amy didn&amp;apos;t expect, was to find other survivors. Help her escape and rescue the ones not infected by the LQP-79 virus. Hurry!</desc>
+		<releasedate>20160608T000000</releasedate>
+		<developer>Team ARG</developer>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Virus LQP-79 (World).zip</path>
+		<name>Virus LQP-79</name>
+		<desc>Amy lived her happy life in a pretty normal town … until that fateful accident at the nearby research facility. Officials denied the incident at first, until the entire facility was abandoned. Neighbours started acting weird. Amy didn&amp;apos;t feel safe anymore. While trying to leave town, she found herself running from a hoard of zombies. What Amy didn&amp;apos;t expect, was to find other survivors. Help her escape and rescue the ones not infected by the LQP-79 virus. Hurry!</desc>
+		<releasedate>20160608T000000</releasedate>
+		<developer>Team ARG</developer>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Virus LQP-79 (World)_0.zip</path>
+		<name>Virus LQP-79</name>
+		<desc>Amy lived her happy life in a pretty normal town … until that fateful accident at the nearby research facility. Officials denied the incident at first, until the entire facility was abandoned. Neighbours started acting weird. Amy didn&amp;apos;t feel safe anymore. While trying to leave town, she found herself running from a hoard of zombies. What Amy didn&amp;apos;t expect, was to find other survivors. Help her escape and rescue the ones not infected by the LQP-79 virus. Hurry!</desc>
+		<releasedate>20160608T000000</releasedate>
+		<developer>Team ARG</developer>
+		<players>1</players>
 	</game>
 </gameList>

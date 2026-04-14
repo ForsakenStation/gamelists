@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <gameList>
 	<game>
-		<path>./Bubble Boy (Europe).zip</path>
+		<path>./Bubble Boy (Germany) (En).zip</path>
 		<name>Bubble Boy</name>
 		<desc>The falling bubbles have to be correctly turned and placed in a matter of seconds. And if that doesn&amp;apos;t work, you&amp;apos;ll have to use the bomb ...</desc>
 		<releasedate>19900101T000000</releasedate>
@@ -11,7 +11,46 @@
 		<players>1</players>
 	</game>
 	<game>
-		<path>./Car Racing (Europe).zip</path>
+		<path>./Continental Galaxy (Germany) (En).zip</path>
+		<name>Continental Galaxy 2020</name>
+		<desc>Red alert!!!! The invaders of Minus-Delta-T approaching our solar system - and only you in your space glider can still avert the catastrophe on earth. You need a crystal clear head and nerves of steel ...</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Hartung</developer>
+		<publisher>Hartung</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Dungeon Adventure (Germany) (En).zip</path>
+		<name>Dungeon Adventure</name>
+		<desc>In Dungeon Adventure, your character has to fight his way through the enemies on the level by collecting items (by climbing ladders).</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Hartung</developer>
+		<publisher>Hartung</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Falling Block (Germany) (En).zip</path>
+		<name>Falling Block!</name>
+		<desc>The new super video game from Game Master: Spatial imagination and lightning-fast reactions are required here.
+9 game levels and various chicanes with increasing difficulty ensure fascinating gaming fun.</desc>
+		<releasedate>19900101T000000</releasedate>
+		<developer>Hartung</developer>
+		<publisher>Hartung</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Finite Zone (Germany) (En).zip</path>
+		<name>Finite Zone</name>
+		<developer>Hartung</developer>
+		<publisher>Hartung</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Formel 1 (Germany) (En).zip</path>
 		<name>Car Racing</name>
 		<desc>Accelerate, change gears, brake - super racing fun with the brand new Formula 1 cardrige for the &amp;amp;quot;Game Master&amp;amp;quot; Grand Prix.
 With a top speed of 400 km/h it goes over 4 international racetracks. And only outspoken record drivers can be found in the list of the world&amp;apos;s best ...
@@ -23,46 +62,13 @@ With turbo function, gas and gear button.</desc>
 		<players>1</players>
 	</game>
 	<game>
-		<path>./Continental Galaxy (Europe).zip</path>
-		<name>Continental Galaxy 2020</name>
-		<desc>Red alert!!!! The invaders of Minus-Delta-T approaching our solar system - and only you in your space glider can still avert the catastrophe on earth. You need a crystal clear head and nerves of steel ...</desc>
-		<releasedate>19900101T000000</releasedate>
-		<developer>Hartung</developer>
-		<publisher>Hartung</publisher>
-		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<path>./Fuss-ball (Germany) (En).zip</path>
+		<name>Soccer</name>
+		<genre>Sports / Football (Soccer) / Sports</genre>
 		<players>1</players>
 	</game>
 	<game>
-		<path>./Dungeon Advanture (Europe).zip</path>
-		<name>Dungeon Adventure</name>
-		<desc>In Dungeon Adventure, your character has to fight his way through the enemies on the level by collecting items (by climbing ladders).</desc>
-		<releasedate>19900101T000000</releasedate>
-		<developer>Hartung</developer>
-		<publisher>Hartung</publisher>
-		<genre>Action / Labyrinth / Action</genre>
-		<players>1</players>
-	</game>
-	<game>
-		<path>./Falling Block (Europe).zip</path>
-		<name>Falling Block!</name>
-		<desc>The new super video game from Game Master: Spatial imagination and lightning-fast reactions are required here.
-9 game levels and various chicanes with increasing difficulty ensure fascinating gaming fun.</desc>
-		<releasedate>19900101T000000</releasedate>
-		<developer>Hartung</developer>
-		<publisher>Hartung</publisher>
-		<genre>Puzzle</genre>
-		<players>1</players>
-	</game>
-	<game>
-		<path>./Finite Zone (Europe).zip</path>
-		<name>Finite Zone</name>
-		<developer>Hartung</developer>
-		<publisher>Hartung</publisher>
-		<genre>Shooter</genre>
-		<players>1</players>
-	</game>
-	<game>
-		<path>./Go Bang! (Europe).zip</path>
+		<path>./Go Bang! (Germany) (En).zip</path>
 		<name>Go Bang</name>
 		<desc>The fascinating old-Asian strategy game as a video game for the game master. 3 different game levels for beginners, advanced and experts make the Game Master either an ideal practice partner or a serious opponent in this game.</desc>
 		<releasedate>19900101T000000</releasedate>
@@ -72,7 +78,7 @@ With turbo function, gas and gear button.</desc>
 		<players>1</players>
 	</game>
 	<game>
-		<path>./Hyper Space (Europe).zip</path>
+		<path>./Hyper Space (Germany) (En).zip</path>
 		<name>Hyper Space</name>
 		<releasedate>19900101T000000</releasedate>
 		<developer>Hartung</developer>
@@ -81,7 +87,7 @@ With turbo function, gas and gear button.</desc>
 		<players>1</players>
 	</game>
 	<game>
-		<path>./Kung Fu (Europe).zip</path>
+		<path>./Kung Fu (Germany) (En).zip</path>
 		<name>Kung Fu Challenge</name>
 		<desc>The Shaolin monastery is in danger - deceitful fighters from Mandushuria are threatening to level the center of the monks to the ground. And only you are left to save the holy place: With the edge of your hand against ninja throwing stars, clubs and trident.</desc>
 		<releasedate>19900101T000000</releasedate>
@@ -96,7 +102,7 @@ With turbo function, gas and gear button.</desc>
 		<players>1</players>
 	</game>
 	<game>
-		<path>./Pin Ball (Europe).zip</path>
+		<path>./Pin Ball (Germany) (En).zip</path>
 		<name>Pin Ball</name>
 		<desc>With this cartridge the Game Master turns into an electronic super pinball machine: Simply tension the launch spring, let go and off you go...
 And whoever scores the most points can register as a pinball champion on the current leaderboard!
@@ -108,13 +114,7 @@ The new super game with 4 levels, bonus functions and realistic pinball effects!
 		<players>1</players>
 	</game>
 	<game>
-		<path>./Soccer (Europe).zip</path>
-		<name>Soccer</name>
-		<genre>Sports / Football (Soccer) / Sports</genre>
-		<players>1</players>
-	</game>
-	<game>
-		<path>./Space Castle (Europe).zip</path>
+		<path>./Space Castle (Germany) (En).zip</path>
 		<name>Space Castle</name>
 		<desc>With a space jet against 5 intergalactic battle stars. An exciting Game Master adventure in which you have to use quick reactions and tactical skills to save the world from the attack of hostile aliens.
 With bonus function and automatic point counting.</desc>
@@ -140,7 +140,7 @@ With bonus function and automatic point counting.</desc>
 		<players>1</players>
 	</game>
 	<game>
-		<path>./Tennis (Europe).zip</path>
+		<path>./Tennis (Germany) (En).zip</path>
 		<name>Tennis Master</name>
 		<desc>Game, set and victory - high sporting excitement is guaranteed here: The brand new tennis cardrige for the &amp;amp;quot;Game Masters&amp;amp;quot; tournament ensures realistic gameplay on the LCD screen. So nothing like throwing the ball up, pressing the punch button and blasting off ...
 With beginner and professional levels, referee function and score display like in real tennis!</desc>
@@ -151,7 +151,7 @@ With beginner and professional levels, referee function and score display like i
 		<players>1</players>
 	</game>
 	<game>
-		<path>./Urban Champion (Europe).zip</path>
+		<path>./Urban Champion (Germany) (En).zip</path>
 		<name>Urban Champion</name>
 		<desc>Urban Champion es un juego de disparos, desarrollado y publicado por Hartung, que se lanzó en Alemania en 1990. Armado con tu rifle debes de abrirte pasoentre tus enemigos a tiro limpio.</desc>
 		<releasedate>19900101T000000</releasedate>
