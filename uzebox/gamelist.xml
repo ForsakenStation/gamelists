@@ -407,4 +407,541 @@ The player will need to use quick thinking and cunning to minimize travel time b
 		<genre>Action</genre>
 		<players>1</players>
 	</game>
+	<game>
+		<path>./2048.zip</path>
+		<name>2048</name>
+		<desc>2048 is played on a simple gray 4×4 grid, with numbered tiles that slide smoothly when a player moves them using the four arrow keys. Every turn, a new tile will randomly appear in an empty spot on the board with a value of either 2 or 4. Tiles slide as far as possible in the chosen direction until they are stopped by either another tile or the edge of the grid. If two tiles of the same number collide while moving, they will merge into a tile with the total value of the two tiles that collided. The resulting tile cannot merge with another tile again in the same move. (source Wikipedia).</desc>
+		<releasedate>20140816T000000</releasedate>
+		<developer>Hartmut Wendt</developer>
+		<publisher>Uzebox</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./65536in1.zip</path>
+		<name>65536 In 1</name>
+		<desc>65536 glorious games packed into less than 60kB! The result is a consistent experience comparable to those chinese cartridges we used to buy in the 90s and early 00s with a ludicrous amount of games, some good, some bad. Figuring out the games is supposed to be part of the fun, like it was back in the day when you didn&amp;apos;t have the manual.</desc>
+		<releasedate>20161218T000000</releasedate>
+		<developer>Flavio Zavan</developer>
+		<publisher>Uzebox</publisher>
+		<genre>Puzzle / Compilation / Thinking</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./Arkanoid.zip</path>
+		<name>Arkanoid</name>
+		<desc>The classic arcade game ported to the Uzebox. There&amp;apos;s no enemies though due to RAM and CPU limitations.</desc>
+		<releasedate>20081228T000000</releasedate>
+		<developer>Alec Bourque</developer>
+		<publisher>Alec Bourque</publisher>
+		<genre>Action / Breakout games / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Atomix.zip</path>
+		<name>Atomix</name>
+		<desc>Logical puzzle, goal is to build molecule of atoms.
+50 levels (by Andreas Wuest)
+Status of each level (if is done) is saved in EEPROM.
+Counting moves, distance and time in level</desc>
+		<releasedate>20110914T000000</releasedate>
+		<developer>Martin Šustek</developer>
+		<publisher>Uzebox</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./BABTOWER.zip</path>
+		<name>Babylon Tower</name>
+		<desc>Babylon Tower is a puzzle game where the goal is to line up colored balls 5 in a row either horizontally or vertically. All balls are inside movable rings that can rotate on 1 axis. There is an additional ring with a cutaway that can be used to move a ball from one column to the next.</desc>
+		<releasedate>20150306T000000</releasedate>
+		<developer>Kerby</developer>
+		<publisher>Kerby</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./BCDASH.zip</path>
+		<name>B.C. Dash</name>
+		<desc>B.C. Dash is a platformer game that pits you against the environment as you race against the clock for the fastest time. On your hazardous journey you will negotiate all manner of awkward terrain and encounter a host of strange artifacts that may aid or ail. You must combine your swift feline reactions with the cunning of a ...snail? Yes, a snail, in order to achieve the fastest dash since Thor and Grog!
+Bob B.C. Dash was originally named B.C. Bob and was to star Bob. But Bob lost his stone wheel... maybe he&amp;apos;ll find it again at a later date.
+B.C. Dash was made with the help of the Platz toolset.</desc>
+		<releasedate>20091025T000000</releasedate>
+		<developer>Paul McPhee</developer>
+		<publisher>Paul McPhee</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Boulderdash.zip</path>
+		<name>Boulderdash</name>
+		<desc>A version of the classic Boulderdash game from the C64 era.
+Collect diamonds and don&amp;apos;t get crushed!</desc>
+		<releasedate>20090402T000000</releasedate>
+		<developer>AJX</developer>
+		<publisher>AJX</publisher>
+		<genre>Action / Labyrinth / Puzzle / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./bugz.zip</path>
+		<name>Bugz</name>
+		<desc>Bugz is an all-original 2D platformer, written specifically for the Uzebox. It has 21 levels, and the object is to collect all the cookies in each level without dying. If you can finish the level before the time bonus reaches zero, you&amp;apos;ll get a higher score. Killing the bugs will also increase your score. Includes single player, and multiplayer modes.</desc>
+		<releasedate>20151003T000000</releasedate>
+		<developer>Artcfox</developer>
+		<publisher>Artcfox</publisher>
+		<genre>Platform</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./CCHOPPER.zip</path>
+		<name>Chickens In Choppers</name>
+		<desc>The whole game references a folkish song called &amp;amp;quot;Cows with guns&amp;amp;quot; by an artist called Dana Lyons. In the song the said cows (with guns) were evading capture so they would not be sent to Macdonalds to be turned into burgers. The final verse of the song goes
+The order was given to turn cows to whoppers Enforced by the might of ten thousand coppers But on the horizon surrounding the shoppers Came the deafening roar of chickens in choppers</desc>
+		<releasedate>20161218T000000</releasedate>
+		<developer>CunningFellow</developer>
+		<publisher>CunningFellow</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Chess4uzebox.zip</path>
+		<name>Chess For Uzebox</name>
+		<desc>The game chess4uzebox is implementation of well-known board game.
+1 player game (player vs. CPU) / 2 player game (multiplayer on 1 or 2 controllers) / CPU vs. CPU game.
+4 levels of CPU skills (ELO rating around 1060-1575 according to some position test).
+Option to temporarily disable display during computations, to make it faster.
+Demo mode (no music, no turbo, easy vs easy).
+Minimalistic chess engine - originally it was micro-Max by by H.G. Muller (http://home.hccnet.nl/h.g.muller/max-src2.html), ported to AVR by Andre Adrian (http://www.andreadrian.de/schach/#Selbstbau_Schachcomputer_SHAH).
+Full FIDE rules.</desc>
+		<releasedate>20110911T000000</releasedate>
+		<developer>Martin Šustek</developer>
+		<publisher>Uzebox</publisher>
+		<genre>Board game</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./circuit.zip</path>
+		<name>Circuit Puzzle</name>
+		<desc>Circuit Puzzle is a Uzebox implementation of an electricity-based puzzle game.
+For each circuit, arrange the tokens to form a continuous pathway from VCC to GND that lights up the designated LEDs. All tokens must be used, and there can be no loose ends, except on the SWITCH and GND tokens. There is a built-in rule checker to help. The normal rules of electrical current and LEDs apply. Avoid creating short circuits.</desc>
+		<releasedate>20200801T000000</releasedate>
+		<developer>Artcfox</developer>
+		<publisher>Artcfox</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./COLUMNS.zip</path>
+		<name>Columns</name>
+		<desc>Columns if a fast paced competitive puzzle game for 1 or 2 players. Fight to the end, crush or be crushed!</desc>
+		<releasedate>20130310T000000</releasedate>
+		<developer>D3thAdd3r</developer>
+		<publisher>D3thAdd3r</publisher>
+		<genre>Puzzle / Fall / Puzzle</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./ControllerTester.zip</path>
+		<name>ZZZ(notgame):controller-tester</name>
+	</game>
+	<game>
+		<path>./Daleks.zip</path>
+		<name>Daleks</name>
+		<desc>You get an action which includes: a move, teleport, or use of the Sonic Screwdriver. The Daleks will then move. If Daleks occupy the same space, they crash and die. Daleks are stupid and will run into other already crashed Daleks and die as well.
+The sonic screw driver can be used once be level, and will kill/remove all LIVING Dalek adjacent to the player.
+To keep order to the game, you need to press &amp;amp;quot;A&amp;amp;quot; to confirm your move,
+After all the Daleks are killed in a level, you start the next level which has more Daleks.
+You can teleport any unlimited number of times, but MAY teleport into a Dalek, including a crashed Dalek, and adjacent to a Dalek which will then move and kill the player.</desc>
+		<releasedate>20120815T000000</releasedate>
+		<developer>Mapes</developer>
+		<publisher>Mapes</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Dasboot.zip</path>
+		<name>Boot, Das</name>
+		<desc>Das Boot is a submarine simulation which takes place in a fictional war. The eponymous german film &amp;apos;Das Boot&amp;apos; lent the game soundtrack, title and name. In the simulation, you command a submarine in the pacific with which you must sink enemy destroyers and submarines. One of the first simulations on the Uzebox, this game uses all the memory, and input functions on gamepad.</desc>
+		<releasedate>20130122T000000</releasedate>
+		<developer>KILO</developer>
+		<publisher>KILO</publisher>
+		<genre>Simulation / Vehicle / Simulation</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./DonkeyKong.zip</path>
+		<name>Donkey Kong</name>
+		<desc>Donkey Kong is a re-make of the 1981 classic arcade game. Every attempt was made to keep the Uzebox version faithful to the original.</desc>
+		<releasedate>20100323T000000</releasedate>
+		<developer>Paul McPhee</developer>
+		<publisher>Paul McPhee</publisher>
+		<genre>Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./DrMario.zip</path>
+		<name>Dr. Mario</name>
+		<desc>This is a remake of Dr.Mario, a classic &amp;amp;quot;falling blocks&amp;amp;quot; game published by Nintendo for the NES in 1990.
+2 player gameplay
+Original gameplay rules with virus numbers configurable per player
+Original music</desc>
+		<releasedate>20081228T000000</releasedate>
+		<developer>Codecrank</developer>
+		<publisher>Codecrank</publisher>
+		<genre>Puzzle / Fall / Puzzle</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./FinalBlood.zip</path>
+		<name>Final Blood</name>
+		<desc>Final Blood is a little arcade shooter which based on a small game of a 220in1 retro gaming console. Various enemies appear and drive from the left to the right edge of the screen.</desc>
+		<releasedate>20181221T000000</releasedate>
+		<developer>KILO</developer>
+		<publisher>KILO</publisher>
+		<genre>Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Foadjam.zip</path>
+		<name>Foadjam</name>
+	</game>
+	<game>
+		<path>./Gghost.zip</path>
+		<name>Ghosty Ghost</name>
+		<desc>Ghosty Ghost is the epic tale of a brand new ghost who&amp;apos;s just learning to fly... or something like that.
+Simple, familiar, and addictive gameplay. Avoid the obstacles to get as far as you can and beat the top score.</desc>
+		<releasedate>20150613T000000</releasedate>
+		<developer>James Elliott (kivan117)</developer>
+		<publisher>James Elliott (kivan117)</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Gorillas.zip</path>
+		<name>Gorillas</name>
+		<desc>Gorillas is a re-make of the famous QBASIC game Gorillas developed by IBM and published by Microsoft 1991 with MS-DOS 5. 
+1 player mode vs CPU
+2 player mode
+original grafic and game play
+original sound tracks
+enhanced PCM sound effects
+wind speed simulation</desc>
+		<releasedate>20110804T000000</releasedate>
+		<developer>Harty123</developer>
+		<publisher>Harty123</publisher>
+		<genre>Strategy</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./IROS.zip</path>
+		<name>Iros</name>
+		<desc>Iros is a platform and shooting game inspired by Solar-Warrior from Technos. It&amp;apos;s played on and around 5 diverse planets featuring alternating stages of action platforming and space shooting.
+The 5 knights of Iros have stolen your power ups and fled to their home worlds. Destroy them and take back your swag!</desc>
+		<releasedate>20180329T000000</releasedate>
+		<developer>Lawrence Brooks</developer>
+		<publisher>Lawrence Brooks</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shoot&amp;apos;em Up / Shooter / Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./IROSGM.zip</path>
+		<name>Iros</name>
+		<desc>Iros is a platform and shooting game inspired by Solar-Warrior from Technos. It&amp;apos;s played on and around 5 diverse planets featuring alternating stages of action platforming and space shooting.
+The 5 knights of Iros have stolen your power ups and fled to their home worlds. Destroy them and take back your swag!</desc>
+		<releasedate>20180329T000000</releasedate>
+		<developer>Lawrence Brooks</developer>
+		<publisher>Lawrence Brooks</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shoot&amp;apos;em Up / Shooter / Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./IROSJAMMA.zip</path>
+		<name>Iros</name>
+		<desc>Iros is a platform and shooting game inspired by Solar-Warrior from Technos. It&amp;apos;s played on and around 5 diverse planets featuring alternating stages of action platforming and space shooting.
+The 5 knights of Iros have stolen your power ups and fled to their home worlds. Destroy them and take back your swag!</desc>
+		<releasedate>20180329T000000</releasedate>
+		<developer>Lawrence Brooks</developer>
+		<publisher>Lawrence Brooks</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Shoot&amp;apos;em Up / Shooter / Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Joyrider.zip</path>
+		<name>Joyrider</name>
+		<desc>Joyrider is an action / driving game for the Uzebox, in the style of the original Grand Theft Auto and Driver games, created by James Howard for the Uzebox Coding Competition 2014.</desc>
+		<releasedate>20140906T000000</releasedate>
+		<developer>jhhoward</developer>
+		<publisher>jhhoward</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Lander.zip</path>
+		<name>Lander</name>
+		<desc>Lander is a remake of the 80&amp;apos;s ATARI game Lunar Lander.
+land a space ship save on the moonnn7 levels with different backgrounds, ground profiles, fuel capacity and skillsnnSoundtrack: Rocket Man, Championsnnhall of fame with the names and scores of 3 best players</desc>
+		<releasedate>20110219T000000</releasedate>
+		<developer>Harty123</developer>
+		<publisher>Harty123</publisher>
+		<genre>Simulation</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./loderunner.zip</path>
+		<name>Lode Runner</name>
+		<desc>Lode Runner is a remake of the classic PC/Apple II/C64 game of the same name. The player controls a character who must collect all the gold in a level while avoiding guards who try to catch him. After collecting all the gold, the player must travel to the top of the screen to reach the next level. There are 50 levels in the game which progressively challenge players&amp;apos; problem-solving abilities or reaction times.</desc>
+		<releasedate>20100824T000000</releasedate>
+		<developer>Alec Bourque</developer>
+		<publisher>Alec Bourque</publisher>
+		<genre>Platform / Run &amp;amp; Jump / Platform</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Maze.zip</path>
+		<name>Maze</name>
+		<desc>Labyrinth game!</desc>
+		<releasedate>20081228T000000</releasedate>
+		<developer>Clay Cowgill</developer>
+		<publisher>Clay Cowgill</publisher>
+		<genre>Action / Action / Labyrinth</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./MegaSokoban.zip</path>
+		<name>Mega Sokoban</name>
+		<desc>Classical sokoban game with minimalistic engine and 999 levels.
+Simple game engine (copied from Sokoban for AVR TV Game)nnUnique level compression algorithm (average level has less than 27B, very cheap decompression)nn999 levels (selected levels from collections Microban, Sasquatch by David W. Skinner and Procedural Sokoban Level Generation - algorithmically generated by Joshua Taylor and Ian Parberry)nnCustom video engine (modified engine 5 with tile size 12x16 px and screen size 16x12 tiles, no scrolling or sprites - around 3KB of SRAM free!)nn1000 moves undo push ringbuffer (thanks to lot of free RAM)nnRemembers last opened level and state of completion (if was done) of each level in EEPROM (5 slots)</desc>
+		<releasedate>20120122T000000</releasedate>
+		<developer>Martin Šustek</developer>
+		<publisher>Martin Šustek</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./pipes.zip</path>
+		<name>Pipes</name>
+		<desc>Pipes is an original game in the style of &amp;amp;quot;Pipe Mania&amp;amp;quot; aka &amp;amp;quot;Pipe Dream&amp;amp;quot; developed by The Assembly Line in 1989.</desc>
+		<releasedate>20121207T000000</releasedate>
+		<developer>Harty123</developer>
+		<publisher>Harty123</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Pong.zip</path>
+		<name>Pong</name>
+		<desc>A remake of the classic Pong game from 1972!</desc>
+		<releasedate>20090603T000000</releasedate>
+		<developer>DaveyPocket</developer>
+		<publisher>DaveyPocket</publisher>
+		<genre>Action / Breakout games / Action</genre>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./ROGUZE.zip</path>
+		<name>Roguze</name>
+		<desc>Welcome to Roguze.
+You are an adventurer. You&amp;apos;ve been asked by one of the gods, to travel deep into the earth, and get the sickle. You are represented by the symbol @. Explore the dungeon. When you see a monster, to attack it, simply walk into it. Find new weapons and upgrade your skills to make it to get to the bottom of the lair.</desc>
+		<releasedate>20161218T000000</releasedate>
+		<developer>Yllawwally</developer>
+		<publisher>Yllawwally</publisher>
+		<genre>Dungeon Crawler RPG / Role Playing Game</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./rubycrush.zip</path>
+		<name>Ruby Crush</name>
+		<desc>Ruby Crush is an open source clone of Bejeweled (or any other match-3 game). It is currently single player, with two modes: Classic and Timed.
+Gameplay is more or less identical to Bejeweled, or any other match-3 games floating about. The goal is to get at least 3 gems of the same type in a horizontal or vertical row. You do this by swapping two adjacent gems. The only way you can swap a gem is if doing so would line up at least 3 gems of the same type in a row. Getting at least 3 gems in a row clears those gems, and new ones drop down from the top of the board. In both modes, you can get a hint about which gem can be moved to score some points. Note that this is not necessarily the best move possible, it&amp;apos;s just *a* move, in case you get stuck.</desc>
+		<releasedate>20100320T000000</releasedate>
+		<developer>Adrastos</developer>
+		<publisher>Adrastos</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Snake.zip</path>
+		<name>Snake</name>
+		<desc>A simple snake game.</desc>
+		<releasedate>20171210T000000</releasedate>
+		<developer>Bytesquid</developer>
+		<publisher>Bytesquid</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Snakes.zip</path>
+		<name>Snakes</name>
+		<desc>A simple snake game.</desc>
+		<releasedate>20081217T000000</releasedate>
+		<developer>DaveyPocket</developer>
+		<publisher>DaveyPocket</publisher>
+		<genre>Casual Game</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./STMFORCE.zip</path>
+		<name>Storm Force</name>
+		<desc>Stormforce is a vertical shooter. Use your star fighter to fight your way through 4 levels. There are no shields, so use your 3 smartbombs and 3 lives carefully.</desc>
+		<releasedate>20161218T000000</releasedate>
+		<developer>Grobian99</developer>
+		<publisher>Grobian99</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Shoot&amp;apos;em Up</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Submarine.zip</path>
+		<name>Submarine</name>
+		<desc>Submarine is an action game that appeared on many older game consoles.</desc>
+		<releasedate>20130122T000000</releasedate>
+		<developer>KILO</developer>
+		<publisher>KILO</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./TankFu.zip</path>
+		<name>Tank Fu</name>
+		<desc>Tank Fu is a tank-on-tank multiplayer deathmatch game. Best played with two players but also supports a single player against CPU mode. Challenge your friends to own bragging rights as Tank Fu master!</desc>
+		<releasedate>20190216T000000</releasedate>
+		<developer>Lawrence Brooks</developer>
+		<publisher>Lawrence Brooks</publisher>
+		<genre>Shooter / Vehicle, TPV / Shooter</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Tetris.zip</path>
+		<name>Tetris</name>
+		<desc>Tetris is a Tetris clone and a modification of the game Megatris. While Megatris is designed for 2 players, Tetris has removed any multiplayer feature and replaced it with other display options such as Lines, Score, and Level. The gameplay mechanics closely resemble those of Tetris DS for the Nintendo DS.</desc>
+		<releasedate>20080824T000000</releasedate>
+		<developer>Alec Bourque</developer>
+		<publisher>Alec Bourque</publisher>
+		<genre>Puzzle / Fall / Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./tron.zip</path>
+		<name>Tron</name>
+		<desc>Tron is an open source competitive game based on the 1982 film of the same name. The goal of the game is to get your opponent to crash into a wall (either the outer rim, or one the tails left behind your light cycles).</desc>
+		<releasedate>20100615T000000</releasedate>
+		<developer>Adrastos</developer>
+		<publisher>Adrastos</publisher>
+		<players>2</players>
+	</game>
+	<game>
+		<path>./uze8.zip</path>
+		<name>ZZZ(notgame):uze8</name>
+	</game>
+	<game>
+		<path>./Uzeamp.zip</path>
+		<name>ZZZ(notgame):uzeamp</name>
+	</game>
+	<game>
+		<path>./UzeboxTactics.zip</path>
+		<name>Uzebox Tactics</name>
+		<desc>Uzebox Tactics is a turned based strategy game which is inspired by the game Advance Wars for the Gameboy Advance. Also some games like Batle Isle, Tom Clancy&amp;apos;s Endwar or C&amp;amp;C took influence. It was started in 2014 by Edward Shin unfortunately not finished. Until now!</desc>
+		<releasedate>20190106T000000</releasedate>
+		<developer>KILO</developer>
+		<publisher>KILO</publisher>
+		<genre>Strategy</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Uzeburn.zip</path>
+		<name>ZZZ(notgame):Uzeburn</name>
+	</game>
+	<game>
+		<path>./uzefeud.zip</path>
+		<name>Uze Feud</name>
+		<desc>A game similar to Family Feud for the Uzebox, it supports up to 8 players, includes original art and music, but not original questions.</desc>
+		<releasedate>20100620T000000</releasedate>
+		<developer>Flavio Zavan (Nebososo)</developer>
+		<publisher>Nebososo</publisher>
+		<genre>Quiz / English / Quiz</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Uzekickers.zip</path>
+		<name>Uzekickers</name>
+		<desc>Uzekickers: a Penalty Kick game</desc>
+		<releasedate>20140627T000000</releasedate>
+		<developer>Gosma</developer>
+		<publisher>Gosma</publisher>
+		<genre>Sports / Football (Soccer) / Sports</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./UzeSnakes.zip</path>
+		<name>Uze Snakes</name>
+		<desc>Uze Snakes is a classic &amp;amp;quot;snakes&amp;amp;quot; game using mode 9.</desc>
+		<releasedate>20100604T000000</releasedate>
+		<developer>Flavio Zavan (Nebososo)</developer>
+		<publisher>Nebososo</publisher>
+		<genre>Action / Labyrinth / Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./uzesweeper.zip</path>
+		<name>Uzesweeper</name>
+		<desc>Uzesweeper is close remake of the classic game Minesweeper. I tried to stay true to the original while adding my own little bit of design to the feel. It has been optimized for easy menu navigation and gameplay on the Uzebox.</desc>
+		<releasedate>20110116T000000</releasedate>
+		<developer>D3thAdd3r</developer>
+		<publisher>D3thAdd3r</publisher>
+		<genre>Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./VectorDemo_20150617.zip</path>
+		<name>Tornado 2000</name>
+		<desc>Tornado 2000 is an 8bit de-make of Tempest 2000 for the 64 bit Atari Jaguar. The games uses a custom two bit per pixel ramTile based video mode enhanced with SD card streaming. The mode was developed specifically for this game.
+Features of the video mode that enable the fast paced action arenn- 256 pixels (and 32 tiles wide) to speed up mathsnn- Fixed RAM locations (on boundaries) for VRAM and tileRAMnn- Interrupt ended pixel output routinesnn- Pixel output colour decisions made in a giant ASM &amp;amp;quot;Case&amp;amp;quot; statementnn- Simplified mathematical approximations for jump vectors in the above &amp;amp;quot;Case&amp;amp;quot; statementnn- Extended front and back porch that gives time for the CPU to clear the screen during video rendernn- Background &amp;amp;quot;web&amp;amp;quot; streamed from SD card behind the foreground coloursnn- Hand crafted ASM code for Bresenham line draw codenn- Mild amount of insanity on the part of the coder :)</desc>
+		<releasedate>20141102T000000</releasedate>
+		<developer>CunningFellow</developer>
+		<publisher>CunningFellow</publisher>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./VideoPoker.zip</path>
+		<name>Videopoker</name>
+		<desc>Video Poker (based on the arcade version &amp;amp;quot;Jack&amp;apos;s or Better&amp;amp;quot;)</desc>
+		<releasedate>20130201T000000</releasedate>
+		<developer>Jim Croskell</developer>
+		<publisher>Jim Croskell</publisher>
+		<genre>Casino / Casino / Cards</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Whack-a-Mole.zip</path>
+		<name>Whack-a-mole</name>
+		<desc>Adaptation of the world famous game.
+This game is the first one to use the SNES mouse.</desc>
+		<releasedate>20090101T000000</releasedate>
+		<developer>Alec Bourque</developer>
+		<publisher>Alec Bourque</publisher>
+		<genre>Casual Game / Puzzle</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Zombienator.zip</path>
+		<name>Zombienator</name>
+		<desc>Zombinator is a shoot-em-up game taking place in a cemetery where you must shoot onslaughts of zombies.</desc>
+		<releasedate>20090620T000000</releasedate>
+		<developer>Phog</developer>
+		<publisher>Phog</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./ZoomingSecretary.zip</path>
+		<name>Zoomingsecretary</name>
+		<desc>Zooming Secretary is an action platform game reminiscent of earlier classic arcade games, with new original concepts. This game is based on the NES port(an original title) by Shiru(programming) and Pinwizz(media). You take the role of an overworked secretary who must answer phone calls before they hang up. Each phone call requires information related to 4 different topics: Earth, History, Literature, and Space. By going to a file cabinet with the specific icon, she will acquire the information related to the topic and can answer any phone call requiring this type information.
+The player will need to use quick thinking and cunning to minimize travel time between points and avoid unnecessary trips which may mean answering calls out of order or damage control sacrifices; too many failures and the secretary will be fired(though they have no replacement)! Avoid the boss who slows the secretary down with babble, the unmovable gossiper, the confusing assistant, the wreckless moving man, the creepy secret admirer....all while using healthy dosages of caffeine to speed through the level, and catch her dreamy but elusive &amp;amp;quot;bad boy love interest&amp;amp;quot;. After all this, she is really going to need a vacation!</desc>
+		<releasedate>20170829T000000</releasedate>
+		<developer>D3thAdd3r</developer>
+		<publisher>D3thAdd3r</publisher>
+		<genre>Action</genre>
+		<players>1</players>
+	</game>
 </gameList>

@@ -638,4 +638,195 @@ The game is viewed from a third-person perspective with a pseudo 3D representati
 		<publisher>Riff Raff Games</publisher>
 		<genre>Action</genre>
 	</game>
+	<game>
+		<path>./280 Zzzap + Dodgem (19xx)(Bally).zip</path>
+		<name>280 Zzzap+dodgem</name>
+		<desc>The title was named after the US advertising campaign for the Datsun 280Z. Players can drive up to 200 miles per hour (320 km/h) while navigating a tricky road course at night. Players must watch out for treacherous turns, nasty competitors, and the ever-present time limit.
+It is one of the earliest games, if not the earliest, with authorized branding.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Racing, Driving</genre>
+	</game>
+	<game>
+		<path>./Amazing Maze + Tic-Tac-Toe (19xx)(Bally).zip</path>
+		<name>Amazing Maze+tic Tac Toe</name>
+		<desc>Two mind-boggling challenges! Amazing Maze is a race through a maze between you and the computer or another player. The maze is truly amazing because it changes every time you play. Select easy ones or hard ones to match any skill level. Tic-Tac-Toe is the traditional game with a diabolical twist. You get to play against the computer! 1 or 2 players.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Compilation</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Artillery Duel (1982)(Bally).zip</path>
+		<name>Artillery Duel</name>
+		<desc>In this two player game each player controls an artillery gun set in a mountain landscape with the goal of destroying the other player. Players take turns firing at each other; on each turn you have a limited amount of time in which the barrel angle and powder level can be set in order to control the direction and distance of the shot. When deciding on your shot, you will need to take the current conditions into account, which includes wind speed/direction and any mountains that may get in your way. Successfully destroying your opponents gun will earn you a point, and the first player to reach the set number of points wins the game. There are multiple skill levels available which set the amount of time you have to make a shot.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<developer>Perkins Engineering</developer>
+		<publisher>Astrocade</publisher>
+		<genre>Strategy</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Astro Battle (1981)(Astrovision)[b].zip</path>
+		<name>Astro Battle</name>
+		<desc>Astro Battle 2009 (or sometimes just Astro Battle) is a Space Invaders clone published by Bally Manufacturing in 1978 for the Bally Astrocade arcade system. The aim is to defeat waves of aliens with a laser cannon and earn as many points as possible.[citation needed] Unlike Space Invaders, Astro Battle 2009 is in color</desc>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Bally Manufacturing</developer>
+		<publisher>Astrocade</publisher>
+		<genre>Shooter / Space Invaders Like / Shoot&amp;apos;em Up / Shooter</genre>
+		<players>1</players>
+	</game>
+	<game>
+		<path>./Bally Pinball (1981)(Bally)[b].zip</path>
+		<name>Bally Pin</name>
+		<desc>Bally Pin is a pinball game featuring two different tables. The game is played with two joysticks, with one controlling the two left flippers and the other controlling the two to the right. The game can be played by up to four players who take turns until all player have used up all of their five balls. The aim is simply to get the highest score. The two tables are similar but with slightly different layouts and both feature six bumpers (lit or unlit), drop targets, upper kicker targets and a spinner. The ball is meant to react as a real ball would when struck by a flipper with the speed and angle of it being affected by where on the flipper it is hit.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Pinball</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Blackjack + Poker + Acey-Duecy (19xx)(Bally).zip</path>
+		<name>Blackjack+poker+acey-deucy</name>
+		<desc>Blackjack/Poker/Acey-Deucey is a game compilation, that features 3 card games. 
+Blackjack and Acey-Deucey can be played 1 or more players, while Poker doesn&amp;apos;t feature single-player.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Casino / Cards / Casino</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Blast Droids (19xx)(Esoterica).zip</path>
+		<name>Blast Droids</name>
+		<desc>Blast Droids has players flying a ship around a horizontal arena, firing at alien vessels while being careful to avoid shots that ricochet off of the walls.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<publisher>Esoterica</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Clowns + Brickyard (19xx)(Bally).zip</path>
+		<name>Brickyard+clowns</name>
+		<desc>This cartridge consists of two games: Brickyard and Clowns. Both games can be played by one to four players.
+In Clowns you get points for popping balloons at the top of the screen. To reach them, you have to move a seesaw under a jumping clown. This will launch away the clown already standing on the seesaw, hopefully towards the balloons. 
+Brickyard is a clone of Breakout. It is almost identical to the original game but differs in that the ball moves in a trajectory and not in a straight path. The game can be played in four different difficulties that alters the speed of the ball as well as the size of the paddle.</desc>
+		<releasedate>19790101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Action</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Cosmic Raider (19xx)(Astrovision).zip</path>
+		<name>Cosmic Raiders</name>
+		<desc>Cosmic Raiders is a side-scrolling shoot &amp;apos;em up similar to Defender. Like in that game the player&amp;apos;s space ship can move both left and right and there is also a radar showing the locations of enemies. The game takes place in the alien sector Larkin and the player&amp;apos;s objective is to defend a planet under attack while also collecting energy sources from an evil alien race called the Larkins. In every level four bombs are dropped along with a number of fighters to ensure the bombs reach the surface of the planet. The objective of the game is simply to clear all the enemies and get the highest score possible. For every two bombs destroyed an energy star that the player can collect will appear. By picking it up the player&amp;apos;s ship is energized with an invincible energy shield. Once all enemies have been cleared from one level the game moves on to the next.
+Before starting out it&amp;apos;s possible to choose the number of players (1-4), number of lives (1-9) and the intensity of the game (0-9). Level 0 is the easiest one and the only one where enemies do not get harder as the game goes on. Each player can have a different intensity level.</desc>
+		<releasedate>19821101T000000</releasedate>
+		<developer>Action Graphics</developer>
+		<publisher>Astrocade</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Dogpatch (19xx)(Bally).zip</path>
+		<name>Dog Patch</name>
+		<desc>A real down-home skeet shoot! The target spins through the air as you raise your shotgun and fire. Good shooting keeps the target bouncing between the players. An explosive 12-gauge juggling act builds a big score! Blast the target past your opponent to score points. Play long or short games and vary the number of targets. 1 or 2 players.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Football (19xx)(Bally).zip</path>
+		<name>Football</name>
+		<desc>Complete a pass up the middle for a first down. Eight offensive play options including the end run, screen pass, long bomb, short or long passes up the middle and some elegant razzle dazzle. Offensive players have direct control of the cornerbacks. The computer controls the rest! Up to 4 players.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Sports</genre>
+	</game>
+	<game>
+		<path>./Galaxian (1981)(Astrovision)[p].zip</path>
+		<name>Galaxian</name>
+		<desc>Alien ships come at your missile launcher from every direction. They peel off from their formation singly or in groups of twos or threes. The more aliens you destroy, The more of their reinforcements attack. Each ship is piloted by a highly skilled captain capable of maneuvering with incredible agility. Realistic sounds add to the intensity! Up to 4 players.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Astrovision</developer>
+		<publisher>Bally</publisher>
+		<genre>Shooter / Space Invaders Like / Shooter</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Grand Prix + Demolition Derby (19xx)(Bally).zip</path>
+		<name>Grand Prix + Demolition Derby</name>
+		<desc>Grand Prix is a formula racing game played from a top down perspective. There are three different tracks that are all one screen in size. The controls simply involve accelerating and steering left and right with the aim of reaching the finish line first. The number of laps (1-99) and the difficulty level (pro or beginner) can be selected before a race. Pro differs in the speed of the cars.
+Demolition Derby is similar to Grand Prix but here the objective is to ram into the other cars until only one remains in the arena. Each car has a number of points (which is chosen by the players) and for each hit one point is lost. When a car reaches zero points it loses and cannot move any further.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Racing, Driving</genre>
+	</game>
+	<game>
+		<path>./Incredible Wizard, The (1981)(Astrovision).zip</path>
+		<name>Incredible Wizard</name>
+		<desc>Wizard of Wor is an arcade shooter played from a top-down point of view.
+The Bally Astrocade release of the game was titled The Incredible Wizard. It had the game ref number 2017 as a suffix.
+The player controls a warrior who is trapped in a dungeon. The goal is to earn as many points as possible by shooting the numerous enemy creatures which wander about the maze like corridors. The creatures wander about at various speeds, may shoot darts at the player, and some even have the ability to disappear temporarily. At the bottom of the screen the player has a radar which can be used to locate creatures that are invisible.
+When the the player completes a maze, a Worluk sometimes appears. This creature moves rapidly and will only be on the screen momentarily. If the player destroys the creature before it escapes, the next dungeon will become a double score dungeon and all creatures will be worth twice as many points. Occasionally the Wizard of Wor himself may appear! He moves quickly and can teleport around the maze. If they destroy him, the player will earn a large amount of points.
+The game may be played by one player or two players simultaneously.</desc>
+		<releasedate>19820101T000000</releasedate>
+		<publisher>Astrocade</publisher>
+		<genre>Action</genre>
+	</game>
+	<game>
+		<path>./Muncher (19xx)(Esoterica).zip</path>
+		<name>Muncher</name>
+		<desc>You are captive in a maze of creepy ghosts. It&amp;apos;s a spooky situation, and you can do one of two things: munch or be munched. Score as many points as possible, gobbling up everything in your path - including the ghosts with an appetite for YOU! Do your best to save your soul.</desc>
+		<releasedate>19830101T000000</releasedate>
+		<developer>Esoterica</developer>
+		<publisher>Bally</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+	</game>
+	<game>
+		<path>./Panzer Attack + Red Baron (19xx)(Bally).zip</path>
+		<name>Red Baron + Panzer Attack</name>
+		<desc>Red Baron is a dogfighting game played from a side perspective on a single screen. Both planes start rolling on the ground and have to lift before crashing into a barn. Once in the air the planes can be moved in all directions and it&amp;apos;s also possible to alter the speed. The aim is simply to get as many kills as possible before the time runs out. The time limit is chosen by the players before starting out.
+Panzer Attack is a tank game viewed from a top-down perspective. All player share the same single screen which has a few blockades for protections. The tanks can move in all directions and the aim of the game is simply to score points by destroying the other tanks. A battle ends when just one tank remains standing and the player with the highest score when all battle have been played wins. The number of battles can be chosen before starting out from 1-99.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Compilation</genre>
+	</game>
+	<game>
+		<path>./Seawolf + Missile (19xx)(Bally)[b].zip</path>
+		<name>Seawolf + Missile</name>
+		<desc>Seawolf! From deep beneath the sea, you fire your torpedoes at the tankers, battleships and other targets. Your mission is to sink more enemy ships than any other sub in the wolf pack. Its a race against time and other subs in your own navy. Missile! Launch guided missiles against cargo planes, bombers and fighters! Two complete games. Hours of fun! 1 or 2 players.</desc>
+		<releasedate>19770101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Space Fortress (19xx)(Bally).zip</path>
+		<name>Space Fortress</name>
+		<desc>Released on the Arcades as Space Zap and for the Bally Astrocade as Space Fortress.
+This is a fixed screen shoot &amp;apos;em up where the player is in control of a stationary laser base which is located in the middle of the screen. Alien space ships will appear from the four sides of the screen and launch space mines towards the laser base. The player&amp;apos;s task is simply to shoot them down before they reach and destroy the laser base.
+The game is controlled with five buttons: one for shooting and four for aiming, one for each direction. In addition to the mines and alien ships there are also attack satellites that orbit the laser base before attacking. The mines are worth 250 points, alien ships are worth 500 points and attack satellites are worth 2,000 points. The player starts out with three lives but earns a new one at 75,000, 150,000 and 300,000 points.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Astrocade</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Star Battle (19xx)(Astrovision)[b].zip</path>
+		<name>Star Battle</name>
+		<desc>Star Battle is a space shooter based on the trench run sequence from the original Star Wars movie. The game is for one or two players and involves a battle between an X-Wing and a Tie Fighter, although since it doesn&amp;apos;t carry a license they are not called that. The X-Wing is controlled by player one while the Tie Fighter is controlled by player two or the computer. Before starting out a maximum score (1-999) is entered and the player that first reaches it wins the game. A single hit is enough to bring down the enemy ship and it is worth one point.
+The game is viewed from a third-person perspective with a pseudo 3D representation of the trench. The colour of the trench changes constantly to illustrate the forward motion of the fighters. By moving the joystick up or down the fighters accelerate or decelerate which means they move to the top of the screen and decreases in size or move to the bottom and get larger. If one moves closer to the camera the other gets further away and vice versa.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<publisher>Bally</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+	</game>
+	<game>
+		<path>./Tornado Baseball + Tennis + Hockey + Handball (19xx)(Bally).zip</path>
+		<name>Tornado Baseball / Tennis / Hockey / Handball</name>
+		<desc>A combination of four different sports games, the four-in-one cartridge involves largely Pong-style Hockey, Tennis, and Handball, as well as uniquely organized Baseball game, for two players.</desc>
+		<releasedate>19770101T000000</releasedate>
+		<developer>Bally</developer>
+		<publisher>Bally</publisher>
+		<genre>Sports / Multisports / Sports</genre>
+		<rating>0.65</rating>
+	</game>
 </gameList>

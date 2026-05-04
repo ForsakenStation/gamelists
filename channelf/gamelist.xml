@@ -694,4 +694,330 @@ Hint: None of the words in the list have the same letter more than once.</desc>
 		<genre>Puzzle</genre>
 		<players>1</players>
 	</game>
+	<game>
+		<path>./Alien Invasion (US).zip</path>
+		<name>Videocart-26 - Alien Invasion</name>
+		<desc>This game is very similar to Space Invaders. The player controls a gun turret at the bottom of the screen. The turret can move both left and right and is able to shoot missiles. These missiles are used to shoot down the alien invaders which are moving back and forth in rows dropping missiles toward the player&amp;apos;s gun turret. Each alien defeated earns the player points toward their score. Every once in a while, a spaceship will fly across the top of the screen and shooting it will give the player extra points. The goal of the game is to clear the screen of Alien Invaders and score as many points as possible. The game ends when the player loses all three of their lives.
+There are 10 game options that can be chosen with different number of players, player missiles and alien missiles. Players can also take turns or play simultaneously.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Zircon Software</publisher>
+		<genre>Shooter / Space Invaders Like / Shoot&amp;apos;em Up / Vertical / Action / Shoot&amp;apos;em Up / Shooter</genre>
+		<players>1-2</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./Backgammon-Acey-Deucey (US).zip</path>
+		<name>Videocart-11 - Backgammon, Acey-deucey</name>
+		<desc>The original game of backgammon for the first 2nd-generation console of 1977.  Players take turn rolling dice and then moving their pieces around the game board.  Blue &amp;amp; Red each have to move all their pieces off the board to win, and are competing against each other and against lady luck herself.  
+Acey-Deucey is another way to play Backgammon where the starting position is different.  Instead of starting the game with numerous pieces arranged at places around the board, you start with all your pieces at the starting line.  It makes for a longer game, although just as strategic and challenging.</desc>
+		<releasedate>19770101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Strategy / Board game</genre>
+		<players>2</players>
+		<rating>0.3</rating>
+	</game>
+	<game>
+		<path>./Baseball (US).zip</path>
+		<name>Videocart-12 - Baseball</name>
+		<desc>Batter up!  Or, uhm... Stick-Men Up!?!   The game of baseball for your very own Fairchild Channel-F home videogame system.  Two players go head-to-head to see who is the King of the Diamond.
+One player takes to the field, the other grabs a bat and steps up to the plate.  The pitcher can throw fast, slow, and some wicked curves even at the last moment.  Luckily the single-button swing action makes hitting the ball fairly easy, even if getting a single is harder than hitting a double or home-run.</desc>
+		<releasedate>19770101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Sports / Baseball / Sports</genre>
+		<players>2</players>
+		<rating>0.35</rating>
+	</game>
+	<game>
+		<path>./Bowling (US).zip</path>
+		<name>Videocart-21 - Bowling</name>
+		<desc>The object of the game is to knock down as many pins in 10 frames of bowling, The game gives the player an overhead view of a bowling lane. The player&amp;apos;s bowling ball starts out moving back and forth across the front of the lane. This has the player trying to get the lane position they want the ball to start traveling down. Once the ball starts rolling down the lane, the player can curve the ball left or right. Once the curve has started, it can&amp;apos;t be changed further.
+The game contains 18 game variations. They involve choosing the combination of number of players (1 or 2 players), playing either a regular or split game, and then choosing the speed of play (slow,normal,fast, and fastest).
+The regular game, just like it sounds like, is a regular game of bowling featuring the usual rules of play.
+The split game has each frame starting  with some combination of less than 10 pins. The player has 2 balls to knock down the remaining pins in each frame.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Sports / Bowling / Sports</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./Casino Poker (US).zip</path>
+		<name>Videocart-25 - Casino Poker</name>
+		<desc>This game features a simulation of the card game five-card draw poker. 3 players (either 1 or 2 can be human, the rest are controlled by the computer) are dealt five cards each. Players then take turns either calling or raising a bet (which can be up to $25), or if they don&amp;apos;t like their cards they can fold. Once that round of betting is done players then can choose to discard up to three of their cards in exchange for three new cards in an attempt to make a better hand. Another round of betting then takes place and after that all the players that didn&amp;apos;t fold their hands show their cards and whoever has the highest hand wins all the money in the pot.</desc>
+		<releasedate>19810101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Zircon Software</publisher>
+		<genre>Playing cards / Casino / Cards / Casino</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./Checkers (US).zip</path>
+		<name>Videocart-19 - Checkers</name>
+		<desc>This game features a playable version of the board game Checkers. Players control the 12 checkers at the bottom of the screen and attempt to remove the 12 checkers at the top of the screen which are controlled by a computer opponent. Players can only move their checkers diagonally toward their opponents side of the board. A checker can be jumped when two opposing checkers are next to each other and there is an empty space on the diagonal of the checker getting jumped. If a checker is put into a position of being able to be jumped it must be jumped. If a checker happens to reach the other side of the board, that checker is kinged and is allowed to move both back and forth in diagonal movements. The game is won by the player who removes all their opponents checkers from the board.</desc>
+		<releasedate>19800101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Zircon Software</publisher>
+		<genre>Strategy / Board game</genre>
+		<players>1</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./Demonstration Cartridge (US).zip</path>
+		<name>Demonstration Cartridge</name>
+		<desc>When inserting the cartridge, you are first presented with an explanation of how to play a Hockey game. After pressing Reset, you can play the actual Hockey game.
+This was the same game as the built-in Hockey game you could find on the Channel F.</desc>
+		<releasedate>19770101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Demo</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./Demonstration Cartridge 2 (US).zip</path>
+		<name>Demonstration Cartridge 2</name>
+		<desc>This demo cartridge is used solely to display still images showcasing the initial lineup of games for the Fairchild Channel F.</desc>
+		<releasedate>19770101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Demo</genre>
+		<players>1</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./Desert Fox-Shooting Gallery (US).zip</path>
+		<name>Videocart-2 - Desert Fox, Shooting Gallery</name>
+		<desc>Videocart-2 features two game programs.
+Desert Fox. In this game you control one of two tanks engaged in a battle. The goal is to earn as many points as possible by shooting your opponent. On the game screen there are two barriers and five mines. The tanks can not shoot through the barriers or mines making them ideal for cover. The tanks can drive through the barriers, but attempting to drive through a mine will cause your tank to explode awarding your opponent a point.
+Shooting Gallery. In this game you control a rifle on the left side of the screen and need to hit a target on the right side of the screen. The goal is to earn as many points as possible by hitting the target with as few misses as possible. You can play with no time limit at an average speed, or increase the challenge by adding a time limit and increasing the game speed. This game can also be played by two players to see who can score the most hits.</desc>
+		<releasedate>19760101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+		<rating>0.4</rating>
+	</game>
+	<game>
+		<path>./Dodge It (US).zip</path>
+		<name>Videocart-16 - Dodge-it</name>
+		<desc>Dodge-it is a take on the game of Dodgeball. The player is trapped inside a playfield and has to dodge a ball that continuously keeps bouncing of the sides of the playfield. The longer the player is able to dodge the ball, the more points are earned. After a certain amount of points are earned, another ball enters the playfield thus making the player have to dodge two balls. More balls keep getting added at fixed intervals after that until a total of 9 balls enter the playfield. The game ends when the player is finally hit by the ball.
+In the 2 player game, both players are put into the same playfield and try to outlast the other player in not trying to get hit by the balls being thrown by the computer.
+The game features random variations in the gameplay, such as having different sized playfields, ball sizes and speeds, and changing the players size and speed.
+The game features four different modes which are either a 1 or 2 player Amateur mode or a 1 or 2 player Pro mode.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Sports / Dodgeball / Action / Sports</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./Drag Race (US).zip</path>
+		<name>Videocart-9 - Drag Strip</name>
+		<desc>This drag racing simulator makes use of the Channel F&amp;apos;s special controllers. While twisting the joystick&amp;apos;s head to the left or right controls the engine throttle, the stick movement itself is used to shift gears in a realistic H-pattern.
+Depending on the chosen skill level the car available is a family sedan, a modified sedan, a funny car, or a real dragster, although they all look the same on screen. One player can try to beat the predefined par time of 7.7 seconds, or compete against a friend to see who reaches the finish line first. The game manual mentions that a player only wins the game when he brings his victory counter to 99.</desc>
+		<releasedate>19770101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1-2</players>
+		<rating>0.4</rating>
+	</game>
+	<game>
+		<path>./Galactic Space Wars-Lunar Lander (US).zip</path>
+		<name>Videocart-23 - Galactic Space Wars</name>
+		<desc>This game cart contains 2 space themed games.
+In Galactic Space Wars, players take control of a fighter spacecraft to find and destroy enemy spacecrafts. Players take a first person perspective from inside the cockpit of the spacecraft to search the vast area of space. Once an enemy craft is located, players try to quickly scroll the ship into their lasers sight. If the enemy stays on the screen too long, it will fire at the player&amp;apos;s ship. The player has a limited amount of time to destroy as many ships as possible and not get hit.
+Lunar Lander seems to have been inspired by the same titled arcade game. Players pilot a lunar lander and attempt to have a soft landing. The lander only has a certain amount of fuel to maneuver around with thus adding to the challenge. The key is to gently and smoothly lower the lander onto the platform, as coming down too fast or missing the platform crashes the lunar lander. The objective is to land the craft in the least amount of time possible.</desc>
+		<releasedate>19800101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Zircon Software</publisher>
+		<genre>Action</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./Hangman (US).zip</path>
+		<name>Videocart-18 - Hangman</name>
+		<desc>In the game of Hangman, the computer selects a secret word, from a predefined vocabulary or a list of words you have entered yourself. You try to guess the word, letter by letter, and save the figure from being hung. Each wrong guess brings the figure closet to hanging.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Puzzle</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./Muehle-Tontauben-Schiessen-Kreatives Malspiel-Videoscope (GE).zip</path>
+		<name>Videocart-1 - Tic-tac-toe, Shooting Gallery, Doodle, Quadra-doodle</name>
+		<desc>Videocart-1 features 4 different programs.
+Tic-Tac-Toe. A computerized version of the popular game. You play the X&amp;apos;s and the computer the O&amp;apos;s; taking turns your goal is the place three X&amp;apos;s on the 3x3 grid before the computer. You always get to move first.
+Shooting Gallery. In this game, for 1 or 2 players, you control a rifle and need to hit a target on the other side of the screen. The goal is to hit the target with as few misses as possible. You can play with or without a time limit and at different speeds.
+Doodle. This is a drawing program. Using the controller you can draw any picture you like on the screen. There are five different line sizes and three available colors.
+Quadra-Doodle. Here the computer will draw random patterns influenced by the player, such as changing the colors used and the size of the lines. You can switch back and forth between Quadra-Doodle and Doodle, allowing you to draw on top of the generated image or the computer to draw on top of yours.</desc>
+		<releasedate>19760101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Casual Game / Action / Strategy</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./Ordtaevling (SW).zip</path>
+		<name>Videocart-18 - Hangman</name>
+		<desc>In the game of Hangman, the computer selects a secret word, from a predefined vocabulary or a list of words you have entered yourself. You try to guess the word, letter by letter, and save the figure from being hung. Each wrong guess brings the figure closet to hanging.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Puzzle</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./Pinball Challenge (US).zip</path>
+		<name>Videocart-17 - Pinball Challenge</name>
+		<desc>Although the title of the game may indicate a pinball game, it is actually a game more inspired by Breakout. The basic gameplay features the player bouncing a ball off of a paddle into a wall of bricks, chipping them off one brick at a time. Each brick destroyed earns the player points depending on its color. Once the ball bounces off the wall of bricks, its up to the player to maneuver the paddle under the falling ball in order to hit it back up into the wall of bricks. 
+The player loses a life if they miss a ball with their paddle and the ball falls into the abyss. The game ends when the player loses 7 balls. To keep up with the pinball motif, the wall of bricks are referred to as different colored skill lanes, the walls on the side as side rails, and the paddle as a flipper. The game offers 132 variations of this gameplay idea, including variations with different sized paddles, ball speeds, invisible bricks, and even one where the paddle shrinks when the ball is hit.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Action / Breakout games / Action</genre>
+		<players>1-2</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./Pro Football (US).zip</path>
+		<name>Videocart-24 - Pro Football</name>
+		<desc>This is a 2 player American Football game played on a horizontal football field. Players take control of a 6 player team and play both offense and defense against an opposing player&amp;apos;s team with the objective to outscore their opponent. There are 8 offensive and 8 defensive plays for a total of 16 different plays to call.  On offense, the player can either pass the ball or run using the quarterback to try to score a touchdown. Also available is the option to kick a field goal to score points. On defense, players can have linebackers blitz or try to defend the pass from being completed.
+The game contains four different game speeds which are slowest, slow, fast, and fastest.</desc>
+		<releasedate>19800101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Zircon Software</publisher>
+		<genre>Sports / Football (American) / Sports</genre>
+		<players>2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./Rat Mal (Germany).zip</path>
+		<name>Videocart-18 - Hangman</name>
+		<desc>In the game of Hangman, the computer selects a secret word, from a predefined vocabulary or a list of words you have entered yourself. You try to guess the word, letter by letter, and save the figure from being hung. Each wrong guess brings the figure closet to hanging.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Puzzle</genre>
+		<players>1-2</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./Robot War-Torpedo Alley (US).zip</path>
+		<name>Videocart-13 - Robot War, Torpedo Alley</name>
+		<desc>The hunter or the hunted. Choose between these 1 or 2 player action games. ROBOT WAR: The space station computer has gone haywire - four robots are on the hunt and you&amp;apos;re in! Take them to one of the electrified force fields and short-circuit their calculated plans! TORPEDO ALLEY: Play against the clock or take on another gunner - take off with your ground battery and &amp;amp;quot;deep six&amp;amp;quot; the invading fleet!</desc>
+		<releasedate>19770101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Shoot&amp;apos;em Up / Vertical / Action / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.6</rating>
+	</game>
+	<game>
+		<path>./Schach (GE).zip</path>
+		<name>Schach</name>
+		<desc>Schach (German for &amp;amp;quot;chess&amp;amp;quot;) was released for the Saba Videoplay, a Channel F-compatible system that Fairchild licensed for the European market.
+In this early chess simulation you can only play against the machine, as there is no multiplayer support. The player can chose either the white (actually green on screen) or black (actually red) pieces, and can select from 4 different AI difficulties. The easiest AI plays its turns in a matter of seconds but, as the difficulty increases, each turn can take several minutes. In the highest difficulty, the AI can take up to 50(!) minutes to decide its move. To allow the player to watch something else on the TV while the system is busy, the game cart has a very special feature: an integrated red led lights up while the machine is &amp;amp;quot;thinking&amp;amp;quot;.</desc>
+		<releasedate>19790101T000000</releasedate>
+		<developer>SABA</developer>
+		<publisher>SABA</publisher>
+		<genre>Board game</genre>
+		<players>1</players>
+		<rating>0.8</rating>
+	</game>
+	<game>
+		<path>./Slot Machine (US).zip</path>
+		<name>Videocart-22 - Slot Machine</name>
+		<desc>This game attempts to simulate a slot machine. The player can choose their starting purse (from $1 up to $99 in one dollar or $10 increments) and then choose how much they want to bet on each spin of the slot reels.  Each bet can be either for 5¢,10¢,25¢, or 50¢.
+The game offers two modes. Random Play mode lets the wheel spin and then stop randomly and the Select Play mode lets the player stop each wheel one at a time when it&amp;apos;s spinning.</desc>
+		<releasedate>19800101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Zircon Software</publisher>
+		<genre>Casino / Simulation / Casino / Slot machine</genre>
+		<players>1</players>
+		<rating>0.2</rating>
+	</game>
+	<game>
+		<path>./Sonar Search (US).zip</path>
+		<name>Videocart-14 - Sonar Search</name>
+		<desc>Sonar Search features the basic gameplay idea of Battleship, but with a unique twist. Instead of trying to randomly guess what grid an opponent&amp;apos;s battleship is on, after the player takes a shot, the player will hear a  sonar ping noise. The shorter the noise, the closer the player is to hitting a target.
+In the 1 player game, the player has a limited number of chances to sink the enemy fleet of ships, while in the 2 player game,  players take turns trying to sink their opponents ships before  having their own ships sunk.</desc>
+		<releasedate>19770101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Strategy</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
+	<game>
+		<path>./Space War (US).zip</path>
+		<name>Videocart-5 - Space War</name>
+		<desc>Videocart-5: Space War is an action game where two players each control spaceships. The goal is to destroy your opponents ship by depleting its energy supply; success will earn you a point. Each ship is capable of flying anywhere on the screen and is also equipped with lasers for attacking your opponent. At the beginning of the game each spaceship has 90 energy units; when no energy is left that  ship will be destroyed. Energy can be depleted in two ways: 2 points are used up every time you fire your lasers, and 5 points are lost if hit by enemy laser fire. Should your energy level drop to 10 points or less, you will be unable to fire your lasers; this prevents you from accidentally obliterating your own spaceship! Energy units can be replenished by flying through one of the two starbases located at opposite ends of the screen.</desc>
+		<releasedate>19770101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>2</players>
+		<rating>0.4</rating>
+	</game>
+	<game>
+		<path>./Spitfire (US).zip</path>
+		<name>Videocart-4 - Spitfire</name>
+		<desc>Videocart-4 features the action game Spitfire. This is an aerial dogfighting game that pits the Red Baron against the Blue Max. The goal is to try to shoot down your opponent to score a point, and the player with the most points wins. Viewed from the side, your bi-planes have the freedom to fly anywhere on the screen; the screen wraps, so if you fly off of one side you will appear again on the other side. You can also hide just off screen to attempt to sneak up on an opponent; be careful, even though you may not be visible you are still vulnerable to attacks! The game can be played by two players against each other, or one player against the computer. When playing against the computer, the computer&amp;apos;s skill level will vary throughout the game; the more times you are successful in shooting down the computer, the more its skill level will increase! However the more the computer shoots you down, the more its skill level will decrease.</desc>
+		<releasedate>19770101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Action / Shooter / Plane, TPV / Shooter</genre>
+		<players>1-2</players>
+		<rating>0.45</rating>
+	</game>
+	<game>
+		<path>./Tic-Tac-Toe-Shooting Gallery-Doodle-Quadra-Doodle (US).zip</path>
+		<name>Videocart-1 - Tic-tac-toe, Shooting Gallery, Doodle, Quadra-doodle</name>
+		<desc>Videocart-1 features 4 different programs.
+Tic-Tac-Toe. A computerized version of the popular game. You play the X&amp;apos;s and the computer the O&amp;apos;s; taking turns your goal is the place three X&amp;apos;s on the 3x3 grid before the computer. You always get to move first.
+Shooting Gallery. In this game, for 1 or 2 players, you control a rifle and need to hit a target on the other side of the screen. The goal is to hit the target with as few misses as possible. You can play with or without a time limit and at different speeds.
+Doodle. This is a drawing program. Using the controller you can draw any picture you like on the screen. There are five different line sizes and three available colors.
+Quadra-Doodle. Here the computer will draw random patterns influenced by the player, such as changing the colors used and the size of the lines. You can switch back and forth between Quadra-Doodle and Doodle, allowing you to draw on top of the generated image or the computer to draw on top of yours.</desc>
+		<releasedate>19760101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Casual Game / Action / Strategy</genre>
+		<players>1-2</players>
+		<rating>0.75</rating>
+	</game>
+	<game>
+		<path>./Video Blackjack (US).zip</path>
+		<name>Videocart-3 - Video Blackjack</name>
+		<desc>Videocart-3 features a computerized version of the card game blackjack. The game follows the typical blackjack rules; your goal is to get cards totaling as close to 21 as possible without going over. The computer acts as the dealer, and is required to hit on a 16 or &amp;apos;soft 17&amp;apos; and is required to stay on a &amp;apos;hard 17&amp;apos;. The game features a full 52 card deck, and the computer will automatically shuffle the deck if there are less than 16 cards left; optionally you can request the computer reshuffle the deck at any time. One or two players can play, each player beginning the game with $500. There is a minimum bet of $1 and a maximum bet of $99. In the two player game a player who has gone broke may optionally borrow $100 from the house to re-enter the game.</desc>
+		<releasedate>19760101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Casino / Casino / Cards / Strategy</genre>
+		<players>1-2</players>
+		<rating>0.5</rating>
+	</game>
+	<game>
+		<path>./Video Whizball (US).zip</path>
+		<name>Videocart-20 - Video Whizball</name>
+		<desc>Video Whizball is a game where players control paddles to protect a goal from being entered by whizballs. To protect their goal, the player&amp;apos;s paddle can fire missiles which can be aimed straight or angled. Missiles that hit whizballs can help propel in an opposite direction. If one of the missiles (or the whizballs) hit the player&amp;apos;s or an opponent&amp;apos;s paddle, they will temporarily disappear leaving their goal undefended. The game is won when one of the players gets to a selected score.
+The game contains 72 game variations of this basic premise, including having from 1 to 4 whizballs and 6 different game types. Game types are Basic where each whizball is worth 1 point, Basic Plus where players can guide the missile shots, Bonus where whizballs are worth 1 to 4 points each, Bonus Plus which adds guided missiles to the Bonus mode, Super Bonus where whizballs increase in value the longer they stay in play, and Super Bonus Plus which adds guided missile shots to the Super Bonus mode.</desc>
+		<releasedate>19780101T000000</releasedate>
+		<developer>Fairlight</developer>
+		<publisher>Fairlight</publisher>
+		<genre>Shoot&amp;apos;em Up / Horizontal / Action / Shoot&amp;apos;em Up</genre>
+		<players>1-2</players>
+		<rating>0.7</rating>
+	</game>
 </gameList>

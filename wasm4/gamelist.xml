@@ -413,6 +413,11 @@ You can use your sword to fight against knights, disarm bombs and destroy the st
 	<game>
 		<path>./StarPilot W (World) (Spaceman1701).zip</path>
 		<name>StarPilot W</name>
+		<desc>In the year 2550,  fly your star fighter through gauntlet of challenges to reach the high score and survive the longest. Experience stunning and realistic 3D graphics on WASM-4 and hone your skills in this cutting edge action game!</desc>
+		<releasedate>20220821T000000</releasedate>
+		<developer>Spaceman1701</developer>
+		<genre>Shoot&amp;apos;em Up</genre>
+		<players>1</players>
 	</game>
 	<game>
 		<path>./Strikeforce (World) (iszn_11).zip</path>
@@ -579,5 +584,23 @@ Our intel figured there must be a Big Button in front of a row of Evil Eyes. Pre
 		<publisher>Ścisław Dercz</publisher>
 		<genre>Puzzle</genre>
 		<players>1</players>
+	</game>
+	<game>
+		<path>./Minigolf (World) (v0.2.5) (World) (Lomikron).zip</path>
+		<name>Minigolf</name>
+	</game>
+	<game>
+		<path>./Racer (World) (v0.6) (Claudio Mattera).zip</path>
+		<name>racer</name>
+		<desc>Classic racer for up to 4 players splitscreen.</desc>
+		<releasedate>20211230T000000</releasedate>
+		<developer>Claudio Mattera</developer>
+		<publisher>Claudio Mattera</publisher>
+		<genre>Racing, Driving</genre>
+		<players>1-4</players>
+	</game>
+	<game>
+		<path>./Texas Chainsaw Dodge (World) (Scott Breen).zip</path>
+		<name>Texas Chainsaw Dodge</name>
 	</game>
 </gameList>
